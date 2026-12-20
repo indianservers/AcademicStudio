@@ -1,6 +1,7 @@
 """Fetch official chapter files into a local cache. Never redistribute textbook text."""
 import concurrent.futures, tempfile, pathlib, subprocess, pymupdf, hashlib, json
-import urllib.request, time
+import urllib.request, time, threading
+pdf_lock = threading.Lock()
 def download_ranges(url, pending):
     offset=0
     size=None
@@ -37,7 +38,7 @@ def fetch(code):
         if b'%%EOF' not in pending.read_bytes()[-512:]:
             raise ValueError('Incomplete PDF '+code)
         pending.replace(file)
-    with pymupdf.open(file) as book:
+    with pdf_lock, pymupdf.open(file) as book:
         pages = [' '.join(p.get_text().split()) for p in book]
         (cache/(code+'.txt')).write_text('\n'.join(pages), encoding='utf8')
         return code,dict(url=url,sha256=hashlib.sha256(file.read_bytes()).hexdigest(),pages=len(pages))
