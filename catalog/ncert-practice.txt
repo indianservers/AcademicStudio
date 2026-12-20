@@ -1,0 +1,25 @@
+Prime factorisation|prime factors|Draw two factor trees for 60, starting with 6 and 10, then 3 and 20.|Both give 2² × 3 × 5. The order changes but the multiplicities agree.
+Fundamental theorem of arithmetic|fundamental theorem|Can a power of 6 end in zero? Compare the prime factors with those of 10.|No positive power contains 5. Every positive multiple of 10 needs both 2 and 5.
+Irrational numbers|irrational|If √3 is irrational, could 2 + √3 be rational?|No. Subtracting 2 would make √3 rational, contradicting the premise.
+Zeroes|zeroes|Plot y = x² − 4 for integer x from −3 to 3. Locate the intercepts on the x-axis.|The values are 5, 0, −3, −4, −3, 0, 5. The zeroes are −2 and 2.
+Quadratic polynomials|coefficients|Predict the sum and product of the zeroes of 2x² − 7x + 3. Check by factoring.|Sum 7/2, product 3/2. The factors (2x − 1)(x − 3) give 1/2 and 3.
+Graphical solution|graphical|Sketch x + y = 6 and x − y = 2. Check the intersection.|The lines meet at (4, 2). Both 4 + 2 = 6 and 4 − 2 = 2 hold.
+Algebraic solution|elimination|Use elimination on 2x + y = 11 and x − y = 1.|Adding gives 3x = 12. Thus x = 4 and y = 3.
+Roots|factorisation|Find consecutive positive integers whose product is 42.|n² + n − 42 = (n − 6)(n + 7). Reject −7. The integers are 6 and 7.
+Nature of roots|discriminant|Vary k in x² − 4x + k = 0 through 3, 4 and 5. Count distinct real roots.|The discriminants 4, 0 and −4 give two, one and zero respectively.
+Sequences|common difference|Make a table for 7, 11, 15, … and decide whether 50 occurs.|7 + 4(n − 1) = 50 requires n − 1 = 43/4. No integer index exists.
+Series|sum of|Pair the first and last terms of 2 + 4 + … + 40. Find the total.|Ten pairs of 42 give 420.
+Similarity|similar|Draw triangles with sides 3,4,5 and 6,8,10 cm. Compare corresponding angles.|All side ratios are 1:2. SSS similarity predicts equal corresponding angles.
+Proportionality|parallel|In ABC, D lies on AB and E on AC. AD = 3, DB = 6, AE = 4 and EC = 8. Is DE parallel to BC?|Yes. Both ratios are 1/2. Apply the converse of the basic proportionality theorem.
+Distance|distance formula|Plot (−2, 1) and (1, 5). Find their distance using a right triangle.|The legs measure 3 and 4. The distance is √25 = 5 units.
+Section formula|section formula|Mark P one third of the way from (1, 2) to (7, 11).|Add one third of (6, 9) to (1, 2), giving (3, 5).
+Right triangles|trigonometric ratios|Sketch a right triangle with legs 8 and 15. Find the cosine of the angle opposite 8.|The hypotenuse is 17. The adjacent leg is 15, so cos θ = 15/17.
+Identities|identities|Check tan² θ + 1 = sec² θ using a 3–4–5 triangle with opposite leg 3.|9/16 + 1 = 25/16, equal to (5/4)².
+Heights and distances|angle of elevation|Sketch a tower seen at 45° from 12 m away on level ground. Eye height is 1.5 m. Find its height.|The rise is 12 tan 45° = 12 m. Add 1.5 m to obtain 13.5 m.
+Tangents|tangent|Sketch a radius of 8 cm perpendicular to a tangent of length 15 cm. Find the distance from the centre to the external endpoint.|Pythagoras gives √(64 + 225) = 17 cm.
+External point|external point|From P draw tangents PA and PB. If PA = 9 cm and AB = 10 cm, find the perimeter of PAB.|PB = PA = 9 cm. The perimeter is 28 cm.
+Sectors|sector|Shade a quarter of a circle of radius 6 cm. Compare arc length and sector area.|Arc length is 12π/4 = 3π cm. Area is 36π/4 = 9π cm².
+Segments|segment|Draw a 90° sector of radius 6 cm. Join its endpoints and find the smaller segment area.|Subtract the triangle area 18 from the sector area 9π to get (9π − 18) cm².
+Composite solids|surface area|Draw two cubes of side 3 cm joined face to face. Count exposed faces and calculate area.|Two of twelve faces are hidden. Ten faces of 9 cm² give 90 cm².
+Central tendency|median|Order 2, 9, 2, 5, 7. Replace 9 by 99. Which centre moves?|Mean changes from 5 to 23. Median stays 5 and mode stays 2.
+Classical probability|equally likely|List the outcomes of tossing two independent fair coins. Find the probability of exactly one head.|HH, HT, TH, TT are equally likely. Two favourable outcomes give 1/2.

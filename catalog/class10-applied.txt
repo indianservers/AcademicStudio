@@ -1,0 +1,92 @@
+Agriculture|Place sowing, harvesting and land preparation in order.|Land preparation creates the seedbed, sowing establishes the crop and harvesting collects the produce.
+Animal husbandry|Why record milk yield by animal instead of only recording the farm total?|Individual records reveal changes that a stable total might hide.
+Post-production|Why sort damaged fruit before storage?|Damaged fruit deteriorates sooner. Separation reduces loss and helps decide which stock to use first.
+Design principles~Design|A poster has a large dark shape on the left. How could you balance it without copying it?|Several smaller contrasting shapes on the right can provide comparable visual weight. This is asymmetrical balance.
+Embroidery|How could stitches distinguish a rough trunk from a smooth leaf?|Use short varied stitches on the trunk and aligned stitches on the leaf. Direction and spacing change perceived texture.
+Indian textiles|A small mango shape repeats across a border. Distinguish motif and pattern.|The mango is the motif. Its repeated arrangement creates the border pattern.
+Music~Rhythm|Mark a steady four-beat cycle and clap on beats one and three. What changes if the tempo doubles?|The beat intervals halve while the placement of the claps within each cycle stays the same.
+Dance|Show hesitation without speaking. Which movement choices communicate it?|Begin a step, pause and draw the foot back. The interrupted movement suggests uncertainty.
+Theatre|How can two actors suggest a disagreement before speaking?|They can face away from one another on opposite sides of the stage. Distance and orientation establish tension.
+Automobile components|Trace the role of the transmission in a conventional car.|The transmission transfers engine power towards the driven wheels while changing the speed and torque relationship.
+Servicing~Appliances|What details make a service record useful for a recurring fault?|Record the equipment identifier, date, reported symptom, work completed and outcome. Comparing entries reveals recurrence.
+Innovation|Two vehicles cover 100 km using 5 and 8 litres respectively. Which uses less fuel per kilometre?|The first uses 0.05 L/km compared with 0.08 L/km. The distance is the same.
+Negotiable instruments~Credit instruments|Neha writes a cheque on her bank payable to Ravi. Name the parties.|Neha is the drawer, the bank is the drawee and Ravi is the payee.
+Banking|How does a loan differ from a deposit from the customer’s perspective?|A borrower owes the bank repayment. A depositor has a claim on money held by the bank.
+Insurance|Distinguish a life policy from insurance against damage to a shop.|The first covers specified events concerning a life. The second is general insurance covering specified property losses.
+Skin care~Healthy habits~Grooming|Why separate used towels from freshly cleaned towels?|Separation helps prevent dirt and residue from transferring back to clean items.
+Makeup|How could colour intensity create a single focal point in a face chart?|Use stronger contrast around the chosen feature and quieter tones elsewhere to direct attention.
+Client interaction~Front office|A visitor has waited longer than promised. Model a courteous response.|“I am sorry for the delay. I will check the status now and update you in five minutes.” This acknowledges the problem and gives a next step.
+Abhogi and Hindolam|How can a listener distinguish two five-note ragas beyond counting notes?|Compare the actual swaras and their movement. Abhogi includes ri while Hindolam includes ni instead.
+Written music|Why mark tala divisions alongside swaras?|The swaras identify melodic material while tala divisions locate that material in the time cycle.
+Instrumental phrasing~Raga presentation|Why practise a phrase against a sustained tonic?|The tonic provides a stable pitch reference for checking intonation and the return to a resting note.
+Components|How can a hollow instrument body affect a vibrating membrane’s sound?|Air inside the body resonates and reinforces some frequencies, changing the tone heard by listeners.
+Accompaniment|How can an accompanist support a singer after a pause?|Maintain awareness of the rhythmic cycle and align the next entry with the singer’s return.
+Melakarta|Why is a Melakarta called a parent raga?|Its complete ordered scale provides a framework for grouping related derivative ragas.
+Sriranjani and Bhairavi|Why would a bare swara list be insufficient to demonstrate a raga?|Characteristic phrases, ornamentation and the way notes are approached convey identity beyond the list of pitches.
+Kriti and varnam|How can a student recognise the pallavi after hearing the anupallavi?|Listen for the return of the opening melodic and lyrical phrase. Its recurrence anchors the composition.
+Distributions|Compare the spread of 4, 5, 6 with 1, 5, 9.|Both have mean 5. The ranges are 2 and 8, so the second set is more dispersed.
+Patterns|Ice cream sales and fan use increase together. Does one cause the other?|No causal conclusion follows. Hot weather could increase both.
+Data merging|How should two tables with repeated student names be joined?|Match a verified common student ID. Names alone could combine different pupils.
+Story creation|Sequence a rescue scene using three panels.|Show the difficulty, the attempt to help and the outcome. The middle panel links cause and effect.
+Animation|A dot moves 60 pixels across six equal frame intervals. How far does it move per interval at constant speed?|Divide 60 by 6 to obtain 10 pixels per interval.
+Prototyping|A user misses the submit button on a paper screen. What should the next version test?|Change its placement or contrast and observe whether a new user finds it without prompting.
+Electrical components|What energy changes occur in an electric fan?|Electrical energy drives mechanical motion. Some energy also leaves as heat and sound.
+Classification|Classify the purchase of a delivery van and its monthly fuel expense.|The van provides benefits across accounting periods and is capital expenditure. Fuel is a running expense.
+Asset valuation|A machine costs ₹10,000 with zero residual value and five years of use. Find annual straight-line depreciation.|Divide the depreciable amount of ₹10,000 by five. Annual depreciation is ₹2,000.
+Bank transactions|Why might a deposited cheque appear in a cash book before a bank statement?|The business records the deposit immediately but the bank may credit it after collection. This creates a timing difference.
+Financial results|Sales are ₹900, cost of goods sold ₹500 and other expenses ₹150. Find gross and net profit.|Gross profit is ₹400. Deducting the other expenses leaves ₹250 net profit, assuming no other items.
+Capital comparison|Opening capital is 500, closing capital 620 and drawings 30. Assume no fresh capital. Find profit.|Add drawings back to closing capital and subtract opening capital. Profit is 620 + 30 − 500 = 150.
+Company forms|Which company form may invite the public to subscribe to its shares under applicable requirements?|A public company may do so subject to applicable rules. A private company restricts public invitations.
+Funding|Distinguish shares and debentures from the issuing company’s perspective.|Shares represent ownership capital. Debentures represent borrowed funds with repayment terms.
+Messages|A receiver repeats the wrong meeting time. What has feedback achieved?|The response reveals a misunderstanding before the meeting and allows the sender to clarify.
+Trade channels|A business buys cartons from producers and supplies small shops. What role is it playing?|It acts as a wholesaler, breaking large quantities into supplies for retailers.
+Retail formats|Compare a departmental store with a chain of stores.|A departmental store groups departments at one location. A chain operates linked outlets across locations.
+Personal selling~Sales|A customer says price matters more than colour. What should the salesperson do next?|Confirm the budget and compare suitable products within it. This responds to the expressed priority.
+Cookery|Compare steaming with baking as methods of heat transfer.|Steaming uses water vapour and is a moist-heat method. Baking primarily uses dry heat in an oven.
+Vegetables and fruit|Why can local fruit prices fall during peak harvest?|A larger supply arriving at once can lower prices when demand is similar.
+Scientific sales|How should a presentation differ for a general audience and a technical panel?|Use plain descriptions for the general audience and more precise specifications for the panel. Keep the evidence consistent.
+Documentation|Why include dates and authors in a project record?|They make changes traceable and identify who can clarify an entry.
+Transport and travel|Ask politely in German for a ticket to Berlin.|Eine Fahrkarte nach Berlin, bitte. The destination and polite request are both clear.
+Movement|Compare a single strong push with repeated movement over time.|The first emphasises force production. The second also requires endurance to sustain effort.
+Team games|A referee misses your last touch before the ball leaves play. What demonstrates fair play?|Acknowledge the touch even if possession changes. Honesty applies when the mistake benefits your team.
+Wellness|Why include rest in a weekly activity plan?|Rest provides time for recovery and helps balance activity with other daily needs.
+Hospital organisation|Distinguish reception from the clinical team in a hospital visit.|Reception coordinates registration and appointments. Qualified clinical staff assess and manage care.
+Patient care|Why discuss a patient’s details away from the waiting area?|A private setting limits unintended disclosure and respects the person’s dignity.
+Aalap~Expansion|What distinguishes a slow introductory exploration from a fast taan?|Aalap develops the raga through measured phrases. A fast taan highlights fluent movement through notes.
+Instrumental technique~Pitch movement|Contrast meend and kan in a melodic phrase.|Meend glides between pitches while kan briefly touches a grace note near the main pitch.
+Melody and rhythm|Why practise a taan slowly before increasing speed?|A slower pace reveals unclear notes and misplaced beats. Increase speed while preserving the phrase and its landing.
+Rhythmic endings|What should a performer check when planning a threefold rhythmic ending?|Count the lengths of all repetitions and intervening gaps so that the intended final stroke reaches sam.
+Instrument traditions|What does the name Tripushkar suggest about the earlier percussion arrangement?|It refers to a grouping of three drums. A labelled sketch should distinguish the three units.
+Playing style|Why recite bols before playing a phrase?|The spoken syllables encode the stroke sequence. Recitation helps check order and rhythmic placement.
+Life stages|A student wants more independence while retaining family support. What does this illustrate?|Adolescence can involve growing autonomy alongside a continuing need for reassurance.
+Time and energy|How can a study desk be arranged to simplify repeated work?|Keep often-used materials within easy reach and group related items to reduce repeated searching.
+Diet|Why include several food groups when planning a meal?|Different foods contribute different nutrients. A varied meal can combine grains, pulses and vegetables.
+Purchasing|What should a buyer check besides a familiar quality mark?|Check whether the mark applies to the product and compare quantity, date and stated specifications.
+Garments|Why might a loosely woven fabric feel cooler in warm weather?|Spaces between yarns allow air movement. Fibre properties and garment fit also affect comfort.
+Securities|Distinguish an initial share issue from a later sale between investors.|The issuer raises funds in the primary market. A later investor-to-investor trade occurs in the secondary market.
+Investment funds|Can a fund holding many companies eliminate all risk?|No. Diversification can reduce exposure to a single company, but broad market changes can affect many holdings.
+Depository|How does an electronic securities holding differ from a paper certificate?|The holding is recorded electronically through a depository system rather than evidenced by a physical certificate.
+Soft skills|A traveller requests a quiet room near a lift. Demonstrate active listening.|“You would like a quiet room with a short walk to the lift. Is that correct?” The response checks both preferences.
+Tourism business|What does a travel agency coordinate for a group tour?|It can combine bookings for transport, lodging and visits into an itinerary that fits the group’s requirements.
+Tourism products|Two landmarks are adjacent and a third lies across town. Suggest a route.|Visit the nearby pair together before crossing town. This reduces backtracking if opening hours allow.
+Marketing mix|A refillable bottle is promoted to students. Identify product and promotion decisions.|A leak-resistant cap is a product choice. A demonstration at school is a promotion choice.
+Market segments|Why separate daily commuters from occasional travellers in a survey?|The groups may value different fares or schedules. Separate analysis can reveal needs hidden in overall averages.
+Workshop|A strip is 1.2 m long. Mark three equal lengths in centimetres on paper.|Convert to 120 cm and divide by three. Mark 40 cm and 80 cm to form three sections.
+Energy|A device provides 75 J of useful output from 100 J input. Calculate efficiency.|Useful output divided by input times 100 gives 75 percent.
+Gardening|Why record both sunlight and watering when comparing plant growth?|Either could affect growth. Recording both helps identify alternative explanations for differences.
+Materials|How can an artist suggest rough stone on smooth paper?|Irregular broken marks and varied pressure create the appearance of a coarse surface.
+Shading|A lamp is above and left of a sphere. Where should the main highlight and shadow go?|The highlight faces the upper left. The cast shadow extends away from the light towards the right.
+Digital textures|Why might a square tile texture appear stretched on a model?|The mapping can give unequal scale to the two directions. Correcting the mapping restores proportions.
+Citizenship|How can a mixed-school team build social cohesion?|A shared goal and rotating responsibilities give members opportunities to cooperate across group boundaries.
+Community initiatives~Community project|How should a class begin a project to improve a local reading space?|Ask users what is missing and agree on a priority with them before assigning volunteer roles.
+Appreciation|How can a viewer distinguish medium from subject in a landscape?|The landscape is what is shown. Watercolour or charcoal describes the material used to show it.
+Painting|How can tonal contrast create depth in a landscape?|Stronger foreground contrast and softer distant tones can suggest recession into space.
+Activity facilitator|How could a facilitator vary a target game for beginners?|Use a larger target or shorter distance. This preserves the aiming skill while changing difficulty.
+Assessment|A learner hits a target 3 times in 10 attempts, then 6 times in 10. Describe progress.|Accuracy rises from 30 to 60 percent under comparable conditions, a gain of 30 percentage points.
+Free play|How does free play differ from a directed drill?|Children choose activities or change rules in free play. A drill follows a specified practice sequence.
+Delivery|What should be compared before marking an order dispatched?|Check item codes, quantities and destination against the order. Record the handover separately.
+Store operations|A store starts with 24 notebooks, receives 12 and sells 9. Find closing stock.|24 + 12 − 9 gives 27 notebooks, assuming no other stock changes.
+Housekeeping|Why label shelf positions in a storeroom?|Consistent positions reduce search time and make misplaced items easier to notice.
+Disaster management|What should a school drill review after everyone reaches the assembly point?|Check attendance against the register and record communication or access difficulties for the next review.
+Email|Draft a subject line requesting confirmation of a Friday visit.|Please confirm Friday’s school visit. It states the action and event without requiring the full message.
+Project journal|What makes a journal entry evidence of learning rather than a list of events?|Record the action, result and a change for next time. For example, unclear labels caused sorting errors, so the next version uses pictures.

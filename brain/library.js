@@ -8,7 +8,17 @@ const status = (s) =>
       : s.status;
 export function renderLibrary(
   root,
-  { course, cloud, esc, select, refresh, upload, initial, chunkOrdinal },
+  {
+    course,
+    cloud,
+    esc,
+    select,
+    refresh,
+    upload,
+    initial,
+    chunkOrdinal,
+    administrative = false,
+  },
 ) {
   const files = course.sources || [];
   const stats = summary(files);
@@ -32,6 +42,7 @@ export function renderLibrary(
     (write ? button("Add source", "upload", "primary") : "") +
     '</div><div class="libStats">' +
     Object.entries(stats)
+      .slice(0, administrative ? undefined : 3)
       .map(
         ([key, n], i) =>
           '<div class="tint t' +
@@ -99,7 +110,9 @@ export function renderLibrary(
       '</h2><div class="tabs">' +
       button("Extracted text", "pages", tab === "pages" ? "active" : "") +
       button(
-        "Chunks (" + evidence.chunks.length + ")",
+        (administrative ? "Chunks (" : "Passages (") +
+          evidence.chunks.length +
+          ")",
         "chunks",
         tab === "chunks" ? "active" : "",
       ) +
@@ -188,7 +201,7 @@ export function renderLibrary(
       "</div><details open><summary>Linked topics</summary>" +
       esc(topics.join(" · ") || "No links yet") +
       "</details>" +
-      (s.logs?.length
+      (administrative && s.logs?.length
         ? "<details><summary>Processing log</summary>" +
           s.logs
             .map((l) => "<p>" + esc(l.at) + " · " + esc(l.message) + "</p>")
@@ -196,11 +209,27 @@ export function renderLibrary(
           "</details>"
         : "") +
       metadata
-        .filter(([, v]) => v)
+        .filter(
+          ([k, v]) =>
+            v &&
+            (administrative ||
+              ![
+                "SHA-256",
+                "Pages without extracted text",
+                "Version",
+                "Uploader",
+              ].includes(k)),
+        )
         .map(
           ([k, v]) => "<div><small>" + k + "</small><br>" + esc(v) + "</div>",
         )
         .join("");
+    if (!finished && !administrative) {
+      preview.innerHTML =
+        "<p>This document is not ready for review. Check with your workspace administrator.</p>" +
+        button("Refresh", "refresh");
+      return;
+    }
     if (!finished) {
       preview.innerHTML =
         "<h2>Processing job</h2><div>" +

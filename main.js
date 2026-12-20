@@ -1,3 +1,9 @@
+import { openDraftDrawer } from "./curriculum-drafts.js";
+import { curriculumUpdate,catalogueTopics,directoryFor,createCourse } from "./catalog/explorer-directory.js";
+import {curriculum,workbench,bindCurriculum,restoreCourse,rememberCourse} from "./curriculum-home.js"
+import "./table-rows.js";
+import {teaching,distribute} from "./catalog/teaching.js";
+import "./catalog/studios.css";
 import { mountBank } from "./bank/ui.js";
 import { migrate, display } from "./bank/model.js";
 import { available } from "./bank/service.js";
@@ -10,7 +16,7 @@ let brainSession = {},
   disposeBrain,
   chunkOrdinal;
 document.addEventListener("keydown", (e) => {
-  if (document.querySelector(".mm")) return;
+  if (document.querySelector(".mm,.wb,.ds")) return;
   if (
     (e.ctrlKey || e.metaKey) &&
     e.key.toLowerCase() === "k" &&
@@ -74,7 +80,7 @@ import {
   ArrowRight,
   Sparkles,
   School,
-  Check,
+  Check, DraftingCompass,Globe,Laptop,CircleCheck,Circle,
 } from "lucide";
 import { generate, worksheet } from "./paper.js";
 import {
@@ -84,7 +90,10 @@ import {
   validateQuestion,
 } from "./curriculum.js";
 
+import { LayoutGrid, Star, Download, Presentation, Bookmark, CircleUserRound, ChevronDown, Clock } from "lucide";
+import { workspace } from "./teacher.js";
 const icons = {
+  LayoutGrid, Star, Download, Presentation, Bookmark, CircleUserRound, ChevronDown, Clock,
   House,
   BrainCircuit,
   Layers,
@@ -119,7 +128,7 @@ const icons = {
   ArrowRight,
   Sparkles,
   School,
-  Check,
+  Check, DraftingCompass,Globe,Laptop,CircleCheck,Circle,
 };
 const pages = [
   "Dashboard",
@@ -267,12 +276,16 @@ const seg = (x) => x.segment || (db.kind === "School" ? "School" : "Degree");
 const sources = (x) => x.sources || [];
 async function start() {
   cloud = await (await import("./cloud")).connect();
+  if(cloud.user?.getIdTokenResult) cloud.publisher=(await cloud.user.getIdTokenResult()).claims.academicPublisher===true;
   const raw = cloud?.user ? await cloud.read() : localStorage.getItem(key);
   db = migrate(raw ? JSON.parse(raw) : initial());
+  const directory=directoryFor(db);
+  const saved=restoreCourse(directory,cloud,seg);
+  if(saved<db.courses.length)index=saved;else previewSubject=directory.courses[saved];
   render();
 }
 let queue = Promise.resolve();
-function save() {
+function save(awaitCommit = false) {
   if (cloud.role === "Viewer") {
     render();
     return;
@@ -296,16 +309,17 @@ function save() {
     ...(db.activity || []),
   ].slice(0, 50);
   const data = JSON.stringify(migrate(db));
-  queue = queue
+  const pending = queue
     .then(() =>
       cloud?.user ? cloud.write(data) : localStorage.setItem(key, data),
-    )
-    .catch(() =>
+    );
+  queue = pending.catch(() =>
       alert(
         "Save failed. Check permissions, workspace size or concurrent changes. Export a backup before reloading.",
       ),
     );
   render();
+  if (awaitCommit === true) return pending;
 }
 const topics = (x) =>
     x.topics
@@ -326,6 +340,41 @@ const list = (arr, fn) =>
   arr.map(fn).join("") || '<p class="item">Nothing here yet.</p>';
 import { mountExams } from "./exam/ui.js";
 let examState = {};
+let previewSubject=null
+function activateSubject(){
+ if(!previewSubject)return
+ c=createCourse(previewSubject,db.name)
+ const suggestions=catalogueTopics(previewSubject)
+ if(!c.chapters.length && suggestions.length){
+   c.chapters.push({name:"Suggested topics",topics:suggestions.map(t=>t.replaceAll(",", " ·")).join(","),periods:0,actual:0,done:0,date:"",outcome:""})
+ }
+ Object.assign(workbench(c),workbench(previewSubject))
+ index=db.courses.push(c)-1
+ previewSubject=null
+ src=pos=topic=0
+ focus=query=""
+ doc=null
+}
+const catalogState={}
+async function launchMind(launch) {
+      launch.disabled = true;
+      try {
+        await queue;
+        if (!cloud.user) {
+          const existing = JSON.parse(localStorage.getItem(key) || 'null');
+          if (!existing || !existing.courses[index]?.bankId) localStorage.setItem(key, JSON.stringify(db));
+        }
+        const {openMind} = await import("./mind-mapping/studio.js");
+        const ensureCourse = async () => {
+          if (!cloud.user || cloud.role !== "Owner") return;
+          await queue;
+          await cloud.ensureMapCourse(c.bankId, JSON.stringify(db));
+        };
+        await openMind({db,c,cloud,save,ensureCourse,selection:page===0?workbench(c):null});
+      } catch (error) {
+        alert(error.message);
+      } finally { launch.disabled = false; }
+}
 function render() {
   disposeBrain?.();
   disposeBrain = null;
@@ -336,11 +385,13 @@ function render() {
     ...c,
     segment: seg(c),
   });
+  rememberCourse(previewSubject||c,db,cloud,seg);
   shell();
+  document.body.classList.toggle("studioMode",[1,16,17].includes(page));
   const ch = c.chapters,
     qs = c.questions,
     ready = qs.filter((q) => q.approved),
-    late = ch.filter((x) => x.date < day() && pct(x) < 100);
+    late = ch.filter((x) => x.date && x.date < day() && pct(x) < 100);
   const stats =
     '<div class="grid stats">' +
     ["Syllabus covered", "Lessons planned", "Bank questions", "Papers created"]
@@ -364,15 +415,20 @@ function render() {
   const heading = (...actions) =>
     row("<h1>" + pages[page] + "</h1>", row(actions.join("")));
   let html = "";
-  if (!page) html = dashboard();
+  const admin=!cloud.user||cloud.role==="Owner";
+  const directory=page===0?directoryFor(db):null
+  if(page===0)html=curriculum({db:directory,c:previewSubject||c,cloud,seg,topics,esc,icon,btn})
+  if(page===22&&admin)html=dashboard()
   if (page === 9) html = builder();
   if (page === 10) html = brain();
   if (page === 11) html = planner();
   if (page === 15) html = '<div class="explorer"></div>';
+  if (page === 16 || page === 17) html = '<div class="subject-master">Loading engineering subjects…</div>';
   if (page === 14) html = '<div class="brainStudio"></div>';
-  if (page === 13) html = '<div class="libRoot"></div>';
+  if (page === 13 || (page===23&&admin)) html = '<div class="libRoot"></div>';
   if (page === 12) html = '<div class="visual print"></div>';
-  if (page === 1 || page === 2)
+  if (page === 1) html = '<div class="teaching"></div>';
+  if (page === 2)
     html =
       heading(primary("Add " + unit.toLowerCase(), "chapter")) +
       (late.length ? badge(late.length + " overdue", "late") : "") +
@@ -390,7 +446,7 @@ function render() {
             "</p>" +
             item(
               topics(x)
-                .map((t, j) => badge((j < x.done ? "✓ " : "") + t))
+                .map((t, j) => badge(((x.breakdown?.[j]?.complete ?? (j < x.done)) ? "✓ " : "") + t))
                 .join(" "),
               badge(pct(x) + "%"),
             ) +
@@ -461,11 +517,12 @@ function render() {
             page === 5 ? "Create paper" : "Create worksheet",
             page === 5 ? "paper" : "sheet",
           ),
+          page === 6 && cloud.role !== "Viewer" ? btn("Workbook Generator", "workbook", "BookOpen") : "",
         ) +
         list(page === 5 ? c.papers : c.sheets, (x, i) =>
           card(
             row(
-              info(x.title, x.date + " · " + x.total + " marks"),
+              info(x.title, (x.workbook ? "Workbook · " + (x.approved ? "Approved" : "Draft") + " · " + x.sections.length + " sections · " : "") + x.date + " · " + x.total + " marks"),
               btn("Open", "open:" + i),
             ),
           ),
@@ -479,7 +536,7 @@ function render() {
           list(db.courses, (x) => {
             const a = sum(x.chapters, (t) => t.actual),
               p = sum(x.chapters, (t) => t.periods);
-            return item(
+            return '<div class="item" data-row="link">' + row(
               info(
                 x.teacher +
                   " · " +
@@ -499,8 +556,8 @@ function render() {
                   x.chapters.length +
                   " complete",
               ),
-              badge(coverage(x) + "%"),
-            );
+              btn(coverage(x) + "%", "teaching:" + db.courses.indexOf(x), "", "rowLink"),
+            ) + "</div>";
           }),
       ) +
       card(
@@ -552,7 +609,7 @@ function render() {
           ) +
           item("Remove all current data", btn("Start fresh", "reset")),
       );
-  if (page === 8) html += account();
+  if(page===8)html=card(row("<h2>Workspace settings</h2>",btn("Academic Analytics","go:7","ChartColumn"))+(admin?row(btn("Administration & indexing","go:22","Settings"),btn("Document processing","go:23","FileText")):""))+html+account();
   if (page === 5 && doc) html = paperView();
   if (page === 5 && !doc) {
     if (examState.course !== c.bankId) examState = { course: c.bankId };
@@ -561,9 +618,42 @@ function render() {
   main.innerHTML = "<section>" + html + "</section>";
   paint();
   bindViews();
+  if(page===0)bindCurriculum(main,{
+    course:previewSubject||c,render,mind:launchMind,cloud,paint,icon,esc,
+    generate:concept=>{
+      const course=c;
+      openDraftDrawer({course,cloud,topics,concept,field,form,modal,esc,day,profile,addQuestions,isCurrent:()=>course===c&&db.courses.includes(course)})
+    },
+    pick(n){
+    const entry=directory.courses[n]
+    previewSubject=entry.catalogue?entry:null
+    if(previewSubject)render()
+    else switchCourse(n,0)
+    }
+  });
+  if(page===1) teaching($(".teaching"),{db,c,topics,day,btn,icon,esc,paint,switchCourse,save,cloud,unit});
+  if (page === 16 || page === 17) {
+    const root = $(".subject-master");
+    import("./catalog/ui.js").then(({ mount }) => {
+      if (!root.isConnected) return;
+      mount(root, {db, cloud, paint, btn, save, icon,state:catalogState, startTopics:page===17, esc, form, field, openCourse(course) {
+        if (!db.courses.includes(course)) db.courses.push(course);
+        index = db.courses.indexOf(course);
+        segment = segments.indexOf("Engineering");
+        scope = "";
+        src = pos = topic = 0;
+        page = 1;
+        doc = null;
+        render();
+      }});
+    }).catch(() => {root.textContent = "Could not load the catalogue. Reload to retry.";});
+  }
   if (page === 5 && !doc) mountExams($(".exam"), {c,db,cloud,field,form,save,render,state:examState,flush:()=>queue});
-  if (page === 4) {
-    if (bankState.course !== c.bankId) bankState = { course: c.bankId };
+  if (page === 4 || main.querySelector(".cx .bank")) {
+    if (bankState.course !== c.bankId) {
+      bankState = { course: c.bankId };
+      if(page===0) bankState.chapter=c.chapters[workbench(c).chapter]?.name;
+    }
     mountBank($(".bank"), {
       c,
       cloud,
@@ -625,11 +715,12 @@ function render() {
         render();
       },
     });
-  if (page === 13)
+  if (page === 13 || main.querySelector(".cx .libRoot") || (page===23&&admin))
     renderLibrary($(".libRoot"), {
       course: c,
       cloud,
       esc,
+      administrative:page===23,
       select: selectSource,
       refresh: refreshJob,
       upload: () => uploadSource(false),
@@ -649,25 +740,25 @@ function render() {
     launch.className = "primary";
     launch.textContent = "Mind Mapping Canvas";
     main.querySelector(".vhead").append(launch);
-    launch.onclick = async () => {
-      launch.disabled = true;
+    const diagrams = document.createElement("button");
+    diagrams.className = "primary";
+    diagrams.textContent = "Diagram Studio";
+    main.querySelector(".vhead").append(diagrams);
+    if (page===12&&cloud.role !== "Viewer")
+      main.querySelector(".vhead").insertAdjacentHTML("beforeend",btn("Workbook Generator","workbook","BookOpen"));
+    diagrams.onclick = async () => {
+      diagrams.disabled = true;
       try {
-        await queue;
-        if (!cloud.user) {
-          const existing = JSON.parse(localStorage.getItem(key) || 'null');
-          if (!existing || !existing.courses[index]?.bankId) localStorage.setItem(key, JSON.stringify(db));
-        }
-        const {openMind} = await import("./mind-mapping/studio.js");
-        const ensureCourse = async () => {
-          if (!cloud.user || cloud.role !== "Owner") return;
-          await queue;
-          await cloud.ensureMapCourse(c.bankId, JSON.stringify(db));
-        };
-        await openMind({db,c,cloud,save,ensureCourse});
+        const { openDiagrams } = await import("./diagram-studio/studio.js");
+        if (!cloud.user && !localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(db));
+        openDiagrams(c, cloud.user?.uid || "local");
       } catch (error) {
         alert(error.message);
-      } finally { launch.disabled = false; }
+      } finally {
+        diagrams.disabled = false;
+      }
     };
+    launch.onclick = () => launchMind(launch);
   }
   if ($("#filter"))
     $("#filter").onchange = (e) => {
@@ -696,6 +787,7 @@ function filter() {
 }
 
 function form(label, body, callback, submit = "Save") {
+  modal.classList.toggle("cxDrawer",page===0);
   modal.innerHTML =
     "<form>" +
     title(label, btn("", "close", "X", "link")) +
@@ -719,7 +811,7 @@ function form(label, body, callback, submit = "Save") {
       modal.close();
       if (!["Switch workspace", "Manage access"].includes(label)) save();
     } catch (err) {
-      $("[role=alert]").textContent = err.message;
+      modal.querySelector("[role=alert]").textContent = err.message;
     } finally {
       button.disabled = false;
       close.disabled = false;
@@ -762,14 +854,50 @@ document.addEventListener("click", async (e) => {
     if (!e.target.closest("aside")) $("aside").classList.remove("open");
     return;
   }
-  const [a, b] = action.split(":"),
-    i = Number(b),
+  const [a, b] = action.split(":");
+  if (a === "menu") {
+    if (matchMedia("(max-width: 900px)").matches) $("aside").classList.toggle("open");
+    else document.body.classList.toggle("navCollapsed");
+    return;
+  }
+  $("aside").classList.remove("open");
+  if (a === "home") {
+    workspace.mode = "teacher";
+    workspace.allResources = true;
+    Object.assign(workbench(previewSubject || c), {chapter:0,topic:0,whole:false,folded:false});
+    page = 0;
+    render();
+    return;
+  }
+  if(a==="mode"){
+    if(b!=="teacher" && cloud.user && cloud.role!=="Owner" && !cloud.publisher)return;
+    workspace.mode=b;
+    if (b === "teacher") workspace.allResources = true;
+    page=0;
+    render();
+    return;
+  }
+  if(a==="extendCBSE" && !previewSubject && cloud.role!=="Viewer"){
+    const update=curriculumUpdate(c)
+    if(update && confirm("Append missing CBSE chapters and topics? Existing lessons, questions and progress will be kept.")){
+      update.apply()
+      save()
+    }
+    return
+  }
+  if(previewSubject && (a==="mindMaps"||a==="workbook"||a==="useSubject"||a==="upload"||(a==="go" && ![0,8,16,17].includes(+b)))){
+    if(cloud.role==="Viewer")return alert("Choose a workspace subject or ask a teacher to add this catalogue subject.")
+    activateSubject();
+    if(a==="useSubject"){save();return}
+  }
+  if (a === "mindMaps") return launchMind(e.target.closest("button"));
+  if(a==="go" && +b!==0)previewSubject=null;
+  const i = Number(b),
     ch = c.chapters,
     x = ch[i] || {},
     bank = page === 4,
     arr = bank ? c.questions : c.lessons,
     q = arr[i] || {};
-  $("aside").classList.toggle("open", a === "menu");
   modal.close();
   if (
     cloud.role === "Viewer" &&
@@ -782,6 +910,7 @@ document.addEventListener("click", async (e) => {
       "close",
       "help",
       "workspace",
+      "teaching",
       "inspect",
       "practice",
       "segment",
@@ -797,8 +926,17 @@ document.addEventListener("click", async (e) => {
     !a.startsWith("source-")
   )
     return alert("This workspace is read-only.");
+  if (a === "workbook" || ((a === "practice" || (a === "open" && page === 6)) && c.sheets[i]?.workbook)) {
+    try {
+      const {openWorkbook} = await import("./workbook/studio.js");
+      openWorkbook({c,cloud,school:db.name,existing:a==="workbook"?null:c.sheets[i],initialChapter:page===0?c.chapters[workbench(c).chapter]?.name:null,save:()=>save(true),render,download});
+    } catch (error) { alert(error.message); }
+    return;
+  }
   if (await extra(a, i)) return;
   if (a === "go") {
+    if(i===22){scope="";segment=0}
+    if([22,23].includes(i)&&cloud.user&&cloud.role!=="Owner")return;
     if (page !== 10 || i !== 11) pos = 0;
     src = topic = 0;
     query = "";
@@ -843,8 +981,8 @@ document.addEventListener("click", async (e) => {
       (d) => Object.assign(db, d),
     );
   if (a === "course") {
-    const t = db.courses[i] || {};
-    const defaultSegment = t.segment || segments[segment || 1];
+    const t = db.courses[i] || (previewSubject?{...previewSubject,subject:""}:{});
+    const defaultSegment = t.segment || (page===0?seg(c):segments[segment || 1]);
     const preset = (group) =>
       ({
         School: ["School", "School", "CBSE"],
@@ -863,7 +1001,7 @@ document.addEventListener("click", async (e) => {
       field(
         "segment",
         "Education segment",
-        t.segment || segments[segment || 1],
+        defaultSegment,
         segments.slice(1),
       ) +
         field("institution", "Institution name", t.institution || db.name) +
@@ -882,6 +1020,7 @@ document.addEventListener("click", async (e) => {
           "text",
           false,
         ) +
+        field("stream","Stream",t.stream||"","text",false)+field("regulation","Regulation",t.regulation||"","text",false)+field("branch","Branch",t.branch||"","text",false)+
         field("subject", "Subject / course / learning area", t.subject) +
         field("grade", "Class / programme / qualification", t.grade).replace(
           "<input",
@@ -900,6 +1039,7 @@ document.addEventListener("click", async (e) => {
         src = pos = topic = 0;
         doc = null;
         focus = "";
+        previewSubject=null;
         if (b) Object.assign(t, d);
         else
           index =
@@ -916,6 +1056,15 @@ document.addEventListener("click", async (e) => {
     const fields = $("dialog form").elements;
     for (const control of [fields.stage, fields.institutionType, fields.board])
       control.onchange = () => (control.dataset.chosen = "yes");
+    const adaptFields=()=>{
+      for(const name of ["stream","regulation","branch"]){
+        const input=fields[name]
+        input.disabled=fields.segment.value!==(name==="stream"?"Higher Secondary":"Engineering")
+        input.closest("label").hidden=input.disabled
+      }
+    }
+    adaptFields()
+    fields.segment.addEventListener("change",adaptFields)
     if (!b)
       fields.segment.onchange = () => {
         const [stage, kind, board] = preset(fields.segment.value);
@@ -928,6 +1077,7 @@ document.addEventListener("click", async (e) => {
       if (grades.slice(0, 3).includes(fields.grade.value)) {
         fields.stage.value = "Early years";
         fields.segment.value = "School";
+        adaptFields();
       }
     };
   }
@@ -996,6 +1146,13 @@ document.addEventListener("click", async (e) => {
         }
       },
     );
+  if(a==="detail"){
+    const list=topics(x)
+    form(x.name,list.map((title,j)=>{const t=x.topicDetails?.find(v=>v.title===title);return "<b>"+esc(title)+"</b>"+field("sub"+j,"Subtopics, one per line",t?.subtopics.join("\n")||"","area",false)+field("concept"+j,"Concepts, one per line",t?.concepts.join("\n")||"","area",false)}).join(""),d=>{
+      const lines=v=>[...new Set(v.split("\n").map(t=>t.trim()).filter(Boolean))]
+      x.topicDetails=list.map((title,j)=>({title,subtopics:lines(d["sub"+j]),concepts:lines(d["concept"+j])}))
+    })
+  }
   if (a === "chapter")
     form(
       unit,
@@ -1011,7 +1168,16 @@ document.addEventListener("click", async (e) => {
             !ch.some((t) => t !== x && t.name === d.name),
           "Enter topics and a unique title.",
         );
-        for (const t of [...c.lessons, ...c.questions])
+        if(x.breakdown && (x.topics!==d.topics || +x.periods!==+d.periods)){
+          const before=topics(x),after=topics(d)
+          const removed=before.filter(t=>!after.includes(t))
+          if(removed.length && !confirm("Remove recorded progress and notes for "+removed.join(", ")+"?")) throw Error("Edit cancelled.")
+          const plans=distribute({...d,actual:0,done:0},after.length)
+          x.breakdown=after.map((name,j)=>({...plans[j],...x.breakdown[before.indexOf(name)],plan:plans[j].plan}))
+          x.done=x.breakdown.filter(t=>t.complete).length
+          x.actual=x.breakdown.reduce((n,t)=>n+t.taught,0)
+        }
+        for (const t of [...c.lessons, ...c.questions, ...(c.teachingNotes||[])])
           if (t.chapter === x.name) t.chapter = d.name;
         Object.assign(x, d, {
           done: Math.min(x.done || 0, topics(d).length),
@@ -1029,7 +1195,13 @@ document.addEventListener("click", async (e) => {
         String(x.done),
         Array.from({ length: topics(x).length + 1 }, (_, j) => String(j)),
       ) + field("actual", "Periods taught", x.actual, "number"),
-      (d) => Object.assign(x, { actual: +d.actual, done: +d.done }),
+      (d) => {
+        if(x.breakdown && (+d.actual!==+x.actual || +d.done!==+x.done)){
+          if(!confirm("Redistribute teaching periods and completed topics in syllabus order? Topic notes will be retained."))throw Error("Update cancelled.")
+          x.breakdown=distribute({...x,breakdown:null,actual:+d.actual,done:+d.done},topics(x).length).map((t,j)=>({...x.breakdown[j],...t}))
+        }
+        Object.assign(x, { actual: +d.actual, done: +d.done })
+      },
     );
   if (
     ["lesson", "question", "paper", "sheet", "ai", "bulk"].includes(a) &&
@@ -1039,7 +1211,7 @@ document.addEventListener("click", async (e) => {
   const chapter = field(
     "chapter",
     unit,
-    q.chapter || (page === 11 ? c.chapters[pos]?.name : focus),
+    q.chapter || (page===0 ? c.chapters[workbench(c).chapter]?.name : page === 11 ? c.chapters[pos]?.name : focus),
     names(),
   );
   const periods = field("periods", "Periods", q.periods || 1, "number");
@@ -1048,7 +1220,7 @@ document.addEventListener("click", async (e) => {
       "Lesson plan",
       chapter +
         field("date", "Start date", q.date || day(), "date") +
-        field("span", "Schedule", q.span, ["Daily", "Weekly", "Monthly"]) +
+        field("span", "Schedule", q.span, ["Daily", "Weekly", "Chapter-wise", "Monthly"]) +
         periods +
         field(
           "body",
@@ -1059,8 +1231,8 @@ document.addEventListener("click", async (e) => {
       (d) => {
         check(+d.periods > 0, "Enter positive periods.");
         if (q.done) throw Error("Completed lessons are locked.");
-        c.lessons[i >= 0 ? i : c.lessons.length] = { ...d, approved: false };
-        page = 3;
+        c.lessons[i >= 0 ? i : c.lessons.length] = { ...(d.chapter===q.chapter?q:{}), ...d, approved: false };
+        if(page!==0)page = 3;
         focus = "";
       },
     );
@@ -1243,7 +1415,7 @@ function designer(paper, selected) {
     names()
       .map(
         (n, i) =>
-          "<tr><td>" +
+          '<tr data-row="details" tabindex="0"><td>' +
           esc(n) +
           "</td>" +
           levels
@@ -1366,7 +1538,8 @@ function designer(paper, selected) {
         used: used || 0,
       };
       (paper ? c.papers : c.sheets).unshift(doc);
-      page = paper ? 5 : 6;
+      if(page===0&&!paper)doc=null;
+      else page = paper ? 5 : 6;
       keyView = false;
     },
     "Generate",
@@ -1558,14 +1731,16 @@ function switchCourse(n, p = page) {
   render();
 }
 function shell() {
+  document.body.classList.toggle("teacherHome",page===0&&workspace.mode!=="admin");
   document.body.classList.toggle("dark", [10, 11].includes(page));
+  document.body.classList.toggle("curriculumView",page===0)
   const nav = [
-    [0, "Academic Command Center", "House"],
+
     [9, "Curricula & Syllabi", "FileText"],
-    [10, "Knowledge Brain", "BrainCircuit"],
-    [15, "Knowledge Graph", "Network"],
     [14, "Academic Search", "Search"],
     [13, "Source Library", "Library"],
+    [16, "Subject Master", "Library"],
+    [17, "Topics Studio", "Network"],
     [1, "Subjects & Topics", "Layers"],
     [4, "Question Bank", "Library"],
     [6, "Worksheet Studio", "Copy"],
@@ -1577,21 +1752,42 @@ function shell() {
     [2, "Syllabus Tracker", "Activity"],
     [12, "Tools", "Network"],
   ];
+  const homeClass = mode => page === 0 && workspace.mode === mode ? "active" : "";
+  const teacher = page === 0 && workspace.mode === "teacher";
+  $("aside").classList.toggle("teacherNav", teacher);
+  const primaryIds = [9,14,4,11,5,2,8];
+  const navigation = nav.filter(([id]) => !teacher || !primaryIds.includes(id));
   $("aside").innerHTML =
-    '<div class="brand">' +
+    '<button type="button" class="brand" aria-label="Academic Studio home" data-action="go:0">' +
     icon("GraduationCap") +
-    "<div>Academic Studio™<small>by Indian Servers</small></div></div>" +
-    nav
+    "<span>Academic Studio™<small>by Indian Servers</small></span></button>" +
+    (teacher
+      ? btn("Home","home","House",workspace.allResources ? "active" : "") +
+        btn("Teacher Workspace","mode:teacher","BookOpen",workspace.allResources ? "" : "active") +
+        btn("Curricula & Syllabi","go:9","FileText") +
+        btn("Academic Search","go:14","Search") +
+        btn("Question Bank","go:4","Layers") +
+        btn("Workbook Studio","workbook","BookMarked") +
+        btn("Lesson Planning","go:11","CalendarDays") +
+        btn("Question Paper Studio","go:5","BookMarked") +
+        btn("Mind Maps","mindMaps","Network") +
+        btn("Syllabus Tracker","go:2","Activity") +
+        "<hr>" + btn("Settings","go:8","Settings") +
+        '<details><summary>More tools</summary>'
+      : btn("Teacher workspace","mode:teacher","BookOpen")) +
+    (cloud.publisher?btn("Review & publish","mode:review","ShieldCheck",homeClass("review")):"") +
+    (!cloud.user || cloud.role === "Owner" || cloud.publisher
+      ? btn("Academic Command Center","mode:admin","House",homeClass("admin")) : "") +
+    navigation
       .map(([id, name, s]) =>
         btn(name, "go:" + id, s, page === id ? "active" : ""),
       )
       .join("") +
     "<hr>" +
     btn("Add course", "course", "Plus") +
-    btn("Upload syllabus", "upload", "CloudUpload") +
     '<div class="bottom">' +
     btn(cloud.user ? "Sign out" : "Google sign-in", "auth", "ShieldCheck") +
-    "<small>Powered by Indian Servers Pvt. Ltd.</small></div>";
+    "<small>Powered by Indian Servers Pvt. Ltd.</small></div>" + (teacher ? "</details>" : "");
   $("header").innerHTML =
     '<div class="row">' +
     btn("", "menu", "PanelLeft", "toggle") +
@@ -1629,6 +1825,14 @@ function shell() {
     btn("", "help", "CircleHelp", "link") +
     btn(cloud.user?.email || "Local workspace", "go:8", "School") +
     "</div>";
+  if ([1,16,17].includes(page)) {
+    const head=$("header");
+    head.firstElementChild.innerHTML='<button class="studioBrand" data-action="go:0" title="Home"><i></i><span>Academic Studio™<small>by Indian Servers</small></span></button>'+icon("Landmark")+"<b>"+esc(db.name)+"</b>";
+    head.firstElementChild.insertAdjacentHTML("afterbegin",btn("","menu","PanelLeft","studioMenu"));
+    if(page!==1) head.querySelector("#course")?.remove();
+    head.lastElementChild.insertAdjacentHTML("afterbegin",icon("CalendarDays")+" AY "+esc(db.year));
+  }
+  $("header [data-action=menu]")?.setAttribute("aria-label","Toggle navigation");
   if ($("#course"))
     $("#course").onchange = (e) => switchCourse(+e.target.value);
 }
@@ -1709,7 +1913,6 @@ function dashboard() {
           "</strong></div></div>",
       )
       .join("") +
-    primary("Upload syllabus", "upload", "CloudUpload") +
     "</div>";
   const work = panel(
     "Curriculum Workspaces",
@@ -1717,8 +1920,9 @@ function dashboard() {
     '<div class="scroll"><table><thead><tr><th>Curriculum</th><th>Syllabus progress</th><th>Knowledge readiness</th><th>Action</th></tr></thead><tbody>' +
       courses
         .map(
-          (x) =>
-            '<tr><td><div class="flex">' +
+          (x) => {
+            const action = "workspace:" + db.courses.indexOf(x);
+            return '<tr data-row="workspace"><td><div class="flex">' +
             tile(segments.indexOf(seg(x)), "BookOpen") +
             info(
               x.grade + " · " + x.subject,
@@ -1741,8 +1945,9 @@ function dashboard() {
             "<small>" +
             count(x) +
             " indexed topics</small></td><td>" +
-            btn("Open", "workspace:" + db.courses.indexOf(x)) +
-            "</td></tr>",
+            btn("Open", action) +
+            "</td></tr>";
+          },
         )
         .join("") +
       "</tbody></table></div>" +
@@ -1783,9 +1988,9 @@ function dashboard() {
     list(
       courses,
       (x) =>
-        '<div class="item">' +
+        '<div class="item" data-row="link">' +
         row(
-          "<span>" + esc(x.subject) + "</span>",
+          btn(x.subject, "workspace:" + db.courses.indexOf(x), "", "rowLink"),
           "<b>" + coverage(x) + "%</b>",
         ) +
         bar(coverage(x), "#4537bc") +
@@ -1878,8 +2083,7 @@ function builder() {
   )
     return (
       row(
-        "<h1>Syllabus Upload & Curriculum Builder</h1>",
-        primary("Upload syllabus", "upload", "CloudUpload"),
+        "<h1>Curriculum Builder</h1>",
       ) +
       card(
         info(s.name, s.status) + btn("Open Source Library", "inspect:" + src),
@@ -1941,12 +2145,11 @@ function builder() {
             '<button class="primary">Save edits</button>',
           ) +
           "</form>"
-      : "<p>Add a syllabus and select a unit to review its topics.</p>",
+      : "<p>Choose a subject and select a unit to review its topics.</p>",
   );
   return (
     row(
-      "<h1>Syllabus Upload & Curriculum Builder</h1>",
-      primary("Upload syllabus", "upload", "CloudUpload"),
+      "<h1>Curriculum Builder</h1>",
     ) +
     card(
       row(
@@ -2121,7 +2324,7 @@ function planner() {
               .map(
                 (n, j) =>
                   '<p class="branch">' +
-                  (j < u.done ? "✓ " : "○ ") +
+                  ((u.breakdown?.[j]?.complete ?? (j < u.done)) ? "✓ " : "○ ") +
                   esc(n) +
                   "</p>",
               )
@@ -2290,6 +2493,15 @@ function capture() {
     );
 }
 function bindViews() {
+  // Record lists use cards or divs instead of native table rows.
+  for (const button of main.querySelectorAll(
+    '.item button:is([data-action^="source:"],[data-action^="source-"],[data-action^="unit:"]), .card button[data-action^="open:"]',
+  )) {
+    const record = button.closest(".item, .card");
+    if (!record || record.querySelectorAll("button").length !== 1) continue;
+    record.dataset.row = "link";
+    button.classList.add("rowLink");
+  }
   if (cloud.role === "Viewer") {
     main
       .querySelectorAll("#editor input,#editor textarea,#editor button")
@@ -2350,7 +2562,7 @@ async function extra(a, i) {
   } else if (a === "help")
     form(
       "Academic Studio",
-      "<p>Choose a course or add one. Upload a syllabus, edit each unit, then approve it to make its topics available for lessons and assessments. Sample courses can be cleared in Settings.</p>",
+      "<p>Choose a course or add one. Choose a mapped subject, edit each unit, then approve it to make its topics available for lessons and assessments. Sample courses can be cleared in Settings.</p>",
     );
   else if (a === "segment") {
     segment = i;
@@ -2362,6 +2574,7 @@ async function extra(a, i) {
     if (n >= 0) index = n;
     render();
   } else if (a === "workspace") switchCourse(i, 9);
+  else if (a === "teaching") switchCourse(i, 1);
   else if (a === "practice") {
     doc = c.sheets[i];
     page = 6;
@@ -2376,7 +2589,7 @@ async function extra(a, i) {
     src = i;
     pos = 0;
     const target = sources(db.courses[index])[i];
-    page =
+    page = page===22 && target?.status && target.status!=="completed"?23:
       (target?.kind && target.kind !== "Syllabus") ||
       (target?.status && target.status !== "completed")
         ? 13

@@ -1,0 +1,202 @@
+{
+  "jeff101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff101.pdf",
+    "sha256": "2554abf66b90cc88e8df1ac85d670098842180780fd2ff549cddd6c1dd81e69a",
+    "pages": 15
+  },
+  "jeff102": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff102.pdf",
+    "sha256": "10f97cb3c26f8bd3c26735fb5025d9c19d45ed95a28cc17017961328622a7e06",
+    "pages": 16
+  },
+  "jeff103": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff103.pdf",
+    "sha256": "074ad18280788501a648232cb6afc89e3322a6b9ca5d2c66e4c87aedfb202b24",
+    "pages": 16
+  },
+  "jeff104": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff104.pdf",
+    "sha256": "5cd74b1bdfb065d0659dec0b0b0a303c09ba00e1155e0b0408c6a69062c8b394",
+    "pages": 15
+  },
+  "jeff105": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff105.pdf",
+    "sha256": "16d0fd9ebf13d20bc4768ad0f423270779253706d2e06aa40c9080475850af3d",
+    "pages": 17
+  },
+  "jeff106": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff106.pdf",
+    "sha256": "44935ba5b724155989696a9541f56957f38b22a55e9978b31d289ef550340972",
+    "pages": 14
+  },
+  "jeff107": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff107.pdf",
+    "sha256": "960643fa97f13ce5cd525072a0958ae9e7a6e397f024a88ba51529761ab72f25",
+    "pages": 17
+  },
+  "jeff108": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff108.pdf",
+    "sha256": "0f27cf046f3612343f2cc69eff517884a29109f86d8e8c4fa30b98238c4503d1",
+    "pages": 9
+  },
+  "jeff109": {
+    "url": "https://ncert.nic.in/textbook/pdf/jeff109.pdf",
+    "sha256": "e782b17e4a777d8dcaa7624c1787d78fc3c54d7e8282aea2253fbe3b983f9f0f",
+    "pages": 21
+  },
+  "jefp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp101.pdf",
+    "sha256": "3d50844b467bcef9999c5e7f546961b3b59e07d648da2232edea8efdc9862a75",
+    "pages": 7
+  },
+  "jefp102": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp102.pdf",
+    "sha256": "7c7f970e6ddbb6bb788a84a9a9155d5968fb959bfb6083209201a0aeced64732",
+    "pages": 6
+  },
+  "jefp103": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp103.pdf",
+    "sha256": "dde2cdab9421007e8e67590cf37fad4a37c6c8485198e6a7f7fb41648e56bec1",
+    "pages": 6
+  },
+  "jefp104": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp104.pdf",
+    "sha256": "845248dbedb3e31653d52079d007e22bb24db30e7b9ef151c517384594c8d4c3",
+    "pages": 6
+  },
+  "jefp105": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp105.pdf",
+    "sha256": "c755ca80fd636278f8ab52fd3664a6daf5d562deb50c48a264d7f43747714bff",
+    "pages": 6
+  },
+  "jefp106": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp106.pdf",
+    "sha256": "536bd5d1ef3c7554ff542b226b77ae858b529988a4a147b9daaa594ae48e1856",
+    "pages": 7
+  },
+  "jefp107": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp107.pdf",
+    "sha256": "baa56a8ec6b7db03398277617e3ac71332148b707f93ce6a173120aca6d653fc",
+    "pages": 8
+  },
+  "jefp108": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp108.pdf",
+    "sha256": "73354f49a491cd05224eea35dccc605c671aada9aa2050969a21401583121afa",
+    "pages": 9
+  },
+  "jefp109": {
+    "url": "https://ncert.nic.in/textbook/pdf/jefp109.pdf",
+    "sha256": "b8a8f1aa4cda28cdfbe44e607bc77df4a983073a6ea67b8de8dbae50c192c004",
+    "pages": 15
+  },
+  "jess101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+    "sha256": "e2d7e9e470c73663740410bcd5449cd2cbf3efb348c6ffc0791b8cee0da734b7",
+    "pages": 12
+  },
+  "jess102": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+    "sha256": "bab59f420ede000bb0a8ed63ad1f47bd91c30d7393031fd31a9d98badd66d913",
+    "pages": 6
+  },
+  "jess103": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+    "sha256": "87d91ba2705d8dab1ac3f8d74c3894a817f5d0298fd7f279d1227f9256f0b1f4",
+    "pages": 11
+  },
+  "jess104": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+    "sha256": "21d1701bba940254c63db5323cdcfee573e4bd4ec634469f99d08c113a5527c8",
+    "pages": 12
+  },
+  "jess105": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+    "sha256": "f402073762eb9dfd498fd321d4d845a780b80d38f46959c3d95ed5a77eb6b60d",
+    "pages": 16
+  },
+  "jess106": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+    "sha256": "0817faa6575c3e105bd9a8602583b9b08ac52372b9e94e75c272fb3326136d38",
+    "pages": 13
+  },
+  "jess107": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+    "sha256": "2628173d9d44300322440a320f7a8760d71d5195b902428435477d16c6ad01d4",
+    "pages": 13
+  },
+  "jess201": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess201.pdf",
+    "sha256": "71b7fe176e08262fb1f1557f5d957627197ccd15ce33d921db0e3856293cd75f",
+    "pages": 16
+  },
+  "jess202": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess202.pdf",
+    "sha256": "cf6e80d49b63de2c17afdb7f40f50a1325e15160dc6380e8d485ddaf1e58dc70",
+    "pages": 20
+  },
+  "jess203": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess203.pdf",
+    "sha256": "a17121d9eb2efc4331fd3b98a5a17ae0bc3f0e207e56e15c029925036fe82436",
+    "pages": 16
+  },
+  "jess204": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess204.pdf",
+    "sha256": "1cf9afb74054c7d02be075b4967a015b7f34f4bf684832fc8d6acf8105eaa071",
+    "pages": 20
+  },
+  "jess205": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess205.pdf",
+    "sha256": "8e636f4222d3d2169b8a1982a3693d47efc4ab43dbec88a96f1e2681a270ac3b",
+    "pages": 19
+  },
+  "jess301": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess301.pdf",
+    "sha256": "b66dc3c971b610d0d56046450e23d494327f591fcc9afcf4ecdffc46b32252af",
+    "pages": 28
+  },
+  "jess302": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess302.pdf",
+    "sha256": "774b4b9d379b94888a9dd124c079a34c913f845d51ad193b4c5695d3b961a03f",
+    "pages": 22
+  },
+  "jess303": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess303.pdf",
+    "sha256": "d05d0e3fae418f3e9609410897df1bcfd03db9c1b8278ab4e5545ac32efb1de3",
+    "pages": 28
+  },
+  "jess304": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess304.pdf",
+    "sha256": "4d9221dd6d954eb57c151e549405bfbaa1a9668ef7ec80e15fad70d371541fb4",
+    "pages": 24
+  },
+  "jess305": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess305.pdf",
+    "sha256": "b51d5a431f0624a7a7a68242dd02f150c3d6ebf2c6b3645f4270103bdc497f89",
+    "pages": 26
+  },
+  "jess401": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess401.pdf",
+    "sha256": "f196321f2b8b61df09cb2cf49684e950d8ad1a52aef26388af07b4467e7823e5",
+    "pages": 12
+  },
+  "jess402": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess402.pdf",
+    "sha256": "b8e30317fdd6085e679df31b00337119f638c78b9f8748d35f733b48a77623cb",
+    "pages": 16
+  },
+  "jess403": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess403.pdf",
+    "sha256": "29742b10357d4a0787a4a97ce5a4521d732c47ff2a0df6d6909d75b53a692106",
+    "pages": 17
+  },
+  "jess404": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess404.pdf",
+    "sha256": "848863f8ebe983fe81ffff0e19462c8059f35af97788ce6ff7393287699bf7c9",
+    "pages": 17
+  },
+  "jess405": {
+    "url": "https://ncert.nic.in/textbook/pdf/jess405.pdf",
+    "sha256": "f9049b6789da596463e6e2171c8982b0578cab252fb07e741d99f4200095c325",
+    "pages": 12
+  }
+}

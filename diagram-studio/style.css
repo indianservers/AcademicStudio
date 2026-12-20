@@ -1,0 +1,325 @@
+.ds {
+  --ds: #087861;
+  --tint: #e8f7f2;
+  --rule: #e2e8ef;
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: #f7f9fc;
+  display: flex;
+  flex-direction: column;
+  color: #192e43;
+  font:
+    14px/1.5 "Inter Variable",
+    "Segoe UI",
+    sans-serif;
+}
+.ds[data-subject="Chemistry"] {
+  --ds: #424fc4;
+  --tint: #eef0ff;
+}
+.ds :is(input, select, button) {
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  background: white;
+  font: inherit;
+  font-size: 13px;
+  padding: 9px 11px;
+  color: inherit;
+  min-width: 0;
+  margin: 0;
+  box-shadow: none;
+}
+.ds button {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 550;
+  width: auto;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ds button:hover,
+.ds button[aria-pressed="true"] {
+  background: var(--tint);
+  border-color: var(--ds);
+  color: var(--ds);
+}
+.ds button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.ds :focus-visible {
+  outline: 3px solid #498bfa;
+  outline-offset: 2px;
+}
+.ds [data-ds="print"],
+.ds [data-ds="check"] {
+  background: var(--ds);
+  color: white;
+  border-color: var(--ds);
+}
+.ds-head,
+.ds-bar,
+.ds-between,
+.ds-modes,
+.ds-subjects,
+.ds-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ds-head {
+  background: white;
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 22px;
+  flex-wrap: wrap;
+}
+.ds-head b {
+  font-size: 19px;
+  letter-spacing: -0.6px;
+}
+.ds-head > div:first-of-type {
+  padding-left: 10px;
+}
+.ds small {
+  display: block;
+  font-size: 12px;
+  color: #617083;
+  font-weight: 450;
+}
+.ds-spacer {
+  flex: 1;
+}
+.ds-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.ds-browser {
+  width: 316px;
+  background: white;
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+}
+.ds-filters {
+  padding: 16px;
+  display: grid;
+  gap: 9px;
+}
+.ds-filters input,
+.ds-filters select {
+  width: 100%;
+}
+.ds-between {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.ds-subjects button {
+  flex: 1;
+}
+.ds-list {
+  overflow: auto;
+  flex: 1;
+  padding: 0 12px 12px;
+  scrollbar-width: thin;
+}
+.ds-list button {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  white-space: normal;
+  margin: 3px 0;
+  padding: 7px;
+  border-color: transparent;
+}
+.ds-list svg {
+  height: 50px;
+  width: 62px;
+  background: #f7fafd;
+  border-radius: 7px;
+  flex: none;
+}
+.ds-stage {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: 0 clamp(14px, 3vw, 52px) 24px;
+}
+.ds-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f7f9fc;
+  padding: 14px 0;
+  max-width: 1180px;
+  margin: auto;
+}
+.ds-bar [data-ds="browse"] {
+  display: none;
+}
+.ds-content {
+  max-width: 1180px;
+  margin: auto;
+  background: white;
+  border-radius: 18px;
+  border: 1px solid var(--rule);
+  padding: clamp(16px, 2.2vw, 34px);
+  box-shadow: 0 5px 15px #12234805;
+}
+.ds-content h1 {
+  font:
+    700 clamp(24px, 2.4vw, 37px)/1.18 Georgia,
+    serif;
+  margin: 5px 0 0;
+  letter-spacing: -0.5px;
+}
+.ds-content > .ds-between small {
+  color: var(--ds);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+.ds-art {
+  overflow: auto;
+  margin: 10px auto;
+  scrollbar-width: thin;
+}
+.ds-art svg,
+.ds-print svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48vh;
+  margin: auto;
+}
+.ds-art.enlarged svg {
+  min-width: 1280px;
+  max-height: none;
+}
+.ds-content p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.ds-question {
+  background: var(--tint);
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin: 14px 0;
+}
+.ds-question summary {
+  cursor: pointer;
+  color: var(--ds);
+  margin-top: 8px;
+}
+.ds-lines {
+  height: 100px;
+  background: repeating-linear-gradient(transparent 0 30px, #bac8d4 30px 31px);
+}
+.ds-answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.ds-answers label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  margin: 0;
+}
+.ds-answers select {
+  flex: 1;
+}
+.ds-answers [data-right="true"] {
+  border-color: green;
+}
+.ds-answers [data-right="false"] {
+  border-color: #c54747;
+}
+.ds-quiz h3 {
+  margin: 8px 0;
+}
+.ds-link {
+  font-size: 13px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.ds-link select {
+  max-width: min(100%, 410px);
+}
+.ds-print {
+  display: none;
+}
+.ds-status {
+  color: #ad362c;
+}
+@media (max-width: 920px) {
+  .ds-browser {
+    display: none;
+  }
+  .ds.browsing .ds-browser {
+    display: flex;
+    width: 100%;
+  }
+  .ds.browsing .ds-stage {
+    display: none;
+  }
+  .ds-bar [data-ds="browse"] {
+    display: inline-flex;
+  }
+  .ds-head,
+  .ds-bar,
+  .ds-modes {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .ds-head {
+    padding: 8px;
+  }
+  .ds button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .ds-answers {
+    grid-template-columns: 1fr;
+  }
+  .ds-art svg {
+    min-width: 630px;
+  }
+  .ds-head .ds-spacer {
+    flex-basis: 40%;
+  }
+}
+@media print {
+  body.ds-printing > *:not(.ds),
+  .ds-printing .ds > :not(.ds-print) {
+    display: none !important;
+  }
+  body.ds-printing,
+  .ds-printing .ds,
+  .ds-printing .ds-print {
+    display: block !important;
+    position: static !important;
+    background: white;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .ds-print article {
+    break-after: page;
+    break-inside: avoid;
+    padding: 4mm;
+  }
+  .ds-print article:last-child {
+    break-after: auto;
+  }
+  .ds-print svg {
+    max-height: none;
+    margin: 10mm auto;
+  }
+  .ds-print .ds-lines {
+    print-color-adjust: exact;
+  }
+}

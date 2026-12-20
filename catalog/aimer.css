@@ -1,0 +1,73 @@
+.aimerLinks {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  min-width: 0;
+  gap: 6px 14px;
+  margin: 10px 0 14px;
+  padding: 9px 12px;
+  background: #f1f6ff;
+  border-radius: 8px;
+  color: #193961;
+  font:
+    500 14px/1.4 system-ui,
+    sans-serif;
+}
+.aimerLinks .aimerLine,
+.aimerLinks details > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  min-width: 0;
+}
+.aimerLinks strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.aimerLinks a,
+.aimerLinks summary {
+  font: inherit;
+  color: #154bbb;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+.aimerLinks a:hover,
+.aimerLinks summary:hover {
+  text-decoration: underline;
+}
+.aimerLinks a[data-platform]::before {
+  content: "Platform · ";
+  color: #485977;
+}
+.aimerLinks details {
+  margin: 0 0 0 auto;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.aimerLinks details[open] {
+  flex-basis: 100%;
+}
+.aimerLinks details[open] > div {
+  margin-top: 8px;
+  border-top: 1px solid #d5e2f6;
+  padding-top: 8px;
+}
+.aimerLinks details summary {
+  display: list-item;
+  font-size: 13px;
+}
+.aimerLinks details > div a:last-child {
+  color: #425677;
+}
+.lpSide .aimerLinks {
+  font-size: 13px;
+}
+.lpSide .aimerLinks details {
+  margin-left: 0;
+}

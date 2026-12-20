@@ -1,0 +1,57 @@
+{
+  "jhks101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhks101.pdf",
+    "sha256": "4992e8f74143d465b52cf73fe7fdfd2dde9679c4985c9ef4819bdc0537ccefb0",
+    "pages": 9
+  },
+  "jhks108": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhks108.pdf",
+    "sha256": "e12ef2f0ef9887e31d50cc6619bcb5daf69e8f3ea135d38ec7c532fcb7e0b9f7",
+    "pages": 9
+  },
+  "jhkr101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhkr101.pdf",
+    "sha256": "1e17f8390524d6716b99b040a72ef86d502f914e08e965d3e3627bcd831fa0ab",
+    "pages": 9
+  },
+  "jhsp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhsp101.pdf",
+    "sha256": "2279616e8fa5955462e802ca2ad160519e55ae768f3d6e3bcbf5a075ebc5c4a3",
+    "pages": 7
+  },
+  "jhsp108": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhsp108.pdf",
+    "sha256": "9c5adc36cfdea3855c06e162a91b2ff8d727bee39ea6c9bd5920fbb558ea0ddd",
+    "pages": 17
+  },
+  "jhsy101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhsy101.pdf",
+    "sha256": "7683e47478aa45ff4197569537e5f81d35c40698a0a0f1a4d925214071a5b9bb",
+    "pages": 19
+  },
+  "jhsk101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhsk101.pdf",
+    "sha256": "0f4b62509eabcfc436dede8c931b6c9d913e90d8a423d0e7722ec1cd47a0959b",
+    "pages": 12
+  },
+  "jhsk102": {
+    "url": "https://ncert.nic.in/textbook/pdf/jhsk102.pdf",
+    "sha256": "9924c0dc24d526950c1be77bc400a9d7af3118135b1deaca69167d73013f893e",
+    "pages": 9
+  },
+  "jehp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/jehp101.pdf",
+    "sha256": "3f550c1d7dc8ead5f8d844b2e4327f064380238e9f73cb51c0e89988c600a9e1",
+    "pages": 10
+  },
+  "jehp102": {
+    "url": "https://ncert.nic.in/textbook/pdf/jehp102.pdf",
+    "sha256": "a24529d13e0ae985aed146598415930ff30417ad7898a48ff35d7e01c2e966bb",
+    "pages": 12
+  },
+  "jehp103": {
+    "url": "https://ncert.nic.in/textbook/pdf/jehp103.pdf",
+    "sha256": "3f913c709b6d0b9914615c20931fdfd6e7c3d2abe9fa51d3daad923517a5bb8d",
+    "pages": 12
+  }
+}

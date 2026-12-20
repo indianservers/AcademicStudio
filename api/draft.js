@@ -52,6 +52,8 @@ export default async function handler(req, res) {
         file_data: pdf,
       });
     const templates = {
+      relationship:
+        "Choose one option [id,name] that is a Prerequisite, Subtopic or Related concept of the target. Return JSON {id,type,reason} with exact type and a one sentence reason. Use an empty id if none fit.",
       questions:
         "Generate the requested count of original questions and correct worked solutions in the requested language using only the supplied evidence. Return JSON {questions:[{text,options,answer,solution}]}. Put options in an array of strings, never in the stem. For MCQ answer with exact option text. Return an empty array when evidence is insufficient.",
       solution:
@@ -97,12 +99,17 @@ export default async function handler(req, res) {
     if (phase3) {
       const data = JSON.parse(output.text);
       if (
-        phase3 === "questions"
-          ? !Array.isArray(data.questions) || data.questions.length > 20
-          : phase3 === "solution"
-            ? typeof data.answer !== "string" ||
-              typeof data.solution !== "string"
-            : typeof data.body !== "string" || !data.body.trim()
+        phase3 === "relationship"
+          ? typeof data.id !== "string" ||
+            !["Prerequisite", "Subtopic", "Related"].includes(data.type) ||
+            typeof data.reason !== "string" ||
+            data.reason.length > 600
+          : phase3 === "questions"
+            ? !Array.isArray(data.questions) || data.questions.length > 20
+            : phase3 === "solution"
+              ? typeof data.answer !== "string" ||
+                typeof data.solution !== "string"
+              : typeof data.body !== "string" || !data.body.trim()
       )
         return fail(502, "Malformed AI response.");
       return res.json({

@@ -27,7 +27,7 @@ aside {
   flex-direction: column;
   gap: 5px;
   overflow: auto;
-  z-index: 2;
+  z-index: 30;
 }
 header,
 main {
@@ -701,9 +701,14 @@ summary {
 #editor {
   padding-top: 10px;
 }
-@media (min-width: 901px) {
-  .toggle {
+@media screen and (min-width: 901px) {
+  body.navCollapsed > aside,
+  body:not(.navCollapsed) :is(.readyHead .readyLogo, .tpTop .tpBrand, .teachHead .teachBrand, header .studioBrand) {
     display: none;
+  }
+  body.navCollapsed > header,
+  body.navCollapsed > main {
+    margin-left: 0;
   }
 }
 @media (max-width: 1220px) {
@@ -813,4 +818,18 @@ header select {
   header select {
     max-width: 80vw;
   }
+}
+
+[data-row] {
+  cursor: pointer;
+}
+
+
+@media screen {
+  [data-row]:is(:hover,:focus-within) > :is(td,th), :is(.item,.card,.courseRow)[data-row]:is(:hover,:focus-within) { background:#eef2ff; }
+  [data-row]:focus-visible { outline:2px solid #294eda; outline-offset:-2px; }
+  tr[data-row] button.rowLink { padding:0; text-align:left; background:none; border:none; color:#2645ac; white-space:normal; box-shadow:none; }
+  dialog.rowDetails { width:min(520px,92vw); padding:22px; overflow:auto; max-height:85vh; overflow-wrap:anywhere; }
+  .rowDetails dt { font-size:12px; color:#576483; font-weight:600; }
+  .rowDetails dd { margin:4px 0 14px; white-space:pre-wrap; }
 }

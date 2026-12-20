@@ -1,0 +1,342 @@
+{
+  "iemh101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh101.pdf",
+    "sha256": "bd5267d4f51e3ef2c091d3dfe70feffa717e5c2ca3fa010aef0f5bb36e8801e7",
+    "pages": 15
+  },
+  "iemh102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh102.pdf",
+    "sha256": "dbc30792858fa1858d248e4802977cb794b537c1a49f166e2777ea37baf57b02",
+    "pages": 25
+  },
+  "iemh103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh103.pdf",
+    "sha256": "f1b291650c2139f101ef623f124aa7bc4ed654771c9c557334089f08acc697a9",
+    "pages": 27
+  },
+  "iemh104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh104.pdf",
+    "sha256": "c18321e78f4da53ccc2e587a143597678ce0e48f0d7bd31d3a8794684ac1d70e",
+    "pages": 24
+  },
+  "iemh105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+    "sha256": "f35918e40c5d5ca72b1a9499081ab65a46bddbb625d0188a4597fdca9db71393",
+    "pages": 26
+  },
+  "iemh106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh106.pdf",
+    "sha256": "82afd11834306e742e8c33c8f2b6cb85f346372675e76bec906a857175503a54",
+    "pages": 37
+  },
+  "iemh107": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+    "sha256": "1093d94c576a695b1fbc6c04d7e2b98001d67340b54ec5ca5c993df4b5698444",
+    "pages": 19
+  },
+  "iemh108": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh108.pdf",
+    "sha256": "71fa97928a2aeff91b97f5ac3bc9b8efea2a31b186dffcc9a62029932b355d92",
+    "pages": 27
+  },
+  "iemh201": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh201.pdf",
+    "sha256": "116328c911a4b3c957bd3e55ea44a2189fef69f7f0ceebe51142f02ad2ac8763",
+    "pages": 7
+  },
+  "iemh202": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh202.pdf",
+    "sha256": "4a397aad93ec14d38eb881605f5d2d9b9a97d400af3e0ebc14f60370ce84d23f",
+    "pages": 29
+  },
+  "iemh203": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh203.pdf",
+    "sha256": "9944d312bad23619e5c7d2a1b19cfb9bc1cba91b870073a4b4d2c9f7fbe010c5",
+    "pages": 14
+  },
+  "iemh204": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh204.pdf",
+    "sha256": "399b08028cb51d253acd2b9942de49a418fbd159bf330de758603426a24d8fb2",
+    "pages": 34
+  },
+  "iemh205": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh205.pdf",
+    "sha256": "239eebbe7a7cee9b8c19ac466c2d9d4616c52d31c381737637a7055b502abb44",
+    "pages": 38
+  },
+  "iemh206": {
+    "url": "https://ncert.nic.in/textbook/pdf/iemh206.pdf",
+    "sha256": "87bbf662953c453ba91b65b1d6b6fde52a74a552eaba183f0cc2deabd4d9955c",
+    "pages": 42
+  },
+  "iesc101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc101.pdf",
+    "sha256": "dc82ff62186838191296abe19bfef785749ca11f9a7f58d06357043a82702e44",
+    "pages": 7
+  },
+  "iesc103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc103.pdf",
+    "sha256": "a0d1f9b22e6bf084e6ce89d98fa60ec92b956a6f26f3cfdfe2354003d04192fe",
+    "pages": 20
+  },
+  "iesc104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc104.pdf",
+    "sha256": "9a9299f272e2e760b7b58e4ecbf697fd65e51ab0fe181d55c0aff8ce4d19e8a4",
+    "pages": 24
+  },
+  "iesc105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc105.pdf",
+    "sha256": "aad4f4a0a9bcfd429f95454daebaba1ecd10c3e73ce2595250120af60b74b396",
+    "pages": 22
+  },
+  "iesc106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc106.pdf",
+    "sha256": "29b329c7508ffa12ef5114ebe0c9f5602414981aacb7075de37a7869c12351b9",
+    "pages": 22
+  },
+  "iesc107": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc107.pdf",
+    "sha256": "90171eb6b71ddb64de9fc33bbd813dc483a7a284d0a063134edb14ea3567bf38",
+    "pages": 24
+  },
+  "iesc108": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc108.pdf",
+    "sha256": "b400e01b4d4f045c97c2bfee4508cc1dd1d1f43fa455dc0758e6f21b42d10124",
+    "pages": 22
+  },
+  "iesc110": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc110.pdf",
+    "sha256": "0ac97e4f2c0a983147f3d5a4e34df5f776f26de88fa8f4ec4e4eda2272e5f49e",
+    "pages": 24
+  },
+  "iesc111": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc111.pdf",
+    "sha256": "e00c130dbb0b415c435ffc1be89da297057c4a5a5b01d04c4773440d7ca1748d",
+    "pages": 20
+  },
+  "iesc112": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc112.pdf",
+    "sha256": "c3cfe38c7345eb1a9062a9f4d79b236a51b15eba07fb42005e9f4b427402120a",
+    "pages": 24
+  },
+  "iebe101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe101.pdf",
+    "sha256": "49299c57ee26f26387083c15e14b0e0fecda0fbc91080a9ef2e7931263345f6b",
+    "pages": 32
+  },
+  "iebe102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe102.pdf",
+    "sha256": "cd470d6f26fa1e2ec101ce8c13fa2c37aea76fabdd4f95c4022088aace6265a2",
+    "pages": 36
+  },
+  "iebe103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe103.pdf",
+    "sha256": "bf0297633f9bd7b79dd98774d35848b1ddbf32714e9a9c3227f14b81923198aa",
+    "pages": 28
+  },
+  "iebe104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe104.pdf",
+    "sha256": "d373a2a750b480f28b8c0c44a6dde0f671e16bbc0789cd44974b2218172694c1",
+    "pages": 40
+  },
+  "iebe105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe105.pdf",
+    "sha256": "99a27110cd4a9a8578ed04369fad49e9d963b431effb6729d154f478765c28c6",
+    "pages": 32
+  },
+  "iebe106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe106.pdf",
+    "sha256": "a466f854bd359fff95c72fa97a07207020d538d3ad67df293ba35415203f5c6d",
+    "pages": 34
+  },
+  "iebe107": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe107.pdf",
+    "sha256": "f8bca1fdd170db50669c1dd1e29a980e0b9c6ec9f8823c777cf41e98907551a5",
+    "pages": 28
+  },
+  "iebe108": {
+    "url": "https://ncert.nic.in/textbook/pdf/iebe108.pdf",
+    "sha256": "8336a2d385b636c06665a8a91f527e736b7f20a0f5e7fc7446478b57b7d91f63",
+    "pages": 28
+  },
+  "iest101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest101.pdf",
+    "sha256": "b2f6bcdfa113a2aa22b83566c7c10d7675272345bb8e8ee87329ec620e20788b",
+    "pages": 12
+  },
+  "iest103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest103.pdf",
+    "sha256": "304075eec88c0d854645c2a478fff5649abbb53d8b48e753a103aa2e56fb4317",
+    "pages": 22
+  },
+  "iest104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest104.pdf",
+    "sha256": "eaa8f235cd89d4f8800d20a61e970cf3724539da7ba717b786bee84121d47412",
+    "pages": 34
+  },
+  "iest105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest105.pdf",
+    "sha256": "cbe0a93f4ad84104d23be24eecb7e39a17fdb3721968bc0ff048b4a634c7157a",
+    "pages": 42
+  },
+  "iest106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest106.pdf",
+    "sha256": "0c68a44a8e3fd773cf78814061b7299ca355015103255478db5fdbbef7713340",
+    "pages": 24
+  },
+  "iest107": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest107.pdf",
+    "sha256": "14bb378973626e7280dbc09a91815162ff6a4353187bd03b1cff0200a7b077a3",
+    "pages": 22
+  },
+  "iest108": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest108.pdf",
+    "sha256": "613622465160a0f98af38bdbf55c08385ad085c9d747cb736de316db98ce2898",
+    "pages": 12
+  },
+  "iest109": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest109.pdf",
+    "sha256": "09a5428e5111d8e9443ee35157ad352be40fa7a8fcabd04b78fd2095534b4ef4",
+    "pages": 26
+  },
+  "iest201": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest201.pdf",
+    "sha256": "3bbe1e968022d3f964743a45909bdd90f02948e9d82e0e2aa84b5290316fd84b",
+    "pages": 20
+  },
+  "iest203": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest203.pdf",
+    "sha256": "486ac7eb7fbee008d2e1bbc4984228f963c50692785db0d178d3db8edb947cc7",
+    "pages": 36
+  },
+  "iest204": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest204.pdf",
+    "sha256": "78295a61f1f39082cd87da29ccf06cb11da99f7627d3479866fb1b33eb5f30ca",
+    "pages": 26
+  },
+  "iest205": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest205.pdf",
+    "sha256": "f1714b6080798e6a57d586875ca48adcfe11820e935e943180714dd91f00d962",
+    "pages": 18
+  },
+  "iest206": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest206.pdf",
+    "sha256": "c2223e6fb1e181e6afe1c5cb9324900e746d9b07a49fad016ae0f7870ccff750",
+    "pages": 28
+  },
+  "iehp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp101.pdf",
+    "sha256": "ed778773e48afbec963ec2cb607d22bab1e912a771787627c7fc0e93e90877c6",
+    "pages": 28
+  },
+  "iehp102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp102.pdf",
+    "sha256": "dca0aeffcb5952c0c6cd75adb6e456e49cba4b67ca9a663ef9bd88975c828630",
+    "pages": 46
+  },
+  "iehp103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp103.pdf",
+    "sha256": "e7b572f9a5c3531c92277a4e9752e971eb42678ec77849001fef9a005ab440ef",
+    "pages": 20
+  },
+  "iehp104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp104.pdf",
+    "sha256": "242465caf61078e2dd83f9dcccc8e16f96cedc5b132d4325b5014b735b29be64",
+    "pages": 41
+  },
+  "iehp105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp105.pdf",
+    "sha256": "22928d00c0a509481d6c2aaa25edff2fdfec775e7e9b7dab595b58892f2fbc8d",
+    "pages": 17
+  },
+  "iehp106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iehp106.pdf",
+    "sha256": "0c2ce90831be9bfa5c36ca50594da351c9bb68814fb92c102994de632664d5c0",
+    "pages": 60
+  },
+  "iekv101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv101.pdf",
+    "sha256": "a06cb0008514a19b673e54c15b038723647d00516cafa198e20cefb7c7c305fa",
+    "pages": 20
+  },
+  "iekv102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv102.pdf",
+    "sha256": "10e4399c6ad866166187fa7e81cb234248a80a0aa4dd2d7f5fa240c9a6415c97",
+    "pages": 18
+  },
+  "iekv103": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv103.pdf",
+    "sha256": "b31fdd87a67d70471fb2ff38c9585b5c835053f71d9d96360927d1272e999920",
+    "pages": 22
+  },
+  "iekv104": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv104.pdf",
+    "sha256": "2983dfeb376167adcade3848d203fe580d5526df8b820d976b3ed6b92c698ca6",
+    "pages": 8
+  },
+  "iekv105": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv105.pdf",
+    "sha256": "451da05e77ddd181d9517a5a88e288123c8d233768928a113ba6d64406d8eaeb",
+    "pages": 22
+  },
+  "iekv106": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv106.pdf",
+    "sha256": "0f7324f11776e6ffe9ef3101b7cdc7a86b7c96811be28d8eaaf253dde17cc168",
+    "pages": 22
+  },
+  "iekv107": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv107.pdf",
+    "sha256": "4b6c77273295aee324ffb1ba9b8dd70f491cf1b3e2cfea9b9478041796ed71af",
+    "pages": 20
+  },
+  "iekv108": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv108.pdf",
+    "sha256": "affc0c0f1acf78e87da0ce355f078d9f4b06c20fc20f97811ee6af18b8d85c1b",
+    "pages": 8
+  },
+  "iekv109": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv109.pdf",
+    "sha256": "4b630884ccaa6ce3776b15078aa859f506174f0cd726ca7d9a848ad472eb2e19",
+    "pages": 22
+  },
+  "iekv110": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv110.pdf",
+    "sha256": "7ab263aac1a28e57c3ce0b52ed7f116e9ea2b86136e1e9fcc5fe29ec0aa41db3",
+    "pages": 22
+  },
+  "iekv111": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv111.pdf",
+    "sha256": "6cf0ef9013e56fd32b77cc5a57db537beb7a52f58e91559b3a6a62675d78aa9f",
+    "pages": 22
+  },
+  "iekv112": {
+    "url": "https://ncert.nic.in/textbook/pdf/iekv112.pdf",
+    "sha256": "420b0d4a0cd6a37ba4dcbd91828b58e81014e220717c18b23d5c4bf5138c9880",
+    "pages": 10
+  },
+  "ihga101": {
+    "url": "https://ncert.nic.in/textbook/pdf/ihga101.pdf",
+    "sha256": "cf62ce71be1041591f86c599d2cade3b8f4af9503829f612f656a1f21cc6be53",
+    "pages": 29
+  },
+  "ihga102": {
+    "url": "https://ncert.nic.in/textbook/pdf/ihga102.pdf",
+    "sha256": "a2e4342735496b0b7738cbca76c18ef50cd5125d090a2e06ad009eb07dfe6c89",
+    "pages": 15
+  },
+  "ihsh101": {
+    "url": "https://ncert.nic.in/textbook/pdf/ihsh101.pdf",
+    "sha256": "ed70203f2fa1240b224e812d928cd88c63bb4a8bbcbb58278bde9788861d967d",
+    "pages": 8
+  },
+  "ihsh102": {
+    "url": "https://ncert.nic.in/textbook/pdf/ihsh102.pdf",
+    "sha256": "509fb99e6a4641f75d17a7bd264f7fd3cc28ef72ce1bd952c8c11783dc424469",
+    "pages": 13
+  },
+  "iuju101": {
+    "url": "https://ncert.nic.in/textbook/pdf/iuju101.pdf",
+    "sha256": "e0d24e03bc1a5d9fc767f1874e1669bb7a6b314790b43715af907622779cdb94",
+    "pages": 22
+  }
+}

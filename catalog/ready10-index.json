@@ -1,0 +1,373 @@
+{
+ "English - Language and Literature": {
+  "id": "f07f6460813354f3-English-Language-and-Literature",
+  "textbook": [
+   "First Flight · Prose",
+   "First Flight · Poems",
+   "Footprints Without Feet"
+  ]
+ },
+ "Social Science": {
+  "id": "99d21fd5e2fdddb9-Social-Science",
+  "textbook": [
+   "The Rise of Nationalism in Europe",
+   "Nationalism in India",
+   "The Making of a Global World",
+   "The Age of Industrialisation",
+   "Print Culture and the Modern World",
+   "Resources and Development",
+   "Forest and Wildlife Resources",
+   "Water Resources",
+   "Agriculture",
+   "Minerals and Energy Resources",
+   "Manufacturing Industries",
+   "Lifelines of National Economy",
+   "Power-sharing",
+   "Federalism",
+   "Gender, Religion and Caste",
+   "Political Parties",
+   "Outcomes of Democracy",
+   "Development",
+   "Sectors of the Indian Economy",
+   "Money and Credit",
+   "Globalisation and the Indian Economy",
+   "Consumer Rights (project)"
+  ]
+ },
+ "Hindi Course-A": {
+  "id": "b3a032371d151375-Hindi-Course-A",
+  "textbook": [
+   "क्षितिज भाग 2",
+   "कृतिका भाग 2"
+  ]
+ },
+ "Computer Applications": {
+  "id": "ed542a2163192409-Computer-Applications",
+  "textbook": []
+ },
+ "Information Technology": {
+  "id": "e1c72457055a93cb-Information-Technology",
+  "textbook": []
+ },
+ "Artificial Intelligence": {
+  "id": "9b3c9f10e1480362-Artificial-Intelligence",
+  "textbook": []
+ },
+ "Agriculture": {
+  "id": "3d5b04800c52bb1e-Agriculture",
+  "textbook": []
+ },
+ "Apparel": {
+  "id": "3d9338011db36c7c-Apparel",
+  "textbook": []
+ },
+ "Arabic": {
+  "id": "d9e649da8b812c87-Arabic",
+  "textbook": []
+ },
+ "Art Education": {
+  "id": "d792591da99fb291-Art-Education",
+  "textbook": []
+ },
+ "Assamese": {
+  "id": "9abf0a4536e4ee8b-Assamese",
+  "textbook": []
+ },
+ "Automotive": {
+  "id": "f27b452a12b3fbd6-Automotive",
+  "textbook": []
+ },
+ "Bahasa Melayu": {
+  "id": "ea31449f302b2a45-Bahasa-Melayu",
+  "textbook": []
+ },
+ "Banking And Insurance": {
+  "id": "f2b928544077e50e-Banking-And-Insurance",
+  "textbook": []
+ },
+ "Beauty And Wellness": {
+  "id": "acb1ceccfbf36bb4-Beauty-And-Wellness",
+  "textbook": []
+ },
+ "Bengali": {
+  "id": "2c40f9858d8b673e-Bengali",
+  "textbook": []
+ },
+ "Bhoti": {
+  "id": "5eecadbe21a43830-Bhoti",
+  "textbook": []
+ },
+ "Bhutia": {
+  "id": "6d486639df4f005b-Bhutia",
+  "textbook": []
+ },
+ "Bodo": {
+  "id": "c7cc92864eddd92d-Bodo",
+  "textbook": []
+ },
+ "Carnatic Music (Melodic Instruments)": {
+  "id": "a674acdbc3caa693-Carnatic-Music-Melodic-Instruments-",
+  "textbook": []
+ },
+ "Carnatic Music (Percussion Instruments)": {
+  "id": "f685796f914dc8da-Carnatic-Music-Percussion-Instruments-",
+  "textbook": []
+ },
+ "Carnatic Music (Vocal)": {
+  "id": "8ceab69c52b6c17e-Carnatic-Music-Vocal-",
+  "textbook": []
+ },
+ "Data Science": {
+  "id": "294834950192c67c-Data-Science",
+  "textbook": []
+ },
+ "Design Thinking": {
+  "id": "752f6bba679525e4-Design-Thinking",
+  "textbook": []
+ },
+ "Electronics & Hardware": {
+  "id": "5aed649bc7311aea-Electronics-Hardware",
+  "textbook": []
+ },
+ "Elements of Book Keeping and Accountancy": {
+  "id": "40f9c142d1809f4b-Elements-of-Book-Keeping-and-Accountancy",
+  "textbook": []
+ },
+ "Elements of Business": {
+  "id": "d01e13cddbf83c07-Elements-of-Business",
+  "textbook": []
+ },
+ "English Communicative": {
+  "id": "e1056128b56a4413-English-Communicative",
+  "textbook": []
+ },
+ "Food Production": {
+  "id": "f6ea2572a4ebf401-Food-Production",
+  "textbook": []
+ },
+ "Foundation Skills For Sciences (Pharmaceutical & Biotechnology)": {
+  "id": "48da01e69e65991f-Foundation-Skills-For-Sciences-Pharmaceutical-Biotechnology-",
+  "textbook": []
+ },
+ "French": {
+  "id": "624f707f47b3e971-French",
+  "textbook": []
+ },
+ "Front Office Operations": {
+  "id": "bf2b0d18e1484d1c-Front-Office-Operations",
+  "textbook": []
+ },
+ "German": {
+  "id": "d2cb72345ea6e85b-German",
+  "textbook": []
+ },
+ "Gujarati": {
+  "id": "1bc98f0b972c4bd4-Gujarati",
+  "textbook": []
+ },
+ "Gurung": {
+  "id": "f50e3ecfb93415e7-Gurung",
+  "textbook": []
+ },
+ "Health and Physical Education": {
+  "id": "bc39647b3035d4f4-Health-and-Physical-Education",
+  "textbook": [
+   "Physical Fitness",
+   "Games and Sports",
+   "Health and Well-being"
+  ]
+ },
+ "Healthcare": {
+  "id": "09fe7b7c62ea6e14-Healthcare",
+  "textbook": []
+ },
+ "Hindi Course-B": {
+  "id": "da394ab009186a36-Hindi-Course-B",
+  "textbook": [
+   "स्पर्श भाग 2",
+   "संचयन भाग 2"
+  ]
+ },
+ "Hindustani Music (Melodic Instruments)": {
+  "id": "f2dd72fe0a3b0340-Hindustani-Music-Melodic-Instruments-",
+  "textbook": []
+ },
+ "Hindustani Music (Percussion Instruments)": {
+  "id": "e760120ca49f0c35-Hindustani-Music-Percussion-Instruments-",
+  "textbook": []
+ },
+ "Hindustani Music (Vocal)": {
+  "id": "a77b7bc06052c386-Hindustani-Music-Vocal-",
+  "textbook": []
+ },
+ "Home Science": {
+  "id": "dd8ef3bd4e5e9bda-Home-Science",
+  "textbook": []
+ },
+ "Introduction To Financial Markets": {
+  "id": "71cdde1e5335a61a-Introduction-To-Financial-Markets",
+  "textbook": []
+ },
+ "Introduction To Tourism": {
+  "id": "14580058ffed5050-Introduction-To-Tourism",
+  "textbook": []
+ },
+ "Japanese": {
+  "id": "662ade4c9501df7c-Japanese",
+  "textbook": []
+ },
+ "Kannada": {
+  "id": "f4ed31864a6a467d-Kannada",
+  "textbook": []
+ },
+ "Kashmiri": {
+  "id": "78bdc864bb66bb94-Kashmiri",
+  "textbook": []
+ },
+ "Kokborok": {
+  "id": "4d5b1de236e7f68c-Kokborok",
+  "textbook": []
+ },
+ "Lepcha": {
+  "id": "9b4df26e6564c570-Lepcha",
+  "textbook": []
+ },
+ "Limboo": {
+  "id": "5250c612d7c62910-Limboo",
+  "textbook": []
+ },
+ "Malayalam": {
+  "id": "52bd7327c4352483-Malayalam",
+  "textbook": []
+ },
+ "Manipuri": {
+  "id": "46d2e390c169b1d2-Manipuri",
+  "textbook": []
+ },
+ "Marathi": {
+  "id": "0bb3bccb661439de-Marathi",
+  "textbook": []
+ },
+ "Marketing And Sales": {
+  "id": "4d71149c82d1fbb3-Marketing-And-Sales",
+  "textbook": []
+ },
+ "Mizo": {
+  "id": "81829d0f0c0ae68e-Mizo",
+  "textbook": []
+ },
+ "Multi Skill Foundation Course": {
+  "id": "56e043c3b280a928-Multi-Skill-Foundation-Course",
+  "textbook": []
+ },
+ "Multi-Media": {
+  "id": "f785b09b7620e17f-Multi-Media",
+  "textbook": []
+ },
+ "National Cadet Corps (NCC)": {
+  "id": "ede512b7b37b8c8d-National-Cadet-Corps-NCC-",
+  "textbook": []
+ },
+ "Nepali": {
+  "id": "94e6fcbf59340739-Nepali",
+  "textbook": []
+ },
+ "Odia": {
+  "id": "9bc3b9782dc87f5d-Odia",
+  "textbook": []
+ },
+ "Painting": {
+  "id": "49bde3345f3e3a63-Painting",
+  "textbook": []
+ },
+ "Persian": {
+  "id": "0c8171707ff58005-Persian",
+  "textbook": []
+ },
+ "Physical Activity Trainer": {
+  "id": "cfac1d73018b4d03-Physical-Activity-Trainer",
+  "textbook": []
+ },
+ "Punjabi": {
+  "id": "2fc3df41975105d2-Punjabi",
+  "textbook": []
+ },
+ "Rai": {
+  "id": "92a78f253af1cc01-Rai",
+  "textbook": []
+ },
+ "Retail": {
+  "id": "b0db84b96043f5fe-Retail",
+  "textbook": []
+ },
+ "Russian": {
+  "id": "f9d544028b5db5b2-Russian",
+  "textbook": []
+ },
+ "Sanskrit": {
+  "id": "48a87208c5b068fe-Sanskrit",
+  "textbook": [
+   "पठितावबोधनम्"
+  ]
+ },
+ "Sanskrit Communicative": {
+  "id": "d272b7cb1ccd8de6-Sanskrit-Communicative",
+  "textbook": []
+ },
+ "Security": {
+  "id": "0ff10c3a4eed1fef-Security",
+  "textbook": []
+ },
+ "Sherpa": {
+  "id": "09a77a3abc2cecc9-Sherpa",
+  "textbook": []
+ },
+ "Sindhi": {
+  "id": "9a133956c3bf9ade-Sindhi",
+  "textbook": []
+ },
+ "Spanish": {
+  "id": "a7a4f9cc11fcf9aa-Spanish",
+  "textbook": []
+ },
+ "Tamang": {
+  "id": "f4f5abb58032bb9c-Tamang",
+  "textbook": []
+ },
+ "Tamil": {
+  "id": "1c203b9324368241-Tamil",
+  "textbook": []
+ },
+ "Tangkhul": {
+  "id": "d99ee5a7aaab9799-Tangkhul",
+  "textbook": []
+ },
+ "Telugu AP": {
+  "id": "d0738dd20b551016-Telugu-AP",
+  "textbook": []
+ },
+ "Telugu Telangana": {
+  "id": "f6e130e6591cae70-Telugu-Telangana",
+  "textbook": []
+ },
+ "Thai": {
+  "id": "fdf61ea57b9e0ceb-Thai",
+  "textbook": []
+ },
+ "Tibetan": {
+  "id": "6c4f6ab60b3eddb4-Tibetan",
+  "textbook": []
+ },
+ "Urdu Course A": {
+  "id": "bba3f58fa05a52e1-Urdu-Course-A",
+  "textbook": []
+ },
+ "Urdu Course B": {
+  "id": "97a55760a2464240-Urdu-Course-B",
+  "textbook": []
+ },
+ "Work Experience": {
+  "id": "1410fdf6ee51d774-Work-Experience",
+  "textbook": []
+ }
+}

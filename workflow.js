@@ -25,7 +25,7 @@ try {
     });
   };
   await p.goto(server.resolvedUrls.local[0]);
-  await p.locator(".metrics").waitFor();
+  await p.locator(".cx").waitFor();
   await snap("command");
   await click("Lesson Planning");
   await snap("lessons");
@@ -82,7 +82,9 @@ try {
       "Monsoon",
     ],
   ]) {
-    await click("Upload syllabus");
+    await click("Academic Command Center");
+    await click("Source Library");
+    await p.locator('[data-action="upload"]').first().click();
     await p.setInputFiles("dialog input[type=file]", {
       name,
       mimeType: "application/octet-stream",
@@ -278,9 +280,9 @@ try {
     if (format === "PPTX") expect(data.subarray(0, 2).toString()).toBe("PK");
   }
   await p.setViewportSize({ width: 390, height: 840 });
-  for (const n of [0, 9, 10, 11, 5, 13, 14, 15, 4]) {
+  for(const name of ["Curricula & Syllabi","Knowledge Brain","Lesson Planning","Question Paper Studio","Source Library","Academic Search","Knowledge Graph","Question Bank"]){
     await p.locator(".toggle").click();
-    await p.locator('aside [data-action="go:' + n + '"]').click();
+    await click(name);
     expect(
       await p.evaluate(() => document.documentElement.scrollWidth),
     ).toBeLessThanOrEqual(390);

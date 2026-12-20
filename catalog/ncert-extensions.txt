@@ -1,0 +1,14 @@
+Real Numbers|Prime factors|prime|List distinct prime factors of 45.|45 = 3² × 5 so 3 and 5.|Draw a factor tree for 98.|98 = 2 × 49 = 2 × 7².
+Real Numbers|HCF|hcf|Find HCF(20, 30).|20 = 2² × 5 and 30 = 2 × 3 × 5 share 2 × 5 = 10.|Split 32 pencils and 48 pens into the greatest number of identical kits.|HCF is 16, giving two pencils and three pens per kit.
+Real Numbers|LCM|lcm|Find LCM(9, 12).|2² × 3² = 36.|Bells ring together now and then every 10 and 15 minutes respectively. Mark their next coincidence.|The first common positive multiple is 30 minutes.
+Polynomials|Degree|degree|Find the degree of 7x³ + x.|The leading exponent is 3.|Simplify 2x⁵ + 4 − 2x⁵ and find its degree.|The constant 4 has degree zero.
+Polynomials|Zeros|zeroes|Is 3 a zero of x² − 8?|No. Substitution gives 1.|Plot the intercepts of y = x² − 9.|The x-intercepts are (−3, 0), (3, 0) and the y-intercept is (0, −9).
+Polynomials|Factorisation|factor|Factor x² − 25.|Difference of squares gives (x − 5)(x + 5).|Build a rectangle with sides x + 2 and x + 4. Expand its area.|x² + 6x + 8 by adding the four partial products.
+Linear Equations|Graphing|graphical|Where do x = 3 and y = 4 meet?|(3, 4) satisfies both.|Plot y = 2x and y = 6.|At x = 3 both have y = 6.
+Linear Equations|Substitution|substitution|Solve y = 2x and x + y = 9.|3x = 9 gives x = 3, y = 6.|Solve y = x − 1 and 2x + y = 11. Check both equations.|3x = 12 gives x = 4 and y = 3. Both 3 = 4 − 1 and 8 + 3 = 11 hold.
+Linear Equations|Elimination|elimination|Solve x + y = 7 and x − y = 1.|Adding gives 2x = 8 so x = 4, y = 3.|Align and solve 3x + y = 17 and 2x − y = 3.|Adding gives 5x = 20, so x = 4 and y = 5.
+Quadratic Equations|Discriminant|discriminant|Find D for x² + 2x + 5.|4 − 20 = −16.|Compare the roots of x² − 4 and x² + 4 when each equals zero.|D is 16 and −16 respectively, giving two real roots versus none.
+Quadratic Equations|Formula|quadratic formula|Apply the quadratic formula to x² − 3x + 2 = 0.|(3 ± 1)/2 gives 2 and 1.|Solve 2x² − 3x − 2 = 0 and check the product.|(3 ± 5)/4 gives 2 and −1/2. Their product is −1 = c/a.
+Arithmetic Progressions|Sequence|progression|Extend 3, 8, 13 as an AP.|Add 5 to obtain 18.|Tabulate the first five terms starting at 2 with step −3.|2, −1, −4, −7, −10.
+Arithmetic Progressions|Common difference|common difference|Find d for 8, 3, −2.|3 − 8 = −5.|Test whether 2, 5, 8, 12 is an AP.|Differences 3, 3, 4 are unequal.
+Arithmetic Progressions|Sum|sum|Sum 3, 6, 9 and 12.|Two pairs of 15 give 30.|Pair the first ten odd positive integers.|Five pairs of 20 give 100.

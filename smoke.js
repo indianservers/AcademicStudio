@@ -31,6 +31,7 @@ try {
     "Academic Analytics",
     "Lesson Planning",
     "Subjects & Topics",
+    "Open navigation",
     "Question Bank",
     "Institutions & Settings",
   ])

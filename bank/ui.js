@@ -351,6 +351,7 @@ export function mountBank(root, { c, cloud, esc, field, form, save, state }) {
       choices(
         "Unit",
         c.chapters.map((t) => t.name),
+        state.chapter,
       ) +
       choices(
         "Type",
@@ -382,7 +383,7 @@ export function mountBank(root, { c, cloud, esc, field, form, save, state }) {
             .slice(page * 20, page * 20 + 20)
             .map(
               (q) =>
-                "<tr><td>" +
+                '<tr data-row="inspect"><td>' +
                 (current(c, q)
                   ? '<input type="checkbox" style="width:auto" aria-label="Select question" data-select="' +
                     esc(q.id) +
@@ -421,6 +422,7 @@ export function mountBank(root, { c, cloud, esc, field, form, save, state }) {
         "</div></div>";
     }
     $(".qfilters").oninput = (e) => {
+      if (e.target.name === "Unit") state.chapter = e.target.value;
       if (e.target.name === "Query") {
         state.ranked = null;
         $("#semanticInfo").textContent = "";
@@ -581,9 +583,9 @@ export function mountBank(root, { c, cloud, esc, field, form, save, state }) {
       ["Unit / topic", "Published", "Marks", "Levels", "Formats"],
       coverage(c)
         .map(
-          (r) =>
-            "<tr><td>" +
-            esc(r.chapter + " / " + r.topic) +
+          (r, i) =>
+            '<tr data-row="link"><td>' +
+            btn(r.chapter + " / " + r.topic, "coverage:" + i, "rowLink") +
             "</td><td>" +
             r.count +
             "</td><td>" +
@@ -680,6 +682,31 @@ export function mountBank(root, { c, cloud, esc, field, form, save, state }) {
       q = qid(id);
     try {
       canEdit(cloud);
+      if (a === "coverage") {
+        const r = rows[Number(id)];
+        const items = published.filter(
+          (item) => item.chapter === r.chapter && item.topic === r.topic,
+        );
+        return form(
+          r.chapter + " / " + r.topic,
+          items.length
+            ? items
+                .map(
+                  (item) =>
+                    "<article><b>" +
+                    esc(display(item)) +
+                    "</b><p>" +
+                    esc(
+                      [item.level, item.type, item.marks + " marks"].join(
+                        " · ",
+                      ),
+                    ) +
+                    "</p></article>",
+                )
+                .join("")
+            : "<p>No published questions for this topic.</p>",
+        );
+      }
       if (a === "move") {
         transition(c, q, to, cloud, $("[name=review]").value);
         save();

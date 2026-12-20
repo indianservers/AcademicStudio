@@ -1,0 +1,32 @@
+Equations|balanced|Make an atom tally for 2H₂ + O₂ → 2H₂O. Why leave subscripts unchanged?|Each side has four H and two O atoms. Changing subscripts would change the substances.
+Reaction types|decomposition|Compare CaCO₃ → CaO + CO₂ with CaO + H₂O → Ca(OH)₂. Sort by number of products and reactants.|The first splits one compound into two products, a decomposition. The second combines two reactants into one product.
+Acidity|pH scale|Place solutions of pH 3, 7 and 10 on a scale at 25 °C. Rank by hydrogen ion concentration.|Highest to lowest is 3, 7, 10. These are acidic, neutral and basic respectively.
+Common salts|washing soda|Compare the formula cards Na₂CO₃ and Na₂CO₃·10H₂O. Which is washing soda?|The second is washing soda. Its crystal contains ten water molecules per formula unit of sodium carbonate.
+Reactivity|reactivity series|Rank Mg, Cu and Zn if Mg displaces Zn and Zn displaces Cu from their salt solutions.|Mg is above Zn, which is above Cu. Mg can therefore displace Cu.
+Ionic compounds|ionic|Draw an electron transfer diagram for Mg and two Cl atoms.|Mg loses two electrons. Each Cl gains one, giving Mg²⁺ and two Cl⁻ ions in MgCl₂.
+Corrosion|rusting|Compare an iron nail in dry air with one exposed to moist air. Predict the difference.|Rust forms more readily in moist air because both oxygen and water are present.
+Carbon bonding|covalent|Sketch methane and count the shared electron pairs.|Four single C–H bonds surround carbon. Each bond represents one shared pair.
+Hydrocarbons|unsaturated|Draw ethane and ethene. Which has fewer hydrogen atoms and why?|Ethene C₂H₄ has a double bond between the carbons. Ethane C₂H₆ has a single bond.
+Soaps|micelle|Sketch a droplet of grease in soapy water. Label the ends in contact with water.|The charged heads face water and the hydrocarbon tails point into grease.
+Nutrition|photosynthesis|Draw a leaf and mark the routes for atmospheric carbon dioxide and water from roots.|Carbon dioxide enters through stomata. Xylem delivers water to the leaf.
+Respiration|respiration|Compare the use of oxygen in aerobic respiration with fermentation in yeast.|Aerobic respiration uses oxygen. Yeast fermentation proceeds without it, releasing less energy per glucose molecule.
+Transport|xylem|Trace water and sugars through a plant using two colours.|Water moves from roots through xylem. Sugars move through phloem from producing or storage tissues to sites of use.
+Excretion|nephron|Sketch a nephron with arrows for filtration and selective reabsorption of glucose.|Filtrate enters the capsule from blood. Normally the tubule returns filtered glucose to blood.
+Nervous system|reflex|Order muscle, sensory neuron, spinal relay, receptor and motor neuron in a withdrawal reflex.|Receptor → sensory neuron → spinal relay → motor neuron → muscle.
+Plant responses|auxin|Draw a shoot lit from the left. Predict the side of greater elongation and the bend.|Greater elongation on the shaded right side bends the shoot left towards light.
+Reproduction|vegetative|Sort a potato tuber and a seed formed after fertilisation by whether gametes fuse.|Tuber propagation is vegetative and requires no fusion. The seed follows sexual reproduction.
+Plant reproduction|pollination|Order pollen transfer, pollen tube growth and fusion of gametes. Identify pollination.|Transfer to the stigma is pollination. Pollen tube growth precedes gamete fusion in the ovule.
+Inheritance|dominant|Draw a Punnett square for Tt × Tt with complete dominance of T. Compare genotype and phenotype ratios.|TT, Tt, Tt, tt give 1:2:1 by genotype and 3 dominant to 1 recessive by phenotype.
+Sex determination|chromosome|Use X and Y cards to model the usual XX and XY combinations. Which gamete supplies the variable chromosome?|The egg contributes X. The sperm contributes X or Y by chance. Neither parent controls the outcome.
+Mirrors|concave mirror|Sketch rays from an object beyond C in front of a concave mirror. Locate the image.|A parallel ray reflects through F and a ray through C retraces its path. They meet between F and C, forming a real, inverted, smaller image.
+Lenses|power of a lens|Compare lens labels +2 D and −4 D. Compute each focal length.|Using f = 1/P in metres gives +0.5 m for the converging lens and −0.25 m for the diverging lens.
+Vision|myopia|Sketch where distant rays meet in a myopic eye. Choose a corrective lens.|They meet in front of the retina. A concave lens diverges the incoming rays to move the focus back.
+White light|dispersion|Draw a spectrum from a glass prism. Compare red and violet deviations.|Red deviates least and violet most in ordinary glass because refraction varies with wavelength.
+Circuits|ohm|Plot voltage against current for (1 A, 3 V), (2 A, 6 V), (3 A, 9 V). What does the slope show?|The slope is 3 V/A or 3 Ω. Resistance is constant for these measurements.
+Resistors|resistors in parallel|Draw two 4 Ω resistors in series and then in parallel. Compare equivalent resistances.|The series value is 8 Ω. In parallel 1/R = 1/4 + 1/4, giving 2 Ω.
+Energy|electric power|Compare a 60 W lamp for 3 h with a 100 W lamp for 2 h.|They use 180 Wh and 200 Wh respectively. The second uses 20 Wh more.
+Fields|right-hand|Sketch a wire carrying current out of the page. Mark the magnetic field direction.|With the right thumb towards you the fingers curl anticlockwise around the wire.
+Force|left-hand|Predict the force on a current-carrying wire parallel to a uniform field. Compare with a perpendicular wire.|The parallel wire experiences zero magnetic force. At right angles the magnitude is greatest for the same current, field and length.
+Domestic circuits|fuse|On paper compare a fuse connected in series in the live wire with a parallel bypass. Which interrupts excessive current?|The series fuse melts and opens the circuit. A bypass defeats protection. Use a diagram only.
+Ecosystems|trophic|Draw grass → rabbit → fox. Estimate energy at each level starting with 5,000 J in grass.|Using the approximate ten percent model gives 500 J for rabbits and 50 J for foxes.
+Waste|biodegradable|Sort a banana peel, glass and a dry leaf by biological breakdown. Explain the odd one out.|The peel and leaf are biodegradable. Glass may fragment but is not decomposed by organisms in the same way.

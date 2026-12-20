@@ -58,10 +58,10 @@ export function mountTools(root, c, e, save) {
   for (const s of c.sources || [])
     group(s.name + (s.approved ? "" : " (draft)"), s.units);
   const library = c.visuals || [];
-  root.innerHTML = `<div class="vhead"><div><small>TOOLS</small><h1>Visual Studio</h1></div><select id="vopen" aria-label="Saved visuals"><option value="">New visual</option>${options(library.map((v) => v.title + " · " + modes[v.mode]))}</select><button data-action="upload" ${save ? "" : "disabled"}>Upload syllabus</button></div>
+  root.innerHTML = `<div class="vhead"><div><small>TOOLS</small><h1>Visual Studio</h1></div><select id="vopen" aria-label="Saved visuals"><option value="">New visual</option>${options(library.map((v) => v.title + " · " + modes[v.mode]))}</select></div>
  <div class="vmodes">${modes.map((m, i) => `<button data-mode="${i}">${m}</button>`).join("")}</div>
  <div class="vwork"><div class="vedit">
- <label>Course, chapter or upload<select id="vsource">${options(inputs.map((x) => x.label))}</select></label>
+ <label>Course, chapter or source<select id="vsource">${options(inputs.map((x) => x.label))}</select></label>
  <button id="vload">Reload from source</button>
  <label>Title<input id="vtitle"></label>
  <label id="vcolumns">Column names, separated by |<input id="vnames" value="First | Second"></label>
@@ -177,9 +177,9 @@ export function mountTools(root, c, e, save) {
       html = `<div class="${mode === 3 ? "vflow" : "vtime"}">${cards(([a, ...b]) => `<div><strong>${e(a)}</strong> ${e(b.join(" · "))}</div>`)}</div>`;
     if (mode === 5) {
       const [a, b] = get("names").value.split("|");
-      html = `<table><thead><tr><th>Feature</th><th>${e(a)}</th><th>${e(b)}</th></tr></thead><tbody>${cards(([x, y, ...z]) => `<tr><th>${e(x)}</th><td>${e(y)}</td><td>${e(z.join(" · "))}</td></tr>`)}</tbody></table>`;
+      html = `<table><thead><tr><th>Feature</th><th>${e(a)}</th><th>${e(b)}</th></tr></thead><tbody>${cards(([x, y, ...z]) => `<tr data-row="details" tabindex="0"><th>${e(x)}</th><td>${e(y)}</td><td>${e(z.join(" · "))}</td></tr>`)}</tbody></table>`;
     }
-    paper.innerHTML = `<small>${e(modes[mode])} · ${e(source)}</small>${mode ? "<h2>" + title + "</h2>" : ""}${rows.length ? html : "<p>Select a chapter, upload a syllabus or add entries in the editor.</p>"}`;
+    paper.innerHTML = `<small>${e(modes[mode])} · ${e(source)}</small>${mode ? "<h2>" + title + "</h2>" : ""}${rows.length ? html : "<p>Select a chapter or add entries in the editor.</p>"}`;
     const isDiagram = mode === 0 || mode === 3;
     root.classList.toggle("vdiagram", isDiagram);
     get("lines").parentElement.hidden = isDiagram;

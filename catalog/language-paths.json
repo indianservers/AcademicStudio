@@ -1,0 +1,157 @@
+{
+  "Reading comprehension": {
+    "unseen passage": [
+      "Passage reading",
+      "Main idea",
+      "Supporting detail"
+    ],
+    "comprehension": [
+      "Comprehension",
+      "Interpreting text",
+      "Inference"
+    ],
+    "reading": [
+      "Reading",
+      "Identifying meaning",
+      "Context clues"
+    ],
+    "vocabulary": [
+      "Vocabulary",
+      "Words in context",
+      "Meaning"
+    ]
+  },
+  "Writing": {
+    "letter": [
+      "Letter writing",
+      "Organisation",
+      "Salutation"
+    ],
+    "essay": [
+      "Essay writing",
+      "Structuring ideas",
+      "Paragraph unity"
+    ],
+    "paragraph": [
+      "Paragraph writing",
+      "Developing a point",
+      "Topic sentence"
+    ],
+    "notice": [
+      "Notice writing",
+      "Key information",
+      "Audience"
+    ],
+    "dialogue": [
+      "Dialogue",
+      "Conversation",
+      "Turn taking"
+    ],
+    "report": [
+      "Report writing",
+      "Organising facts",
+      "Sequence"
+    ],
+    "writing": [
+      "Written expression",
+      "Revision",
+      "Clarity"
+    ],
+    "translation": [
+      "Translation",
+      "Equivalent expressions",
+      "Context"
+    ]
+  },
+  "Grammar": {
+    "noun": [
+      "Nouns",
+      "Naming words",
+      "Reference"
+    ],
+    "pronoun": [
+      "Pronouns",
+      "Replacing nouns",
+      "Person"
+    ],
+    "verb": [
+      "Verbs",
+      "Action and state",
+      "Agreement"
+    ],
+    "tenses": [
+      "Tenses",
+      "Time reference",
+      "Past and present"
+    ],
+    "adjectives": [
+      "Adjectives",
+      "Descriptive words",
+      "Qualities"
+    ],
+    "synonyms": [
+      "Synonyms",
+      "Word relationships",
+      "Similarity"
+    ],
+    "antonyms": [
+      "Antonyms",
+      "Contrasting meanings",
+      "Opposites"
+    ],
+    "idioms": [
+      "Idioms",
+      "Figurative expressions",
+      "Contextual meaning"
+    ],
+    "grammar": [
+      "Sentence structure",
+      "Word relationships",
+      "Grammatical roles"
+    ]
+  },
+  "Literature": {
+    "poetry": [
+      "Poetry",
+      "Poetic language",
+      "Imagery"
+    ],
+    "poem": [
+      "Poem study",
+      "Poetic voice",
+      "Tone"
+    ],
+    "prose": [
+      "Prose",
+      "Close reading",
+      "Theme"
+    ],
+    "drama": [
+      "Drama",
+      "Dialogue",
+      "Characterisation"
+    ],
+    "story": [
+      "Short fiction",
+      "Plot",
+      "Setting"
+    ],
+    "novel": [
+      "Novel",
+      "Narrative",
+      "Point of view"
+    ]
+  },
+  "Oral language": {
+    "listening": [
+      "Listening",
+      "Following speech",
+      "Key details"
+    ],
+    "speaking": [
+      "Speaking",
+      "Oral expression",
+      "Fluency"
+    ]
+  }
+}

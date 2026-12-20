@@ -1,9 +1,14 @@
 rules_version = '2';
 service firebase.storage {
  match /b/{bucket}/o {
+ match /academicLibrary/{scope}/resources/{kind}/{file} {
+   allow read: if request.auth!=null && request.auth.token.get('academicPublisher',false)==true;
+   allow create: if request.auth!=null && request.auth.token.get('academicPublisher',false)==true &&
+    request.resource.size<=120000 && request.resource.contentType=='text/plain';
+ }
  match /studios/{owner}/mapCourses/{scope}/{kind}/{id} {
- function role(){return firestore.get(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)).data.role;}
- function grant(){return firestore.get(/databases/(default)/documents/studios/$(owner)/mapCourses/$(scope)/access/$(request.auth.uid)).data.role;}
+ function role(){return firestore.exists(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)) ? firestore.get(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)).data.role : "None";}
+ function grant(){return firestore.exists(/databases/(default)/documents/studios/$(owner)/mapCourses/$(scope)/access/$(request.auth.uid)) ? firestore.get(/databases/(default)/documents/studios/$(owner)/mapCourses/$(scope)/access/$(request.auth.uid)).data.role : "None";}
  function ownerAccess(){return request.auth.uid==owner;}
  allow get: if request.auth!=null && kind in ['documents','assets'] &&
    (ownerAccess() || (role() in ['Editor','Viewer'] && grant() in ['Editor','Viewer']));

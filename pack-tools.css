@@ -1,0 +1,188 @@
+.packBar {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border: 1px solid #d5dfef;
+  background: #f6f9ff;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+.packBar label {
+  flex: 1;
+  min-width: 140px;
+  font-size: 12px;
+  color: #465878;
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+.packBar label:first-child {
+  flex: 1.5;
+}
+.tp .packBar select,
+.tp .packBar button,
+.tp .tpSummary [data-pack="quiz"] {
+  padding: 7px 10px;
+  height: 37px;
+  font-size: 14px;
+  background: white;
+  border: 1px solid #bfcfed;
+  border-radius: 7px;
+  font-weight: 600;
+  max-width: 100%;
+  min-width: 0;
+}
+.tp .packBar [data-pack="present"] {
+  background: #054ad4;
+  color: white;
+}
+.tp .packBar button:hover {
+  background: #09265d;
+  color: white;
+}
+.tp .tpList .tpRow {
+  flex: 0 0 auto;
+}
+.tp .tpSummary {
+  align-self: start;
+  gap: 14px;
+}
+.tp .tpRow[hidden],
+.tp [hidden],
+.tpDialog [hidden] {
+  display: none !important;
+}
+.tp .tpRow input:disabled {
+  opacity: 0.45;
+}
+.tp .tpRow label:has(+ span) {
+  min-width: 0;
+}
+.tp .tpList h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.tp .tpList h3 button {
+  background: transparent;
+  font-size: 13px;
+  flex: none;
+}
+.tpDialog .packForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 12px;
+  align-items: end;
+  margin-top: 18px;
+}
+.packForm label {
+  display: grid;
+  margin: 0;
+  gap: 4px;
+  min-width: 0;
+}
+.packForm input,
+.packForm select {
+  width: 100%;
+  min-width: 0;
+}
+.packForm input[type="checkbox"] {
+  width: auto;
+}
+.weekRows > div {
+  display: grid;
+  grid-template-columns: 145px 1fr 1fr 36px;
+  gap: 7px;
+  margin: 8px 0;
+}
+.weekRows select,
+.weekRows input {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+.tpDialog.packStage {
+  width: min(1280px, 97vw);
+  max-height: 97dvh;
+}
+.packScreen {
+  background: #071e48;
+  color: white;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  overflow: auto;
+  font-size: clamp(20px, 2.45vw, 42px);
+  padding: 4vw;
+  min-height: 55vh;
+  max-height: 71vh;
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+.packScreen small {
+  display: block;
+  color: #b7dcff;
+  font-size: 0.58em;
+  margin-bottom: 1.4em;
+}
+.packScreen strong {
+  display: block;
+  color: #7ff2cb;
+  margin-top: 1em;
+}
+.packScreen:fullscreen {
+  max-height: none;
+}
+.packLog {
+  padding: 12px 0;
+  border-bottom: 1px solid #dce2ed;
+}
+.tpDialog .packEdit {
+  height: 35vh;
+  width: 100%;
+  line-height: 1.6;
+}
+.packMetrics {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.packMetrics span {
+  background: #edf4ff;
+  border-radius: 8px;
+  padding: 10px;
+  flex: auto;
+}
+.packMetrics b {
+  display: block;
+  font-size: 22px;
+}
+.tpDialog.packCoverage {
+  width: min(1020px, 96vw);
+}
+.packCoverage details {
+  border-bottom: 1px solid #dce2ed;
+  padding: 10px 0;
+}
+.packCoverage summary {
+  font-weight: 650;
+  cursor: pointer;
+}
+@media (max-width: 580px) {
+  .weekRows > div {
+    grid-template-columns: 1fr 1fr;
+  }
+  .packBar {
+    gap: 6px;
+  }
+  .tp .packBar button {
+    font-size: 12px;
+    padding: 6px;
+  }
+  .tp .tpList h3 {
+    font-size: 14px;
+  }
+}

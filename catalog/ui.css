@@ -1,0 +1,246 @@
+.subject-master {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  min-width: 0;
+}
+.subject-master a {
+  font-size: 13px;
+  color: #362db4;
+  font-weight: 600;
+  text-decoration: none;
+}
+.smStats,
+.smFilters,
+.smColumns {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.smStats div,
+.smSheet,
+.smFilters {
+  border: 1px solid #dce1ef;
+  border-radius: 12px;
+  padding: 16px;
+  background: white;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.smStats div {
+  font-size: 13px;
+  background: linear-gradient(120deg, #edecff, white);
+  color: #474d6a;
+}
+.smStats div:nth-child(even) {
+  background: linear-gradient(120deg, #def7f3, white);
+}
+.smStats b {
+  font-size: 24px;
+  display: block;
+  color: #171744;
+}
+.smFilters {
+  grid-template-columns: 2fr repeat(4, 1fr);
+}
+.smFilters label,
+.smFilters select,
+.smFilters input {
+  min-width: 0;
+  width: 100%;
+}
+.smColumns {
+  grid-template-columns: minmax(250px, 1fr) minmax(0, 2fr);
+  align-items: start;
+}
+.smSheet h3 {
+  margin: 22px 0 10px;
+}
+.smSheet p {
+  font-size: 13px;
+  margin: 9px 0;
+  line-height: 1.5;
+}
+.smSubject {
+  width: 100%;
+  display: grid;
+  justify-content: start;
+  text-align: left;
+  white-space: normal;
+  padding: 11px;
+  margin-top: 6px;
+  font-size: 13px;
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+.smSubject small {
+  font-weight: 400;
+}
+.subjectTags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+  color: #52637a;
+}
+#smDetails .smMappings .mappingPath {
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+  gap: 5px;
+}
+#smDetails .smMappings .mappingPath > span {
+  flex: 1 1 100px;
+  gap: 5px;
+  padding: 5px 6px;
+}
+#smDetails .mappingPath small {
+  white-space: nowrap;
+}
+.subjectTags span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #17467f;
+  background: #eaf1ff;
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+#smList .smSubject strong {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.smSubject.chosen {
+  background: #eeedff;
+  border-color: #978fee;
+  color: #281c9c;
+}
+.smTags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 10px 0 14px;
+}
+.smTags span {
+  font-size: 12px;
+  background: #e8f6f4;
+  color: #086a5b;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+.smTags.proposed span {
+  background: #fff1dc;
+  color: #8a4c07;
+}
+.smCourse {
+  padding: 16px 0;
+  border-top: 1px solid #dde4f1;
+  font-size: 13px;
+}
+#smDetails {
+  max-height: 940px;
+  overflow: auto;
+}
+@media (max-width: 950px) {
+  .smFilters,
+  .smStats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .smFilters label:first-child {
+    grid-column: 1/-1;
+  }
+  .smColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #smList {
+    max-height: 260px;
+    overflow: auto;
+  }
+  #smDetails {
+    max-height: none;
+  }
+}
+.smMatch {
+  font-size: 13px;
+  color: #454971;
+  max-width: 100%;
+}
+.smMatch summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #372ba3;
+}
+.smMatch input {
+  max-width: 100%;
+}
+.smTags button {
+  white-space: normal;
+  min-height: 28px;
+  padding: 5px 9px;
+  font-size: 12px;
+  color: #085f57;
+  background: #e8f6f4;
+  border: 1px solid transparent;
+  box-shadow: none;
+  text-align: left;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.smTags button:hover,
+.smTags button:focus-visible {
+  background: #e7e6ff;
+  color: #3331a7;
+  border-color: #aea9ff;
+}
+.smTags button b {
+  font-size: 11px;
+  opacity: 0.75;
+}
+.smHint {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #525e76;
+}
+.smFilters label[hidden] {
+  display: none;
+}
+.smTags span {
+  background: #efefff;
+  color: #383895;
+}
+@media (min-width: 951px) {
+  .smFilters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.smViews {
+  display: flex;
+  gap: 6px;
+}
+.smLinks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+  gap: 6px;
+}
+.smLinks button {
+  background: #f6f8fc;
+  border: 1px solid #e4e8f0;
+}
+.smLinks button:hover {
+  background: #eceaff;
+  border-color: #9992e3;
+}
+.boardMapping {
+  border-top: 1px solid #e4e8f0;
+  padding: 12px 0;
+  overflow-wrap: anywhere;
+}
+.boardMapping summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.boardMapping h4 a {
+  font-size: 0.85em;
+  margin-left: 6px;
+}

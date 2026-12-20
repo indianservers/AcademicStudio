@@ -1,0 +1,26 @@
+// Textbook chapter names whose wording differs from the AIMER directories.
+export const chapterNames = {
+  "patterns in mathematics": "patterns",
+  "number play": "number play and whole numbers",
+  "prime time": "factors multiples and prime numbers",
+  "the other side of zero": "integers",
+  "operations with integers": "integers",
+  "working with fractions": "fractions and decimals",
+  "power play": "exponents and powers",
+  "algebra play": "algebraic expressions and identities",
+  "sequences and progressions": "arithmetic progression",
+  "a journey through states of water": "states of matter",
+  "exploring magnets": "magnets",
+  "heat transfer in nature": "heat transfer",
+  "the world of metals and non metals": "metals and non metals",
+  "changes around us physical and chemical": "chemical reactions",
+  "describing motion around us": "motion",
+  "how forces affect motion": "laws of motion",
+  "work energy and simple machines": "work and energy",
+  "journey inside the atom": "atomic structure",
+  "atomic foundations of matter": "atoms and molecules",
+  "nature of matter elements compounds and mixtures": "elements",
+  "sound waves characteristics and applications": "sound",
+  "the amazing world of solutes solvents and solutions":
+    "solutions and colligative properties",
+};

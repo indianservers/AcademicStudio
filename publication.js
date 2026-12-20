@@ -1,0 +1,118 @@
+import {
+  getFirestore,
+  collection,
+  doc,
+  getDocs,
+  addDoc,
+  setDoc,
+  writeBatch,
+  runTransaction,
+  serverTimestamp,
+  query,
+  orderBy,
+  limit,
+} from "firebase/firestore/lite";
+import { getStorage, ref, uploadString } from "firebase/storage";
+
+async function shelf(scope) {
+  const hash = await crypto.subtle.digest(
+    "SHA-256",
+    new TextEncoder().encode(scope),
+  );
+  const id = Array.from(new Uint8Array(hash), (x) =>
+    x.toString(16).padStart(2, "0"),
+  ).join("");
+  return collection(getFirestore(), "academicLibrary", id, "resources");
+}
+export async function published(scope, drafts = false) {
+  const resources = await shelf(scope);
+  const rows = await getDocs(
+    drafts ? collection(resources.parent, "drafts") : resources,
+  );
+  return Object.fromEntries(rows.docs.map((d) => [d.id, d.data()]));
+}
+export async function saveDraft(scope, index, body) {
+  const resources = await shelf(scope);
+  await setDoc(doc(resources.parent, "drafts", String(index)), {
+    body,
+    at: serverTimestamp(),
+  });
+}
+export async function corrections(scope){
+ const rows=await getDocs(collection((await shelf(scope)).parent,"corrections"))
+ return Object.fromEntries(rows.docs.map(row=>[row.id,row.data().reason]))
+}
+export async function flagCorrection(scope,index,reason){
+ await setDoc(doc((await shelf(scope)).parent,"corrections",String(index)),{reason,at:serverTimestamp()})
+}
+export async function publish(scope, index, body, previous) {
+  const target = doc(await shelf(scope), String(index));
+  const version = previous + 1;
+  const archive = target.path + "/" + crypto.randomUUID() + ".txt";
+  await uploadString(ref(getStorage(), archive), body, "raw", {
+    contentType: "text/plain",
+  });
+  const batch = writeBatch(getFirestore());
+  const data = { body, version, archive, at: serverTimestamp() };
+  batch.set(target, data);
+  batch.delete(doc(target.parent.parent, "drafts", String(index)));
+  batch.delete(doc(target.parent.parent, "corrections", String(index)));
+  batch.set(doc(target, "versions", String(version)), { ...data, scope });
+  await batch.commit();
+}
+export function request(scope, type, uid) {
+  return addDoc(collection(getFirestore(), "resourceRequests"), {
+    scope,
+    type,
+    uid,
+    at: serverTimestamp(),
+  });
+}
+export async function inbox() {
+  return (
+    await getDocs(
+      query(
+        collection(getFirestore(), "resourceRequests"),
+        orderBy("at", "desc"),
+        limit(50),
+      ),
+    )
+  ).docs.map((d) => d.data());
+}
+
+// A short lease prevents two publisher sessions from paying for the same draft.
+// The provider call is outside Firestore's retryable transaction.
+export async function draftOnce(scope,index,produce) {
+  const resources=await shelf(scope);
+  const id=String(index);
+  const live=doc(resources,id);
+  const draft=doc(resources.parent,"drafts",id);
+  const lease=doc(resources.parent,"generation",id);
+  const token=crypto.randomUUID();
+  const transaction=fn=>runTransaction(getFirestore(),fn);
+  const taken=await transaction(async tx=>{
+    const [published,pending,job]=await Promise.all([live,draft,lease].map(ref=>tx.get(ref)));
+    if (published.exists() || pending.exists()) return false;
+    if (job.exists() && Date.now()-job.data().at.toMillis()<300000) return false;
+    tx.set(lease,{token,at:serverTimestamp()});
+    return true;
+  });
+  if(!taken) return;
+  try {
+    const body=(await produce()).trim();
+    if(!body || body.length>30000) throw Error("The draft is empty or exceeds the editorial limit.");
+    return await transaction(async tx=>{
+      const [published,pending,job]=await Promise.all([live,draft,lease].map(ref=>tx.get(ref)));
+      if(job.data()?.token!==token) return;
+      tx.delete(lease);
+      if(published.exists() || pending.exists()) return;
+      tx.set(draft,{body,at:serverTimestamp()});
+      return body;
+    });
+  } catch(error) {
+    await transaction(async tx=>{
+      if((await tx.get(lease)).data()?.token===token) tx.delete(lease);
+    }).catch(()=>{}); // An interrupted client leaves a lease that expires.
+    throw error;
+  }
+}

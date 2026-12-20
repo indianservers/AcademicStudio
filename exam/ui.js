@@ -45,12 +45,21 @@ const b = (name, cmd, style = "") =>
 const bar = (...parts) => '<div class="ebar">' + parts.join("") + "</div>";
 const tile = (title, body) =>
   '<div class="etile"><h3>' + h(title) + "</h3>" + body + "</div>";
-const table = (heads, rows) =>
+const table = (heads, rows, action = "details") =>
   '<div class="escroll"><table><thead><tr>' +
   heads.map((t) => "<th>" + h(t) + "</th>").join("") +
   "</tr></thead><tbody>" +
   rows
-    .map((r) => "<tr>" + r.map((t) => "<td>" + t + "</td>").join("") + "</tr>")
+    .map(
+      (r) =>
+        '<tr data-row="' +
+        action +
+        '"' +
+        (action === "details" ? ' tabindex="0"' : "") +
+        ">" +
+        r.map((t) => "<td>" + t + "</td>").join("") +
+        "</tr>",
+    )
     .join("") +
   "</tbody></table></div>";
 const download = (blob, name) => {
@@ -146,6 +155,7 @@ export function mountExams(
                     b("Reuse blueprint", "copy:" + i),
                   ),
                 ]),
+                "exam",
               )
             : "<p>Create a blueprint from published questions. Set a target, add sections and check supply before generating.</p>",
         ) +
@@ -244,10 +254,11 @@ export function mountExams(
         table(
           ["Section", "Stock", "Minimum"],
           stock.map(({ pool, required }, i) => [
-            h(e.rows[i].section),
+            b(e.rows[i].section, "stock:" + i, "rowLink"),
             pool.length,
             required,
           ]),
+          "link",
         ) +
         "<small>Stock can be shared across rows. Check feasibility for a joint allocation.</small>",
     );
@@ -292,6 +303,7 @@ export function mountExams(
                     )
                   : "",
               ]),
+              draft ? "edit" : "details",
             ),
         ) +
         '<div class="egrid"><div>' +
@@ -325,8 +337,8 @@ export function mountExams(
               "Worked solutions",
               "Custom rubrics",
             ],
-            profiles(e).map((p) => [
-              p.set,
+            profiles(e).map((p, i) => [
+              b("Set " + p.set, "paperSet:" + i, "rowLink"),
               h(p.topic),
               h(p.bloom),
               h(p.type),
@@ -334,6 +346,7 @@ export function mountExams(
               p.solutions,
               p.steps,
             ]),
+            "link",
           ) +
             "<small>These are structural measures. No learner performance data has been used.</small>",
         ) +
@@ -349,12 +362,13 @@ export function mountExams(
                   "Locked questions",
                 ],
                 e.sets.map((a, i) => [
-                  letter(i),
+                  b("Set " + letter(i), "paperSet:" + i, "rowLink"),
                   a.length,
                   sum(e.rows, marks),
                   duration(e, a) + " min",
                   a.filter((q) => q.locked).length,
                 ]),
+                "link",
               ) +
                 table(
                   ["Sets", "Shared", "Overlap", "Time difference"],
@@ -658,6 +672,26 @@ export function mountExams(
         return;
       }
       if (a === "back") return show({ id: null });
+      if (a === "paperSet") return show({ tab: "Paper", s: i, v: 0 });
+      if (a === "stock") {
+        const { pool, required } = inventory(c, e)[i];
+        const row = e.rows[i];
+        return form(
+          row.section + " · " + row.chapter,
+          "<p>" +
+            h(
+              [row.topic, row.type, row.level, row.bloom]
+                .filter(Boolean)
+                .join(" · "),
+            ) +
+            "</p><p>" +
+            pool.length +
+            " available · " +
+            required +
+            " required</p>" +
+            pool.map((q) => "<article>" + h(q.text) + "</article>").join(""),
+        );
+      }
       if (a === "set") return show({ s: i });
       if (a === "view") return show({ v: i });
       if (a === "tab") return show({ tab: k });

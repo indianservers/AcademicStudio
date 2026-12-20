@@ -4,6 +4,8 @@
   "description": "",
   "scripts": {
     "dev": "vite",
+    "workbook:test": "node --test workbook/model.test.js && node workbook/browser.mjs",
+    "diagrams:test": "node diagram-studio/test.mjs",
     "maps:test": "node --test mind-mapping/graph.test.js",
     "maps:browser": "node mind-mapping/browser.test.mjs",
     "maps:benchmark": "node mind-mapping/benchmark.mjs",
@@ -11,7 +13,7 @@
     "maps:cloud": "npx --yes firebase-tools@14.27.0 emulators:exec --only auth,firestore,storage,functions --project demo-studio \"node mind-mapping/cloud.test.mjs\"",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test engines.test.js brain/*.test.js bank/*.test.js exam/*.test.js",
+    "test": "node --test engines.test.js brain/*.test.js bank/*.test.js exam/*.test.js catalog/*.test.js",
     "smoke": "node smoke.js",
     "workflow": "node workflow.js",
     "emulator": "firebase emulators:exec --only auth,firestore --project demo-studio \"node emulator.test.js\"",
@@ -22,7 +24,10 @@
     "bank": "node bank-smoke.js",
     "benchmark:bank": "node bank/benchmark.js",
     "exam": "node exam-smoke.js",
-    "benchmark:exam": "node exam/benchmark.js"
+    "benchmark:exam": "node exam/benchmark.js",
+    "catalog": "node catalog/build.js",
+    "catalog:seed": "node functions/seed-engineering.js",
+    "catalog:browser": "node catalog/browser.js"
   },
   "keywords": [],
   "author": "",
@@ -38,6 +43,7 @@
     "exceljs": "^4.4.0",
     "firebase": "^13.5.1",
     "fraction.js": "^5.3.4",
+    "html2canvas": "^1.4.1",
     "idb": "^8.0.4",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",
@@ -47,12 +53,14 @@
     "papaparse": "^5.7.2",
     "pdfjs-dist": "^6.5.438",
     "pptxgenjs": "^4.0.1",
+    "qrcode": "^1.5.4",
     "vite": "^8.4.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "docx-preview": "^0.4.1",
+    "mysql2": "^3.27.0",
     "prettier": "^3.10.3"
   }
 }

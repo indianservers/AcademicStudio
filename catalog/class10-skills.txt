@@ -1,0 +1,52 @@
+Discursive passage|A writer says a longer library day matters more than a larger collection because working families arrive late. What is the claim?|The writer favours access over collection size. Late arrival is evidence for extending hours.
+Case-based passage|A survey records 36 walkers, 24 cyclists and 20 bus users. What percentage walks?|There are 80 respondents. Dividing 36 by 80 gives 45 percent.
+Formal letter|Request extended library hours from the principal. Draft the opening.|Dear Principal, I request that the library remain open until 5 pm so that students attending afternoon practice can borrow books.
+Analytical paragraph|Visits rose from 40 to 60 while loans stayed at 30. Describe the change without guessing the cause.|Visits increased by half while borrowing remained constant. Loans per visit fell from 0.75 to 0.50.
+Sentence editing|Edit “Each of the players have a badge.”|Each of the players has a badge. The singular subject is each.
+Internet services|Would a browser or an email service be used to open a public web page directly?|A browser requests and displays the page. Email delivers messages between addresses.
+Web pages|Which element marks the main heading of a page?|The h1 element identifies the top-level heading. Font size alone does not convey that structure.
+Content|How should a list of ordered steps be marked in HTML?|Use an ol element with an li for each step. The numbering conveys sequence.
+Style|Write a CSS rule to make paragraph text blue.|p { color: blue; } targets paragraphs and sets the foreground colour.
+Digital rights|May a class assume an online photograph is free to republish?|No. Check permission or licence terms and provide the required attribution.
+Feedback|A partner says the diagram is confusing. Give a useful follow-up question.|Ask which arrow was hard to follow, then restate the answer to check understanding.
+Self-management|Plan a task that feels too large to start.|Set a ten-minute goal to outline three points, then check progress. A specific first action makes starting easier.
+Digital organisation|Where should a final science report be stored among many drafts?|Use a subject folder and a clear filename such as Science/Reports/Water_v03_final.pdf. Keep drafts separate.
+Enterprise|Students want a low-cost book exchange. What should they test before buying supplies?|Ask potential users what books they need and what they would exchange. This tests demand before committing resources.
+Sustainability|A class uses 200 sheets a week. What does a 25 percent reduction save?|It saves 50 sheets each week and reduces consumption to 150 sheets.
+Writer~Digital documentation|How can all chapter headings change consistently in a long document?|Apply one heading style throughout and edit the style once. Manual formatting can miss headings.
+Calc~Spreadsheets|Cells A1 through A3 contain 4, 7 and 9. Give a formula and its result.|=SUM(A1:A3) returns 20 by adding the three cells.
+Base~Data models|Why keep a separate student identifier when names repeat?|A unique student ID can serve as the primary key and link records without confusing students who share a name.
+Workplace~Risk management|A loose cable crosses a busy passage. Identify the hazard and the responsible response.|It creates a trip risk. Keep people away and report it to the person responsible for maintenance.
+Time management|A report needs 15 minutes of planning and 25 minutes of writing. How much of an hour remains for checking?|The tasks take 40 minutes, leaving 20 minutes for checking.
+Sustainable development|Why might repairing a classroom desk be preferable to replacing it?|Repair can extend its life, limit waste and preserve the budget for other needs.
+Data types|Should a postal code beginning with zero be stored as a number?|Store it as text to preserve leading zeros. Arithmetic is not its purpose.
+User interface|Why add labels to icon-only controls?|A label states the action and reduces guessing, particularly for unfamiliar symbols.
+Sorting|Arrange 8, 12 and 3 in ascending numeric order.|3, 8, 12. Numeric ordering compares values rather than initial digits.
+AI ethics|A speech tool was tested only on one accent. Why question its results?|Performance on other accents is unknown. Evaluate diverse speakers before generalising.
+Modelling~Machine learning|What does a model learn from past examples of travel time and distance?|It estimates a relationship that can predict time for a new distance. Traffic may explain some remaining error.
+Evaluation~Model evaluation|A classifier labels 45 of 50 items correctly. Find its accuracy.|45 divided by 50 is 90 percent. Check errors by category as well.
+Computer vision~Object detection|A program draws boxes around three bicycles. What distinguishes this from naming the scene?|Object detection locates individual objects as well as assigning labels.
+Language processing~Natural language processing|Why can the word bank be hard for a language system?|River bank and savings bank have different meanings. Neighbouring words help choose the sense.
+AI project cycle|What should a school define before collecting data to predict meal demand?|Specify the decision, prediction period and measure of success, such as reducing leftover meals.
+Python~Python programming|What does print(3 * 4 + 2) display?|14. Multiplication takes place before addition.
+Decision trees|Sketch a two-leaf rule for free delivery on orders of at least ₹500.|Test whether total ≥ 500. Yes leads to free delivery and no leads to standard charges.
+Reinforcement learning|A game agent receives points after completing a route. What guides improvement?|Rewards provide feedback on action sequences. The agent seeks greater accumulated reward.
+Supervised learning|Why are images paired with known labels used in supervised learning?|The labels provide target answers against which predictions can be compared during training.
+Deep learning~Neural networks|How can several layers help an image model?|Early layers can respond to edges while later layers combine features into more complex patterns.
+Unsupervised learning~Clustering|A program groups books by similarity without genre labels. What is it doing?|Clustering discovers groups from the chosen features without supplied class labels.
+Regression|Why predict rainfall amount with regression rather than a yes-or-no label?|An amount is a numerical target. A yes-or-no answer would discard information about quantity.
+Convolutional neural networks~Convolution|Why use the same small filter at many image positions?|Shared weights let the filter detect a local pattern in different locations with fewer parameters.
+Data mining|A library finds that two titles are often borrowed together. What can it infer?|There is an association in these loans. It does not establish that reading one caused the other loan.
+Statistics~Median|Find the median of 8, 2, 40, 6 and 3.|Order them as 2, 3, 6, 8, 40. The middle value is 6.
+Data exploration|What graph helps inspect the relationship between two measured quantities?|A scatter plot shows paired values and can reveal a trend or unusual points.
+Data preprocessing|A table mixes centimetres and metres. What must happen before comparing lengths?|Convert to one unit and record it. For example, 1.2 m becomes 120 cm.
+Operators|Evaluate 17 % 5 in Python.|The remainder is 2 because 17 equals three groups of 5 plus 2.
+Sentiment analysis|Classify “The plot was excellent but the ending disappointed me.”|The sentiment is mixed. The two clauses evaluate different aspects in opposite ways.
+Text classification|A system sorts messages into requests, complaints and praise. What is the output?|It assigns a category to each message using evidence in the text.
+Normalization|Scale 15 to the interval from 0 to 1 when the minimum is 10 and maximum is 30.|Subtract 10 and divide by 20. The scaled value is 0.25.
+Control structures|How many iterations does a Python loop over range(2, 6) perform?|Four iterations use 2, 3, 4 and 5. The upper endpoint is excluded.
+NumPy|What does multiplying a NumPy array containing 2 and 5 by 3 produce?|Elementwise multiplication gives an array containing 6 and 15.
+Volumes|Find the volume of a box measuring 3 cm by 4 cm by 5 cm.|Multiplying length, breadth and height gives 60 cubic centimetres.
+Operating systems|Why can two programs appear to run at the same time on one core?|The operating system schedules short turns for each task.
+Limits|A survey includes one class. What limits conclusions about the whole school?|Other classes may differ. The sample does not establish a school-wide pattern.
+Quality assurance|How can a team check a new attendance report before release?|Compare totals with a small known dataset, including an absent pupil and a duplicate entry.

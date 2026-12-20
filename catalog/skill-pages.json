@@ -1,0 +1,422 @@
+{
+  "cbse-9-retail": [
+    9,
+    5
+  ],
+  "cbse-9-information-technology": [
+    9,
+    3
+  ],
+  "cbse-9-introduction-to-financial-markets": [
+    9,
+    4
+  ],
+  "cbse-9-introduction-to-tourism": [
+    9,
+    5
+  ],
+  "cbse-9-beauty-and-wellness": [
+    9,
+    2
+  ],
+  "cbse-9-front-office-operations": [
+    9,
+    2
+  ],
+  "cbse-9-marketing-and-sales": [
+    9,
+    3
+  ],
+  "cbse-9-artificial-intelligence": [
+    9,
+    3
+  ],
+  "cbse-10-retail": [
+    10,
+    5
+  ],
+  "cbse-10-information-technology": [
+    10,
+    3
+  ],
+  "cbse-10-security": [
+    10,
+    2
+  ],
+  "cbse-10-automotive": [
+    10,
+    3
+  ],
+  "cbse-10-introduction-to-financial-markets": [
+    10,
+    4
+  ],
+  "cbse-10-introduction-to-tourism": [
+    10,
+    5
+  ],
+  "cbse-10-beauty-and-wellness": [
+    10,
+    2
+  ],
+  "cbse-10-agriculture": [
+    10,
+    2
+  ],
+  "cbse-10-food-production": [
+    10,
+    2
+  ],
+  "cbse-10-front-office-operations": [
+    10,
+    2
+  ],
+  "cbse-10-banking-and-insurance": [
+    10,
+    4
+  ],
+  "cbse-10-marketing-and-sales": [
+    10,
+    3
+  ],
+  "cbse-10-healthcare": [
+    10,
+    4
+  ],
+  "cbse-10-apparel": [
+    10,
+    3
+  ],
+  "cbse-10-multi-media": [
+    10,
+    2
+  ],
+  "cbse-10-multi-skill-foundation-course": [
+    10,
+    3
+  ],
+  "cbse-10-artificial-intelligence": [
+    10,
+    3
+  ],
+  "cbse-10-physical-activity-trainer": [
+    10,
+    3
+  ],
+  "cbse-10-data-science": [
+    10,
+    1
+  ],
+  "cbse-10-electronics-and-hardware": [
+    10,
+    4
+  ],
+  "cbse-10-foundation-skills-for-sciences-pharmaceutical-and-biotechnology": [
+    10,
+    3
+  ],
+  "cbse-10-design-thinking": [
+    10,
+    3
+  ],
+  "cbse-11-retail": [
+    11,
+    5
+  ],
+  "cbse-11-information-technology": [
+    11,
+    3
+  ],
+  "cbse-11-web-applications": [
+    11,
+    3
+  ],
+  "cbse-11-automotive": [
+    11,
+    4
+  ],
+  "cbse-11-financial-markets-management": [
+    11,
+    4
+  ],
+  "cbse-11-tourism": [
+    11,
+    4
+  ],
+  "cbse-11-beauty-and-wellness": [
+    11,
+    2
+  ],
+  "cbse-11-agriculture": [
+    11,
+    2
+  ],
+  "cbse-11-food-production": [
+    11,
+    2
+  ],
+  "cbse-11-front-office-operations": [
+    11,
+    2
+  ],
+  "cbse-11-banking": [
+    11,
+    4
+  ],
+  "cbse-11-insurance": [
+    11,
+    4
+  ],
+  "cbse-11-horticulture": [
+    11,
+    2
+  ],
+  "cbse-11-typography-and-computer-application": [
+    11,
+    4
+  ],
+  "cbse-11-geospatial-technology": [
+    11,
+    6
+  ],
+  "cbse-11-electrical-technology": [
+    11,
+    2
+  ],
+  "cbse-11-electronics-technology": [
+    11,
+    2
+  ],
+  "cbse-11-multi-media": [
+    11,
+    3
+  ],
+  "cbse-11-taxation": [
+    11,
+    3
+  ],
+  "cbse-11-office-procedures-and-practices": [
+    11,
+    3
+  ],
+  "cbse-11-shorthand-english": [
+    11,
+    3
+  ],
+  "cbse-11-air-conditioning-and-refrigeration": [
+    11,
+    3
+  ],
+  "cbse-11-medical-diagnostics": [
+    11,
+    4
+  ],
+  "cbse-11-textile-design": [
+    11,
+    2
+  ],
+  "cbse-11-design": [
+    11,
+    2
+  ],
+  "cbse-11-salesmanship": [
+    11,
+    4
+  ],
+  "cbse-11-food-nutrition-and-dietetics": [
+    11,
+    4
+  ],
+  "cbse-11-mass-media-studies": [
+    11,
+    2
+  ],
+  "cbse-11-library-and-information-science": [
+    11,
+    2
+  ],
+  "cbse-11-fashion-studies": [
+    11,
+    1
+  ],
+  "cbse-11-early-childhood-care-and-education": [
+    11,
+    5
+  ],
+  "cbse-11-artificial-intelligence": [
+    11,
+    2
+  ],
+  "cbse-11-data-science": [
+    11,
+    1
+  ],
+  "cbse-11-physical-activity-trainer": [
+    11,
+    3
+  ],
+  "cbse-11-land-transportation": [
+    11,
+    5
+  ],
+  "cbse-11-electronics-and-hardware": [
+    11,
+    3
+  ],
+  "cbse-11-design-thinking-innovation": [
+    11,
+    3
+  ],
+  "cbse-12-retail": [
+    12,
+    5
+  ],
+  "cbse-12-information-technology": [
+    12,
+    10
+  ],
+  "cbse-12-web-applications": [
+    12,
+    3
+  ],
+  "cbse-12-automotive": [
+    12,
+    6
+  ],
+  "cbse-12-financial-markets-management": [
+    12,
+    14
+  ],
+  "cbse-12-tourism": [
+    12,
+    11
+  ],
+  "cbse-12-beauty-and-wellness": [
+    12,
+    2
+  ],
+  "cbse-12-agriculture": [
+    12,
+    2
+  ],
+  "cbse-12-food-production": [
+    12,
+    2
+  ],
+  "cbse-12-front-office-operations": [
+    12,
+    2
+  ],
+  "cbse-12-banking": [
+    12,
+    7
+  ],
+  "cbse-12-insurance": [
+    12,
+    7
+  ],
+  "cbse-12-horticulture": [
+    12,
+    2
+  ],
+  "cbse-12-typography-and-computer-application": [
+    12,
+    4
+  ],
+  "cbse-12-geospatial-technology": [
+    12,
+    4
+  ],
+  "cbse-12-electrical-technology": [
+    12,
+    2
+  ],
+  "cbse-12-electronics-technology": [
+    12,
+    2
+  ],
+  "cbse-12-multi-media": [
+    12,
+    2
+  ],
+  "cbse-12-taxation": [
+    12,
+    6
+  ],
+  "cbse-12-office-procedures-and-practices": [
+    12,
+    3
+  ],
+  "cbse-12-shorthand-english": [
+    12,
+    3
+  ],
+  "cbse-12-air-conditioning-and-refrigeration": [
+    12,
+    4
+  ],
+  "cbse-12-medical-diagnostics": [
+    12,
+    4
+  ],
+  "cbse-12-textile-design": [
+    12,
+    2
+  ],
+  "cbse-12-design": [
+    12,
+    5
+  ],
+  "cbse-12-salesmanship": [
+    12,
+    4
+  ],
+  "cbse-12-business-administration": [
+    12,
+    5
+  ],
+  "cbse-12-food-nutrition-and-dietetics": [
+    12,
+    4
+  ],
+  "cbse-12-mass-media-studies": [
+    12,
+    3
+  ],
+  "cbse-12-library-and-information-science": [
+    12,
+    2
+  ],
+  "cbse-12-fashion-studies": [
+    12,
+    1
+  ],
+  "cbse-12-early-childhood-care-and-education": [
+    12,
+    6
+  ],
+  "cbse-12-artificial-intelligence": [
+    12,
+    2
+  ],
+  "cbse-12-data-science": [
+    12,
+    2
+  ],
+  "cbse-12-physical-activity-trainer": [
+    12,
+    7
+  ],
+  "cbse-12-land-transportation": [
+    12,
+    6
+  ],
+  "cbse-12-electronics-and-hardware": [
+    12,
+    9
+  ],
+  "cbse-12-design-thinking-innovation": [
+    12,
+    5
+  ]
+}

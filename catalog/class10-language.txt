@@ -1,0 +1,53 @@
+Passage comprehension~Passage reading~Comprehension~Reading~Passage interpretation~Passages|Mina folded her wet umbrella and left muddy shoes outside. What can you infer about the weather?|It probably rained. Both the wet umbrella and mud support the inference, though the passage never states it directly.
+Letters~Letter writing~Correspondence|Draft a polite closing request for a letter about broken classroom lights.|Please arrange an inspection this week so that we can use the room safely. This names an action and a timeframe.
+Nominal sentences|Identify the subject and predicate in the Arabic sentence الجو جميل.|الجو names the subject and جميل describes it. The sentence expresses a state without an explicit present-tense verb.
+Pronouns|Replace the repeated name in “Leela arrived and Leela waved.”|Leela arrived and she waved. The pronoun refers back to Leela.
+Composition~Written expression~Paragraph writing|Write a connected pair of sentences about a power cut.|The lights went out just before dinner. We moved to the courtyard because it was cooler there. The second sentence develops the situation.
+Essay writing|Outline an argument for a reading period at school.|State the proposal, explain a benefit with an example, address the timetable objection and conclude with a short trial plan.
+Report writing|Write a factual opening about a reading event with 40 participants.|On Monday, 40 students joined a reading session in the school library. The opening supplies time, participants, event and place.
+Sentence structure|Identify who acts and what receives the action in “The gardener watered the roses.”|The gardener is the subject, watered is the verb and the roses are the object.
+Poetry~Poem study~Verse|What image does “The moon stitched silver paths across the lake” create?|Reflections appear as bright lines. The verb stitched gives the moon a human action.
+Prose~Prescribed prose~Literary texts~Prescribed reading~Prescribed texts~Texts|A child quietly returns a lost purse despite needing money. What value emerges from the action?|Honesty is shown through a choice that costs the child a possible personal benefit.
+Short fiction~Stories and biographies|A runner stops near the finish to help a rival. What conflict drives this miniature story?|The runner must choose between personal victory and helping someone. The action resolves the conflict in favour of care.
+Idioms|Why does “break the ice” fit the beginning of a meeting?|It means easing initial awkwardness. The context signals a figurative sense rather than physical ice.
+Synonyms~Vocabulary|Replace “rapid” in “a rapid change” without changing the meaning significantly.|A swift change preserves the idea of speed.
+Listening|A speaker says “Meet at gate two at five, not four.” What should a listener confirm?|Repeat gate two and five o’clock. The correction rules out four.
+Speaking~Everyday communication~Dialogue~Communication|Ask a classmate to clarify a meeting plan and provide a reply.|“Which entrance should we use?” “Please meet me at the north entrance.” The reply supplies the missing detail.
+Translation|What should a translation of a polite request preserve besides literal meaning?|Preserve the requested action and the level of courtesy. A bare command can change the relationship between speakers.
+Notice writing|Write the essential details of a notice for a club meeting.|Reading Club meets on Friday at 3 pm in Room 4. Bring a short story. The notice specifies audience, time, place and preparation.
+Nouns|Identify the proper and common nouns in “Asha visited a museum.”|Asha names a particular person. Museum names a type of place.
+Verbs~Verb forms~Tenses|Change “I walk home” to describe yesterday.|I walked home yesterday. The past tense matches the completed action.
+Adjectives|Which words describe the noun in “three narrow lanes”?|Narrow describes width. Three specifies the number of lanes.
+Informational text|A sign states that the library closes at 4 pm except Friday when it closes at 2 pm. Can you visit Friday at 3?|No. The Friday exception takes precedence over the usual closing time.
+Antonyms|Replace “scarce” with an opposite in a sentence about water.|Water was abundant after the rains. Abundant reverses the idea of limited supply.
+Sandhi|Combine विद्या and आलय using vowel sandhi.|विद्यालय combines the two long आ sounds into one long आ.
+Samasa|Expand राजपुत्रः into a phrase.|राज्ञः पुत्रः expresses the relationship between the king and his son.
+Applied grammar|Correct बालकाः पठति.|बालकाः पठन्ति uses a plural verb to agree with the plural subject.
+Spanish authors|Who created Don Quixote and what contrast helps drive the story?|Miguel de Cervantes contrasts the hero’s imagined adventures with more ordinary events.
+गद्यांश|रीना ने खाली मैदान में पौधे लगाए और रोज़ उन्हें पानी दिया। उसके व्यवहार से क्या पता चलता है?|रीना प्रकृति के प्रति जिम्मेदार है। नियमित देखभाल इसका प्रमाण है।
+काव्यांश~काव्य~पद्य|“आँगन में मुस्काती धूप” में धूप को कौन-सा मानवीय गुण मिला है?|मुस्कुराने की क्रिया धूप को दी गई है। इससे प्रसन्नता का भाव उभरता है।
+वाक्य|“वर्षा हुई और बच्चे लौट आए।” यह किस प्रकार का वाक्य है?|दो स्वतंत्र उपवाक्य ‘और’ से जुड़े हैं, इसलिए यह संयुक्त वाक्य है।
+वाच्य|“सीमा ने पत्र लिखा” को कर्मवाच्य में बदलिए।|सीमा द्वारा पत्र लिखा गया। यहाँ पत्र पर बल है।
+अलंकार|“मुख चाँद के समान है” में अलंकार पहचानिए।|यह उपमा है। समान शब्द द्वारा मुख की तुलना चाँद से की गई है।
+गद्य~पूरक पाठ~पूरक अध्ययन|एक पात्र अपना पुरस्कार मित्र के साथ बाँटता है। उसके चरित्र पर टिप्पणी कीजिए।|वह उदार है। पुरस्कार बाँटना उसके सहयोगी स्वभाव का प्रमाण है।
+पत्र|प्रधानाचार्य को पुस्तकालय संबंधी पत्र का विषय लिखिए।|विषय – पुस्तकालय का समय बढ़ाने के संबंध में अनुरोध।
+अनुच्छेद|जल संरक्षण पर आरंभिक वाक्य और एक उदाहरण लिखिए।|जल बचाना दैनिक आदतों से शुरू होता है। उदाहरण के लिए, दाँत साफ करते समय नल बंद रखना चाहिए।
+पदबंध|“लाल टोपी वाला लड़का दौड़ा” में संज्ञा पदबंध पहचानिए।|लाल टोपी वाला लड़का संज्ञा पदबंध है। इसका मुख्य पद लड़का है।
+समास|राजपुत्र का विग्रह कीजिए।|राजा का पुत्र। संबंध सूचक ‘का’ लुप्त होने से यह संबंध तत्पुरुष है।
+मुहावरे|“आँखों का तारा” का अर्थ उदाहरण सहित बताइए।|अत्यंत प्रिय व्यक्ति। रमा अपनी दादी की आँखों का तारा है।
+सूचना|पुस्तक प्रदर्शनी के लिए संक्षिप्त सूचना लिखिए।|शुक्रवार को सुबह दस बजे सभागार में पुस्तक प्रदर्शनी होगी। सभी विद्यार्थी आमंत्रित हैं।
+विज्ञापन|पुनः उपयोग योग्य थैले के लिए एक पंक्ति लिखिए।|एक थैला, अनेक बार उपयोग। यह पंक्ति उत्पाद की उपयोगिता पर बल देती है।
+उतारा|सईने तहानलेल्या पक्ष्यांसाठी पाणी ठेवले. तिचा कोणता गुण दिसतो?|सईची भूतदया दिसते. तिने पक्ष्यांची गरज ओळखली.
+भाषा वापर|“मुलगा खेळतो” हे वाक्य अनेकवचनात लिहा.|मुले खेळतात. कर्ता आणि क्रियापद दोन्ही बदलतात.
+पत्रलेखन|वाचनालयासाठी पुस्तकांची मागणी करणारा विषय लिहा.|विषय – शालेय वाचनालयासाठी नवीन पुस्तके मिळण्याबाबत.
+निबंध|माझी शाळा या विषयाचा आराखडा लिहा.|परिसर, वर्गातील अनुभव, आवडते उपक्रम आणि शाळेकडून मिळालेली शिकवण असा क्रम ठेवा.
+ਅਣਡਿੱਠਾ ਪੈਰਾ|ਮੀਨਾ ਹਰ ਰੋਜ਼ ਪੌਦਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿੰਦੀ ਹੈ। ਉਸ ਦਾ ਕਿਹੜਾ ਗੁਣ ਦਿਸਦਾ ਹੈ?|ਉਹ ਜ਼ਿੰਮੇਵਾਰ ਹੈ ਕਿਉਂਕਿ ਉਹ ਨਿਯਮ ਨਾਲ ਪੌਦਿਆਂ ਦੀ ਸੰਭਾਲ ਕਰਦੀ ਹੈ।
+ਵਾਕ ਬਣਤਰ|“ਬੱਚੇ ਖੇਡਦੇ ਹਨ” ਵਿੱਚ ਕਰਤਾ ਕਿਹੜਾ ਹੈ?|ਬੱਚੇ ਕਰਤਾ ਹੈ ਕਿਉਂਕਿ ਖੇਡਣ ਦਾ ਕੰਮ ਬੱਚੇ ਕਰਦੇ ਹਨ।
+ਕਵਿਤਾ|“ਹਵਾ ਗੀਤ ਗਾਉਂਦੀ ਹੈ” ਵਿੱਚ ਮਨੁੱਖੀ ਗੁਣ ਕਿਹੜਾ ਹੈ?|ਗੀਤ ਗਾਉਣ ਦਾ ਗੁਣ ਹਵਾ ਨੂੰ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+ਕਹਾਣੀ|ਇੱਕ ਬੱਚਾ ਗੁਆਚੀ ਕਿਤਾਬ ਵਾਪਸ ਕਰਦਾ ਹੈ। ਉਸ ਦਾ ਗੁਣ ਦੱਸੋ।|ਉਹ ਇਮਾਨਦਾਰ ਹੈ ਕਿਉਂਕਿ ਉਹ ਦੂਜੇ ਦੀ ਚੀਜ਼ ਵਾਪਸ ਕਰਦਾ ਹੈ।
+ਲੇਖ|ਪਾਣੀ ਦੀ ਬੱਚਤ ਬਾਰੇ ਦੋ ਸੁਝਾਅ ਦਿਓ।|ਲੋੜ ਨਾ ਹੋਣ ਤੇ ਟੂਟੀ ਬੰਦ ਕਰੋ ਅਤੇ ਮੀਂਹ ਦਾ ਪਾਣੀ ਇਕੱਠਾ ਕਰੋ।
+غیر درسی عبارت~درسی عبارت~عبارت~نثر|علی نے اپنی کتاب دوست کو دے دی۔ اس عمل سے کیا ظاہر ہوتا ہے؟|علی مددگار ہے کیونکہ اس نے دوست کی ضرورت کا خیال رکھا۔
+مضمون~مضمون نویسی|صفائی پر مضمون کے تین نکات لکھیں۔|صفائی کی اہمیت، روزمرہ عادتیں اور محلے کی مشترکہ ذمہ داری۔
+خط~خط نویسی|دوست کو خط میں دعوت کا ایک جملہ لکھیں۔|پیارے دوست، جمعہ کو ہماری کتابوں کی نمائش میں ضرور آنا۔
+شاعری~نظم|“چاند مسکرایا” میں کون سا انسانی وصف ہے؟|مسکرانے کی صفت چاند کو دی گئی ہے۔
+کہانی|ایک لڑکا گم شدہ بٹوا واپس کرتا ہے۔ کہانی کا مرکزی خیال کیا ہے؟|مرکزی خیال ایمانداری ہے کیونکہ لڑکے نے دوسرے کا مال واپس کیا۔
