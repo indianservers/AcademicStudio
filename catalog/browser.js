@@ -67,8 +67,13 @@ try {
   await click("Add to workspace");
   await expect(p.locator("dialog")).not.toBeVisible();
   await p.reload();
-  await click("Account menu");
-  await click("Administration");
+  const direct = p.getByRole("button", { name: "Subject Master", exact: true }).first();
+  const account = p.getByRole("button", { name: "Account menu", exact: true }).first();
+  await direct.or(account).first().waitFor({ state: "visible" });
+  if (!(await direct.isVisible())) {
+    await click("Account menu");
+    await click("Administration");
+  }
   await click("Subject Master");
   await p.fill(".smFilters [name=q]", "CS205ES");
   await expect(p.locator("#smDetails")).toContainText("Open course");

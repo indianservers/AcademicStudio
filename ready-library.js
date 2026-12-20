@@ -1,3 +1,4 @@
+import { studyBar } from "./self-study.js";
 import { paginate } from "./teaching-pack-export.js";
 import { types } from "./materials.js";
 import "./ready-library.css";
@@ -52,6 +53,7 @@ export function toolbar(c, state, icon, h) {
  ${ch ? `<button data-whole aria-label="${topic ? "Whole chapter" : "Selected topic"}" title="${topic ? "Whole chapter" : "Selected topic"}">${h(ch.name)}</button>` : ""}
  ${topic ? `<b>${h(topic)}</b>` : ""}
  </nav>
+ ${studyBar(state,icon)}
  <label class="readySearch">${icon("Search")}<input type="search" aria-label="Find a resource" placeholder="Search resources in ${h(topic || ch?.name || c.subject)}"></label>
  <div class="teachTools">${Object.entries(groups)
    .map(

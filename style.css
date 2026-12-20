@@ -833,3 +833,21 @@ header select {
   .rowDetails dt { font-size:12px; color:#576483; font-weight:600; }
   .rowDetails dd { margin:4px 0 14px; white-space:pre-wrap; }
 }
+
+.copyStatus {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #20204a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  z-index: 10000;
+}
+aside .directoryLink {
+  display: block;
+  padding: 10px 14px;
+  color: inherit;
+  text-decoration: underline;
+}

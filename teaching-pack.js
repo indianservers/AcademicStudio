@@ -304,7 +304,7 @@ function documents(c, context, keys, cloud, published, profile, catalogue) {
     )
       body += "\n\n" + built[1].slice(built[1].indexOf("Teacher guide"));
     if (!keys) body = body.replace(/^Award .*per question\.$/gm, "");
-    if ([4, 5, 6, 7, 16].includes(i) && profile.level) {
+    if (!import.meta.env.LOCAL_STUDIO && [4, 5, 6, 7, 16].includes(i) && profile.level) {
       const [work, ...key] = body.split(/\nTeacher guide\n/);
       body = [work + "\n\n" + levelTask(profile.level, focus), ...key].join(
         "\nTeacher guide\n",
@@ -493,18 +493,21 @@ export function bindPack(
       toggle.setAttribute("aria-expanded", isOpen);
       let count = 0;
       for (const i of ids) {
-        inputs[i].disabled = student && teacherOnly.has(i);
+        inputs[i].disabled = (student && teacherOnly.has(i)) ||
+          (import.meta.env.LOCAL_STUDIO && !published.some(row=>row[definitions[i][1]]));
         const row = inputs[i].closest(".tpRow");
-        row.hidden = inputs[i].disabled || (!isOpen && i >= 8);
+        row.hidden = inputs[i].disabled || (!import.meta.env.LOCAL_STUDIO && !isOpen && i >= 8);
         if (!row.hidden) count++;
       }
       const heading = toggle.parentElement;
-      if (student && section === 0) {
+      if (import.meta.env.LOCAL_STUDIO) {
+        toggle.hidden = true;
+      } else if (student && section === 0) {
         inputs[8].closest(".tpRow").hidden = false;
         count = 1;
         toggle.hidden = true;
       } else toggle.hidden = false;
-      heading.hidden =
+      heading.hidden = import.meta.env.LOCAL_STUDIO ? count===0 :
         student &&
         section === 0 &&
         !(isOpen || ids.some((i) => !teacherOnly.has(i)));
@@ -598,11 +601,15 @@ export function bindPack(
       formats[i].disabled = opts.output === "pdf" || !inputs[i].checked;
     });
     $("[data-pack=download]").disabled = !n || busy || loading;
-    $("[data-pack=complete]").disabled = busy || loading;
+    $("[data-pack=complete]").disabled = busy || loading || !total;
     all("[data-pack=present],[data-pack=quiz]").forEach(
       (el) => (el.disabled = busy || loading),
     );
     all("[data-view]").forEach((el) => (el.disabled = busy || loading));
+    if(import.meta.env.LOCAL_STUDIO){
+      $("[data-pack=present]").disabled ||= inputs[2].disabled;
+      $("[data-pack=quiz]").disabled ||= inputs[14].disabled;
+    }
     $("[data-pack=save]").disabled = !n || busy;
   }
   refresh();
@@ -615,6 +622,10 @@ export function bindPack(
         return cloud.user ? import("./publication.js") : null;
       })
       .then(async (m) => {
+        if (import.meta.env.LOCAL_STUDIO) {
+          const {localApproved}=await import("./local-library/client.js");
+          return localApproved(chapters.map(entry=>scopeFor(c,path,entry.ch,entry.target)));
+        }
         if (!m) return [];
         const rows = [];
         for (let offset = 0; offset < chapters.length; offset += 6) {
@@ -634,11 +645,17 @@ export function bindPack(
       .then((data) => {
         published = data;
         cachedKeys = undefined;
-        status.textContent = "";
+        status.textContent = import.meta.env.LOCAL_STUDIO ? data.some(row=>Object.keys(row).length)
+          ? "Only approved MySQL resources are available here."
+          : "No approved MySQL resources for this selection yet." : "";
+        if(import.meta.env.LOCAL_STUDIO && !old){
+          preset.value="Complete Chapter";
+          inputs.forEach(el=>el.checked=true);
+        }
       })
       .catch(() => {
         status.textContent =
-          "Shared library unavailable. Using local materials.";
+          import.meta.env.LOCAL_STUDIO ? "Local MySQL is unavailable." : "Shared library unavailable. Using local materials.";
       })
       .finally(() => {
         loading = false;
@@ -887,6 +904,7 @@ export function bindPack(
           }))
           .filter(
             (d, i) =>
+              (!import.meta.env.LOCAL_STUDIO || (d.version && !d.fallback)) &&
               !inputs[i].disabled &&
               (pack === "present"
                 ? i === 2

@@ -1,0 +1,587 @@
+{
+  "fegp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp101.pdf",
+    "sha256": "9a2ff6ddbbd42bbd140a340c20ab27d4e7b8626148518acbb5adca7b93644347",
+    "pages": 17
+  },
+  "fegp102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp102.pdf",
+    "sha256": "057f2a0a5e74afd850f2b8e41315d58fa2b9409fbd587f7d9b92a7420f190db1",
+    "pages": 53
+  },
+  "fegp103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp103.pdf",
+    "sha256": "c33f3769dc238bf1593ae3bc16c8721d422fe4e57d79b18f085b1ed1669f9cdb",
+    "pages": 32
+  },
+  "fegp104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp104.pdf",
+    "sha256": "8f7d28bab6f2108de771ff4a16c03a383b0e23a2f5699f8cf41915bbf0a921f2",
+    "pages": 44
+  },
+  "fegp105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp105.pdf",
+    "sha256": "467aa97ca5a18533a7738ddd57020de3d322c63013018edd06714ac23436dabf",
+    "pages": 33
+  },
+  "fegp106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp106.pdf",
+    "sha256": "f03f2030420f0f1aa173348bd4fbb3b133a4b8de93cb56db9f5085d5c03a4d53",
+    "pages": 29
+  },
+  "fegp107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp107.pdf",
+    "sha256": "c142b8d472ced617817fb9986e73e44656a9d8c0693e80228f7e0a21d8817e12",
+    "pages": 50
+  },
+  "fegp108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp108.pdf",
+    "sha256": "7c777e26cad8154b5bb55308c36cc47173084ad1ec1ad3c2f5a7cf863e132e53",
+    "pages": 38
+  },
+  "fegp109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp109.pdf",
+    "sha256": "2a675ebe6523c343d88ae43ba173a8dabac2881e3caabeffa8d0379435f02f04",
+    "pages": 40
+  },
+  "fegp110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp110.pdf",
+    "sha256": "2c286fb7a738c1f17824a338248b40ccaaf0733f6f37b356c6349e27e317f2ec",
+    "pages": 56
+  },
+  "fecu101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu101.pdf",
+    "sha256": "8173ff76c173f2775d490aaa4beb311c08ba343212de44142caa9090d6e44183",
+    "pages": 8
+  },
+  "fecu102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu102.pdf",
+    "sha256": "554cd7f2bb9cddd99065d80de739fe60cb1be6375c878115ecc4cbd1cd04c48b",
+    "pages": 26
+  },
+  "fecu103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu103.pdf",
+    "sha256": "8152108ef9672c8588183481c2d9aceea3bef0121f66827421f77b0c83fa03c8",
+    "pages": 26
+  },
+  "fecu104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu104.pdf",
+    "sha256": "e455c054ef54832a898da0d65368e3e21dea3146aabdf57d7a96ca9f805944bb",
+    "pages": 18
+  },
+  "fecu105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu105.pdf",
+    "sha256": "7d3ee8442e26b6f496661f934ea295eec231b5eb9ff4db3b86a5fe3575184693",
+    "pages": 22
+  },
+  "fecu106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu106.pdf",
+    "sha256": "724430ffe475776fd2fb6690152d5e3a869a202cbbbafbc325562a223bdf64b8",
+    "pages": 22
+  },
+  "fecu107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu107.pdf",
+    "sha256": "27baf8b9f3d6b5e33f02dd8ea08dadfce95ec68c466fd81b721f6b9d865afd73",
+    "pages": 20
+  },
+  "fecu108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu108.pdf",
+    "sha256": "c85586ac03db887157e2773fa22d15ac444921a5b744a5bd0939fa92d0081c4a",
+    "pages": 20
+  },
+  "fecu109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu109.pdf",
+    "sha256": "1f35f9f23d3bf085e2806057a13f584dafe7016d54291010761150eb1237220c",
+    "pages": 20
+  },
+  "fecu110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu110.pdf",
+    "sha256": "f19717a6196b75fb719f5122ad107ec440339399137a626e3f3c77eb91607aa9",
+    "pages": 24
+  },
+  "fecu111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu111.pdf",
+    "sha256": "59908f5a38e8b654a21e05b8f8872f2dd1c2dac6e2321055f04064c7a49e0cfc",
+    "pages": 24
+  },
+  "fecu112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu112.pdf",
+    "sha256": "514963bedfef5679733b4d2b6b7274629ebc9031dcded7777bf0324bf7404928",
+    "pages": 24
+  },
+  "fepr101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fepr101.pdf",
+    "sha256": "256fda6b053cda4dbc836dcbd88e984d1f4d9f04849c8465129506cc2a162ddb",
+    "pages": 38
+  },
+  "fepr102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fepr102.pdf",
+    "sha256": "c4f0906c5fdb055f6e8309197e19128e651f845ce8dd0f7e86eb34df98e79608",
+    "pages": 36
+  },
+  "fepr103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fepr103.pdf",
+    "sha256": "3fc967ff357914eeccfcc8d1d41b672bed36a48b123fc6ab7942ca90a74cdb03",
+    "pages": 28
+  },
+  "fepr104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fepr104.pdf",
+    "sha256": "86cc9ae841d18d011fd177e8640eed96970a18bb76fe467e2be3c0ad339a9849",
+    "pages": 28
+  },
+  "fepr105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fepr105.pdf",
+    "sha256": "3d58845dbed7a3721a11602ff63c06b5b299aafe75b57d60072aa232ef013b46",
+    "pages": 34
+  },
+  "fees101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees101.pdf",
+    "sha256": "d3bad3f707113687c48362cf8574ce9e688dc35e527d4ca3f9bc427d3ee4f95f",
+    "pages": 26
+  },
+  "fees102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees102.pdf",
+    "sha256": "ed4dcdaf0fba0cf55eff9645da8a283b56b0337a638131b06612e1868c8cdb4c",
+    "pages": 14
+  },
+  "fees103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees103.pdf",
+    "sha256": "3ae159e35d54260e9f32b3cc490031ff51a09137f8076e178502d9a99650af74",
+    "pages": 18
+  },
+  "fees104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees104.pdf",
+    "sha256": "2657565e4afcf2eca93c613e00be2fb657b06da6ea02b7b027cb1adb4a894972",
+    "pages": 16
+  },
+  "fees105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees105.pdf",
+    "sha256": "5f7ca39381b763a4f7b65e78192c35cccb8096528046ed967fd2eb79994e1e3a",
+    "pages": 10
+  },
+  "fees106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees106.pdf",
+    "sha256": "0453599a6966cb1a726b750418d074fa0898febbe59b4560cc79822e403ace9e",
+    "pages": 20
+  },
+  "fees107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees107.pdf",
+    "sha256": "cb590e0d945d06dc74bbbdc0a0e6c8b9b2c78ff045a73552b6ae7f833a76ee77",
+    "pages": 20
+  },
+  "fees108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees108.pdf",
+    "sha256": "6a995886c6f889b8fa6e5ac9f80b8b9471ce60500294f1453fb748feead2c44a",
+    "pages": 12
+  },
+  "fees109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees109.pdf",
+    "sha256": "31cffd4d51c92c23fc49aa863a3b76ddd71a7c661c228c580696ec18ecec3ac7",
+    "pages": 12
+  },
+  "fees110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees110.pdf",
+    "sha256": "625b3e0b751fe482ee5587d08bc583655a14085d21f7224c3831c80cc8828940",
+    "pages": 14
+  },
+  "fees111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees111.pdf",
+    "sha256": "61d0eaa6113cc92c0d49711e79d6d40cdc6a3d5918330eb5ba30abbcb0b3d569",
+    "pages": 10
+  },
+  "fees112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees112.pdf",
+    "sha256": "e9607dcbe334b80c3584e062596972ea9cee1697fab48d5e1bc2ff3fef5edf77",
+    "pages": 10
+  },
+  "fees113": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees113.pdf",
+    "sha256": "322533abb90825b8bdc83d5a6e239acc49fc0479abaecd4caf7511966c4ef45c",
+    "pages": 12
+  },
+  "fees114": {
+    "url": "https://ncert.nic.in/textbook/pdf/fees114.pdf",
+    "sha256": "eadb00de667498a7981b7010f369c99dbaab82c599e457c0fd640e11d3e58d96",
+    "pages": 14
+  },
+  "fhml101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml101.pdf",
+    "sha256": "7e913dbed6dc5de053f1c3ac3385411315133e4b812ace6f361e09edf172c606",
+    "pages": 12
+  },
+  "fhml102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml102.pdf",
+    "sha256": "9d9a58b74451f80b1ba956cd34f398c1db2eeb1429d71e1289e38f5d09c71727",
+    "pages": 12
+  },
+  "fhml103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml103.pdf",
+    "sha256": "67f950bea171b7bb5337208b843bbb3764b18768017428a7bf52f11c838a7b51",
+    "pages": 8
+  },
+  "fhml104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml104.pdf",
+    "sha256": "eee3f07a884a47d9472ef11c58f7132f186e27230aef66ca335f4c4f0e1e196b",
+    "pages": 12
+  },
+  "fhml105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml105.pdf",
+    "sha256": "f0911e79632d2247626eb3e554f8828a0871c109758216a37de3124f069f6731",
+    "pages": 6
+  },
+  "fhml106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml106.pdf",
+    "sha256": "7f762fe6a52f4265af95c1dbdd7d2ded09503567188a82123193162216e140cb",
+    "pages": 9
+  },
+  "fhml107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml107.pdf",
+    "sha256": "bfc793dc4fad7917f6df4ec82af9dc386189c55964c3869669a4b556b890344c",
+    "pages": 15
+  },
+  "fhml108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml108.pdf",
+    "sha256": "41eb4ad56984b06671a82bbb66659f2f76ff26da2ade2678bf5b9fe83f505cd6",
+    "pages": 19
+  },
+  "fhml109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml109.pdf",
+    "sha256": "17a5c09b2870365256796da5c3cbfa2019f4ca61572ce16c591be01f84fcc12b",
+    "pages": 11
+  },
+  "fhml110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml110.pdf",
+    "sha256": "23b29972669ac1cc0bd9108e6bc9fe3d13c4a2a54a835e4480fc87e8a0150581",
+    "pages": 17
+  },
+  "fhml111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml111.pdf",
+    "sha256": "5a80fa5cb0b2861a54838ab0ec33f99c66d8c5172e2701e71c7a64fb52786c09",
+    "pages": 6
+  },
+  "fhml112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml112.pdf",
+    "sha256": "fa783b968910078f71817239dd198570c5e5b131ad410bfe86e8aacb5421225a",
+    "pages": 17
+  },
+  "fhml113": {
+    "url": "https://ncert.nic.in/textbook/pdf/fhml113.pdf",
+    "sha256": "41db938247ad6bc0fbcbf7cef7a1d3b06b48edc41f75a5c3fdc9bff18c8b079c",
+    "pages": 24
+  },
+  "fekr101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr101.pdf",
+    "sha256": "b625ad8840023abc046346a41a6d8f35c9d950962c260b86f11bd317fb4e2f6c",
+    "pages": 9
+  },
+  "fekr102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr102.pdf",
+    "sha256": "f0deb365daf7fb15f6239940ac21603bb37fdb8cb454ff094488235f3d57aa27",
+    "pages": 10
+  },
+  "fekr103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr103.pdf",
+    "sha256": "7f349093cad08c6e9094845a547f60f617c247c86a635fc402774392c2a0c87c",
+    "pages": 5
+  },
+  "fekr104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr104.pdf",
+    "sha256": "07de94b4d0db14d8b65ae42a0de732bf2df2b539ff8795df1db6518504de0bad",
+    "pages": 4
+  },
+  "fekr105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr105.pdf",
+    "sha256": "4c28cdb0f6e2bf02cc118bde4834e46e523c305aedd0cb67b37e1da342d7404f",
+    "pages": 5
+  },
+  "fekr106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr106.pdf",
+    "sha256": "fcbaa0122cb4cc312f3d5845b46dc36ab52d26f726de410fc5717e695547bc55",
+    "pages": 13
+  },
+  "fekr107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr107.pdf",
+    "sha256": "f3eb9ce50b3c40aca6a650ea0d96de0bf3e72451cd42695d03bd04d66101f129",
+    "pages": 6
+  },
+  "fekr108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr108.pdf",
+    "sha256": "cbdc1753646f1c0c7255ef7d5306537f50aa2b4d39f143c67dacdf8c9a3b1eb2",
+    "pages": 8
+  },
+  "fekr109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr109.pdf",
+    "sha256": "4644accb0fa7b26860503400b0fb8cf5f0845ee95fdca33774f3bb458edb4609",
+    "pages": 9
+  },
+  "fekr110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr110.pdf",
+    "sha256": "f1ed37cda96f7ec7a3eea4c8b04b499c65fe75e3c7dad7c6bf8a1ae5e8bd3738",
+    "pages": 4
+  },
+  "fekr111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr111.pdf",
+    "sha256": "21ba70b51581f057f5350c7e84d6d8b46cda2998b1709aa09b237411d3e00e2d",
+    "pages": 3
+  },
+  "fekr112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr112.pdf",
+    "sha256": "7647ef3c6c18ce9e0dc7e43e6bc73b1199b176e8f56bc1d90b68640a0607b81a",
+    "pages": 14
+  },
+  "fekr113": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr113.pdf",
+    "sha256": "1367257e5ac04c83ef4d378077f5c06b058be44a13c2c7c9009bdddb4bce799a",
+    "pages": 6
+  },
+  "fekr114": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr114.pdf",
+    "sha256": "a4887527c7b12ca927d84ba516c32ab9ffd6dabe54d1b69e953e2dcf085d96e4",
+    "pages": 7
+  },
+  "fekr115": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr115.pdf",
+    "sha256": "5fc44fa3a840349010cfca8b557cfbed83b69a92d58b4494a7e2a5419f2f6ba7",
+    "pages": 8
+  },
+  "fekr116": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr116.pdf",
+    "sha256": "f894b03ce1e810b4baa0e9af3aa68b8d345246fddd996be6102c42ea31545641",
+    "pages": 15
+  },
+  "fekr117": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr117.pdf",
+    "sha256": "17d3f598e9c006e734493fcf650309162de3dac9ae6faf90a74747d0deb5138d",
+    "pages": 14
+  },
+  "fekr118": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr118.pdf",
+    "sha256": "12e661b306d5e34b7b545f4b19b765a7c8ff20f2e8a1a89527ca454b3a3c4e0d",
+    "pages": 4
+  },
+  "fekr119": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr119.pdf",
+    "sha256": "38288985beabcb12f8bfd7ff1ecfb3d04b7e46f427c633288d5d424896a46dc2",
+    "pages": 9
+  },
+  "fekr120": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr120.pdf",
+    "sha256": "dc053fd56a541f2a892106e8b6428945bb644ca7b9ec232f8eede72f31181355",
+    "pages": 3
+  },
+  "fekr121": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr121.pdf",
+    "sha256": "8203467c815b3f0ed5bfcccecb936e84f025ac4ff7f9bce9855a91c94cb1b1db",
+    "pages": 4
+  },
+  "fekr122": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekr122.pdf",
+    "sha256": "c756204ebe5f45c2f9a22942baa3b0167db59dbb599d94883aa8b75cab44e48c",
+    "pages": 12
+  },
+  "fsde101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde101.pdf",
+    "sha256": "690d1fa09004f723de670c02276ffd07421f822bc0595db4ad478cbafe44b0db",
+    "pages": 24
+  },
+  "fsde102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde102.pdf",
+    "sha256": "a5eec3d513fbd8856d8f60b608e774f794e4591304c229b80e434f19508fb146",
+    "pages": 6
+  },
+  "fsde103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde103.pdf",
+    "sha256": "d53a55caeaf55c1bf1836916a8532a8aeec66389ab32faa3b7c7ef8dada1a587",
+    "pages": 16
+  },
+  "fsde104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde104.pdf",
+    "sha256": "8b5a1885a3a49bc22df78d72d72e8528c4581368a32de02b8aabb28b2f51a77b",
+    "pages": 14
+  },
+  "fsde105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde105.pdf",
+    "sha256": "9646c675fe354a5e4a76660d36d677c1b36a52c2661e4140b12c9b2c4ca446d6",
+    "pages": 9
+  },
+  "fsde106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde106.pdf",
+    "sha256": "fb222c17d09f3c3fb8535e14e7b8a5182bbdfbca31ff473b3d7190332dd24e89",
+    "pages": 7
+  },
+  "fsde107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde107.pdf",
+    "sha256": "7f25533ae4e7250ce329ac18454d10fcac5923f4b5ca7b7aaaf63f8398c6f1fc",
+    "pages": 12
+  },
+  "fsde108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde108.pdf",
+    "sha256": "ac5a6e0a1e6a202866cab92cd68bfe561047c1350240c0ddad353c173a7da5d3",
+    "pages": 9
+  },
+  "fsde109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde109.pdf",
+    "sha256": "b08a07a55ac250298996634b77442bc9c55915e941878e8bee11c59367a4560f",
+    "pages": 8
+  },
+  "fsde110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde110.pdf",
+    "sha256": "db072d53465fb0662ab2c3b4d654d6f186e5e6100befe564aec0e2bab89594ae",
+    "pages": 6
+  },
+  "fsde111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde111.pdf",
+    "sha256": "44db081ff21b87b48dbf626baa1eccf9a44bfe787a45654f0b6777d3df8bd48b",
+    "pages": 9
+  },
+  "fsde112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde112.pdf",
+    "sha256": "ede674d2a9d2d9377122cf013adf5688bf6f0d411a78d45e218ae91afd53a024",
+    "pages": 9
+  },
+  "fsde113": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde113.pdf",
+    "sha256": "d36313ce10e0d3280b553b8c4fdd5d53a920a1fe555dd83c824d10e4b7062507",
+    "pages": 11
+  },
+  "fsde114": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde114.pdf",
+    "sha256": "d5160138cb36eeac53093ecf40b4f8c8a4f7cdf755cc0d37eda5c8d74c8d7ff6",
+    "pages": 11
+  },
+  "fsde115": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde115.pdf",
+    "sha256": "95be447cf968587686eabccee5127971ab672e50b42457f78db42b28f96beb9a",
+    "pages": 8
+  },
+  "fsde116": {
+    "url": "https://ncert.nic.in/textbook/pdf/fsde116.pdf",
+    "sha256": "6352ad486b01c82cd476ffc0c6acc25eb7859ee3b2fec2cc559f36537e5aa2ba",
+    "pages": 9
+  },
+  "fuky101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky101.pdf",
+    "sha256": "59c96ca62af3dc15b3192d8aad36ec78dc9d0863b3baee7db5d5413e875c6559",
+    "pages": 7
+  },
+  "fuky102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky102.pdf",
+    "sha256": "b7065dda41a829ac50b8798b358ecff6836286ac103487170715f44488b367e8",
+    "pages": 9
+  },
+  "fuky103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky103.pdf",
+    "sha256": "295e04a1d79974ea152b9cc6b45aa8ff6dffa1ba2c7f7af4c0e2c7ab0afbf6be",
+    "pages": 9
+  },
+  "fuky104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky104.pdf",
+    "sha256": "581fdb27ab571cc3d30b11d82db7102155c5b95806daa5c3801ec857ecfcaf2f",
+    "pages": 6
+  },
+  "fuky105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky105.pdf",
+    "sha256": "15c4ee37227a9ed9a90ba5c7a10e936d45a3f8f410f6db531b48f1d6f0018e75",
+    "pages": 7
+  },
+  "fuky106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky106.pdf",
+    "sha256": "d4f5659dff730e66722c4b7d3bea089c485c4addded5dd2551dbca818a005aaa",
+    "pages": 9
+  },
+  "fuky107": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky107.pdf",
+    "sha256": "9d252b4eab7e33697011d07eea50689183a16d040232f8bc4bad89d8b9d308cc",
+    "pages": 7
+  },
+  "fuky108": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky108.pdf",
+    "sha256": "51bb0adc480e0d99bd93ed7399efcdf0721f7d365834bc9655cad18734bb74b7",
+    "pages": 7
+  },
+  "fuky109": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky109.pdf",
+    "sha256": "3390d438057223b2c2cd3cf8950842664c5dd80d8166d0190ad0e38fb9531616",
+    "pages": 5
+  },
+  "fuky110": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky110.pdf",
+    "sha256": "a097b55d2766b68b596e3371efb3ca2ebc8578c032cdce0f67557ebe613d7de3",
+    "pages": 9
+  },
+  "fuky111": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky111.pdf",
+    "sha256": "368ab07e49d81b129bd7a4d5a97849383f718d80e5069119a698360bfc4ab8a9",
+    "pages": 10
+  },
+  "fuky112": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky112.pdf",
+    "sha256": "196e16789b69da94e4e3d39cd894ba7aa7ee1792c037424fdab4d7ccf1bda27a",
+    "pages": 5
+  },
+  "fuky113": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky113.pdf",
+    "sha256": "85d71d656c63146acbdd76f432b0f5a39c16a7dfe4e0ab8c1828ca1bd4cf9fac",
+    "pages": 8
+  },
+  "fuky114": {
+    "url": "https://ncert.nic.in/textbook/pdf/fuky114.pdf",
+    "sha256": "98067b0322d228264cd938bcff80252f2ef2195e36a13e149663d4f7c7e3addc",
+    "pages": 9
+  },
+  "fekb101": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb101.pdf",
+    "sha256": "059a78a8089b57b8a068d4359edc32a688f83ab868a8a19935901801b3836f6f",
+    "pages": 33
+  },
+  "fekb102": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb102.pdf",
+    "sha256": "1539513636f10b7288fcb503e8c74b66c0f446aaf48a6b32f86bd2ec2abd8f8b",
+    "pages": 21
+  },
+  "fekb103": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb103.pdf",
+    "sha256": "85a3893c9e7137f8929bc6f683b8dc2ee6df242cb2da3b95ceea9498ccf5b969",
+    "pages": 26
+  },
+  "fekb104": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb104.pdf",
+    "sha256": "a6a602aca9bcff59a0e4aabaaee7e7c4ed7b50d4fde3d2c2e3d7db1593f2c044",
+    "pages": 22
+  },
+  "fekb105": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb105.pdf",
+    "sha256": "669a0bc2d750197d4b4f5de65274eac93e3fd667840d085e79cef2bd94aeb48b",
+    "pages": 22
+  },
+  "fekb106": {
+    "url": "https://ncert.nic.in/textbook/pdf/fekb106.pdf",
+    "sha256": "8ec0ccdf0df29b6331dfe512a139243818cc396d8630061e9c057f9322d2029a",
+    "pages": 28
+  },
+  "feky101": {
+    "url": "https://ncert.nic.in/textbook/pdf/feky101.pdf",
+    "sha256": "7638c920981e875ebcadc1e242114d1cf8d1b1854ce159192057358dc09e522c",
+    "pages": 13
+  },
+  "feky102": {
+    "url": "https://ncert.nic.in/textbook/pdf/feky102.pdf",
+    "sha256": "934ed8f81c0b108ede5ae25e488aeb3626861b46ff7dbd1bd7c7414019c5ba13",
+    "pages": 27
+  },
+  "feky103": {
+    "url": "https://ncert.nic.in/textbook/pdf/feky103.pdf",
+    "sha256": "fa93a302df33896639878d1e1cde09fa689b23a3692c864f6f61de57b9a92bb7",
+    "pages": 35
+  },
+  "feky104": {
+    "url": "https://ncert.nic.in/textbook/pdf/feky104.pdf",
+    "sha256": "e3ca1a563681719748aba2423c85d70f1c1170659abb97c4b4bc2e307eab4253",
+    "pages": 33
+  },
+  "feky105": {
+    "url": "https://ncert.nic.in/textbook/pdf/feky105.pdf",
+    "sha256": "94c3f9778cd6291d73f728cc2b0ea1aeced291c4e343ad0c7e261fdb48a2cd8d",
+    "pages": 102
+  }
+}

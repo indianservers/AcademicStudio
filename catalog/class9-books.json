@@ -74,6 +74,11 @@
     "sha256": "dc82ff62186838191296abe19bfef785749ca11f9a7f58d06357043a82702e44",
     "pages": 7
   },
+  "iesc102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc102.pdf",
+    "sha256": "f50bf0b4d8a7fb0c7b9adffd335acd0d29d807336c0e011cce0ce898aac22a5c",
+    "pages": 20
+  },
   "iesc103": {
     "url": "https://ncert.nic.in/textbook/pdf/iesc103.pdf",
     "sha256": "a0d1f9b22e6bf084e6ce89d98fa60ec92b956a6f26f3cfdfe2354003d04192fe",
@@ -104,6 +109,11 @@
     "sha256": "b400e01b4d4f045c97c2bfee4508cc1dd1d1f43fa455dc0758e6f21b42d10124",
     "pages": 22
   },
+  "iesc109": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc109.pdf",
+    "sha256": "d588c71178ea87439e9bce3234dadde876c9b54b71587cf4b1b367860c289d57",
+    "pages": 22
+  },
   "iesc110": {
     "url": "https://ncert.nic.in/textbook/pdf/iesc110.pdf",
     "sha256": "0ac97e4f2c0a983147f3d5a4e34df5f776f26de88fa8f4ec4e4eda2272e5f49e",
@@ -118,6 +128,11 @@
     "url": "https://ncert.nic.in/textbook/pdf/iesc112.pdf",
     "sha256": "c3cfe38c7345eb1a9062a9f4d79b236a51b15eba07fb42005e9f4b427402120a",
     "pages": 24
+  },
+  "iesc113": {
+    "url": "https://ncert.nic.in/textbook/pdf/iesc113.pdf",
+    "sha256": "c690fbd95e16f6e82f386f8e543114ee61954a829d2e58476850d6f5fb067723",
+    "pages": 21
   },
   "iebe101": {
     "url": "https://ncert.nic.in/textbook/pdf/iebe101.pdf",
@@ -164,6 +179,11 @@
     "sha256": "b2f6bcdfa113a2aa22b83566c7c10d7675272345bb8e8ee87329ec620e20788b",
     "pages": 12
   },
+  "iest102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest102.pdf",
+    "sha256": "49ac14f6cfaa175cc7e77a61659cf6a219c63a15475d40b5a1ded1112670a0e3",
+    "pages": 26
+  },
   "iest103": {
     "url": "https://ncert.nic.in/textbook/pdf/iest103.pdf",
     "sha256": "304075eec88c0d854645c2a478fff5649abbb53d8b48e753a103aa2e56fb4317",
@@ -204,6 +224,11 @@
     "sha256": "3bbe1e968022d3f964743a45909bdd90f02948e9d82e0e2aa84b5290316fd84b",
     "pages": 20
   },
+  "iest202": {
+    "url": "https://ncert.nic.in/textbook/pdf/iest202.pdf",
+    "sha256": "e2a8aac96bfb8f3af3bcd9b6765d7d242a16a59a5b120130dd7e2fb3b1adfe2f",
+    "pages": 24
+  },
   "iest203": {
     "url": "https://ncert.nic.in/textbook/pdf/iest203.pdf",
     "sha256": "486ac7eb7fbee008d2e1bbc4984228f963c50692785db0d178d3db8edb947cc7",
@@ -223,6 +248,56 @@
     "url": "https://ncert.nic.in/textbook/pdf/iest206.pdf",
     "sha256": "c2223e6fb1e181e6afe1c5cb9324900e746d9b07a49fad016ae0f7870ccff750",
     "pages": 28
+  },
+  "iees101": {
+    "url": "https://ncert.nic.in/vocational/pdf/iees101.pdf",
+    "sha256": "84ed98ec008de41de45ddf983b729800b14b7ef6c9dbaeda8b10ba415ee6fde9",
+    "pages": 54
+  },
+  "iees102": {
+    "url": "https://ncert.nic.in/vocational/pdf/iees102.pdf",
+    "sha256": "700323d2c1d3ec97dad32e24100f746dcdf4f5a4b066d3c3016245a5e915c985",
+    "pages": 28
+  },
+  "iees103": {
+    "url": "https://ncert.nic.in/vocational/pdf/iees103.pdf",
+    "sha256": "e0d5925cf26ab12e379f90a32d88ee0c1d0cf0104eeb17ec0dd16ac2ef60d6dc",
+    "pages": 52
+  },
+  "iees104": {
+    "url": "https://ncert.nic.in/vocational/pdf/iees104.pdf",
+    "sha256": "6509914094625ac290189d285e9095c087594f5cda6a54d980139e6bafcadd35",
+    "pages": 28
+  },
+  "iees105": {
+    "url": "https://ncert.nic.in/vocational/pdf/iees105.pdf",
+    "sha256": "d61f5e29d30c3a6ea74b8c2b0a1a27e728047c4b058d52d7c82a1f1d416ba22d",
+    "pages": 31
+  },
+  "ieeo101": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieeo101.pdf",
+    "sha256": "1a6fa68db77d9c4def37962fdb233f82f443a6139fab6ee585120ec1b5afb87f",
+    "pages": 14
+  },
+  "ieeo102": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieeo102.pdf",
+    "sha256": "a8cc2ff4d6fa610353174f53136c71649587ff8349f5a60431ec7f14d954d86a",
+    "pages": 30
+  },
+  "ieeo103": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieeo103.pdf",
+    "sha256": "cdd259cd6e047bc3545069dbeb13e563d0bbe879a60fcd4238e3c76875df656f",
+    "pages": 53
+  },
+  "ieeo104": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieeo104.pdf",
+    "sha256": "6651806883800463bb629e1149db9072bfd26f3985468b326a91a9084ed6ca8d",
+    "pages": 39
+  },
+  "ieeo105": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieeo105.pdf",
+    "sha256": "db1d44fc8208b662b90499bc80b94eb855dd7838a6fe4c395212e9f22f3b8b0d",
+    "pages": 42
   },
   "iehp101": {
     "url": "https://ncert.nic.in/textbook/pdf/iehp101.pdf",
@@ -338,5 +413,70 @@
     "url": "https://ncert.nic.in/textbook/pdf/iuju101.pdf",
     "sha256": "e0d24e03bc1a5d9fc767f1874e1669bb7a6b314790b43715af907622779cdb94",
     "pages": 22
+  },
+  "iuju102": {
+    "url": "https://ncert.nic.in/textbook/pdf/iuju102.pdf",
+    "sha256": "46fc023641633a0e4099005e8e05e73fb3375277c3ea9cbe0e9d54cdddf5ab4a",
+    "pages": 19
+  },
+  "ievc101": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievc101.pdf",
+    "sha256": "b1a97444a43e8ee27dbfe0b46954efba4a96f3d2eac883196c9233fc4ed966ae",
+    "pages": 23
+  },
+  "ievc102": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievc102.pdf",
+    "sha256": "9094cd36dfde8654202ff723209e15fff5f86a62a778d85bd458c11d58028607",
+    "pages": 26
+  },
+  "ievc103": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievc103.pdf",
+    "sha256": "aa471cc0a92db2240b2ea776bb62dbb6af1631e584894217b918d902e981c494",
+    "pages": 19
+  },
+  "ievc104": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievc104.pdf",
+    "sha256": "f76285cb97817fbf76514eb302907506e3d5b098e542da518567cb6bdcac759f",
+    "pages": 19
+  },
+  "ievc105": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievc105.pdf",
+    "sha256": "9339393c4438d6dc0fdcf762a6ce4f0c86a038eccabf3b8d45445ddec956a76f",
+    "pages": 19
+  },
+  "ieva101": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieva101.pdf",
+    "sha256": "f4e1b51be0a61f3164988a402cbc2009fc43dddea99f92f89e23d5c4577e79ba",
+    "pages": 23
+  },
+  "ieva102": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieva102.pdf",
+    "sha256": "29f34a9bf7db45374dca518e3c20e10522e0ea72ae7fdf35167fb6a7979f0a00",
+    "pages": 25
+  },
+  "ieva103": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieva103.pdf",
+    "sha256": "d49c8405ebd587ca1b84abb6edbc654660097776e8bf6096c2d29f020c40123c",
+    "pages": 24
+  },
+  "ieva104": {
+    "url": "https://ncert.nic.in/vocational/pdf/ieva104.pdf",
+    "sha256": "d113a9d38ea0c6314d96b4d406563839aca127d890373082ad45bac4265b4d3c",
+    "pages": 19
+  },
+  "ievt101": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievt101.pdf",
+    "sha256": "fc28054179d54b5285e58af937904eefce3114c91be369300f2970994192a79a",
+    "pages": 41
+  },
+  "ievt102": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievt102.pdf",
+    "sha256": "2c965b592bffbd6ae5621476e9c1bf961ee68d3b21a5c055d05ecc8c3c4c78a8",
+    "pages": 34
+  },
+  "ievt103": {
+    "url": "https://ncert.nic.in/vocational/pdf/ievt103.pdf",
+    "sha256": "578189c4ae79219364bee95be6d4996a1354922cf75d838157c9958b149ba259",
+    "pages": 27
   }
 }

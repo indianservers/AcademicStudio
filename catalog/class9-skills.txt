@@ -1,0 +1,102 @@
+शब्द रचना|उपसर्ग लगाकर ‘सफल’ का विलोम बनाइए।|‘अ’ उपसर्ग जोड़ने से ‘असफल’ बनता है। मूल शब्द सफल है।
+Computer systems|Why does a computer need both a processor and memory?|The processor carries out instructions. Memory holds instructions and data currently in use.
+Software|Classify an operating system and a word processor.|An operating system manages hardware and programs. A word processor is an application used to create documents.
+Digital citizenship|A friend wants to post a class photograph with everyone’s names. What should be considered first?|Ask permission from those pictured and follow the school’s sharing rules. Avoid unnecessary personal details.
+Computer networks|Why connect several classroom computers to a shared printer?|The network lets authorised computers send jobs to one printer without moving the device between desks.
+Data literacy|A chart says attendance doubled from 2 to 4. What context is missing?|The total group size and time period matter. A doubling can represent an increase of only two learners.
+Mathematics for AI|An item has scores 6 and 8 weighted equally. Find the combined score.|The weighted average is 0.5 × 6 + 0.5 × 8 = 7.
+Generative AI|Why should a fluent generated paragraph be checked against a textbook?|A system can produce plausible wording without establishing accuracy. Check individual claims against reliable evidence.
+Probability|A box holds 4 red and 6 blue tokens. One is chosen uniformly. Find the probability of red.|Four of ten outcomes are red, giving 4/10 = 0.4.
+Input and output|A program reads 8 and displays its double. Identify the input, processing and output.|Input is 8, processing multiplies by 2 and output is 16.
+Functions|What does a function defined as f(x) = 2x + 1 return for x = 4?|Substitution gives 2 × 4 + 1 = 9.
+Data acquisition|How could a class measure library visits without collecting names?|Count entries in fixed time intervals and record only totals. Define how repeat entries will be treated.
+Graphs~Data visualization|Which display would show the trend of monthly attendance over a year?|A line graph places months in order and links successive values. Label the vertical axis with the attendance unit.
+Linear algebra|Add vectors (2, 3) and (−1, 4).|Combine corresponding coordinates. The sum is (1, 7).
+Bases|Write 13 in base two.|13 = 8 + 4 + 1. The binary place values give 1101.
+Surface area and volume|A cube has edge 5 cm. Compare total surface area and volume.|The six faces cover 150 cm². The interior occupies 125 cm³. Different units describe different measurements.
+Solutions|Test whether x = 4 is a solution of 3x − 2 = 10.|The left side becomes 12 − 2 = 10, equal to the right side.
+Floor plans|On a scale plan 1 cm represents 2 m. A room measures 3 cm by 4 cm on the plan. Find the actual area.|The room is 6 m by 8 m. Its area is 48 m².
+Unseen text|Read الطالب في المكتبة. Where is the student?|في المكتبة means in the library. The preposition في introduces the location.
+Gender and number|Give the feminine singular and masculine dual of طالب.|طالبة is the feminine singular. طالبان is the masculine dual in the nominative.
+Observation|How can you check the proportions of a cup before drawing its details?|Compare the height and widest width using the same visual unit. Sketch the outer shape before adding decoration.
+Improvisation|Create a two-line improvised scene about a missed bus.|“The bus has just turned the corner.” “Then let us walk together.” The second line accepts the situation and develops it.
+Movement patterns|Describe a movement phrase that repeats with a variation.|Step left, clap, pause. Repeat on the right. The rhythm stays constant while direction changes.
+Drama|Why include a pause in a stage direction before a character agrees?|The delay can suggest doubt. An actor communicates hesitation without adding spoken words.
+Composers|Distinguish a composer’s role from a performer’s role.|The composer shapes the musical work. The performer interprets it through phrasing, tempo and expression. One person can do both.
+Pitch~Swar|How can two notes have the same loudness but different pitches?|Pitch depends on vibration frequency. Equal loudness does not require equal frequency.
+Time cycle~Tala|Clap at the beginning of each four-beat cycle. Which beats receive claps in twelve beats?|Beats 1, 5 and 9 start the three cycles. The next cycle begins at 13.
+Tempo|What happens to the duration of each beat when the tempo changes from 60 to 120 beats per minute?|A beat falls from one second to half a second because twice as many beats fit into a minute.
+Graha|How can two phrases have the same rhythm but different entry points in a tala cycle?|One can begin on the opening beat while the other enters after it. The relation between the entry and the cycle has changed.
+Melodic structure|Why compare a raga’s ascending and descending movement?|Some notes or turns may occur in one direction but not the other. Comparing both reveals more than a list of pitches.
+Business transactions|A shop orders goods today but has not paid or received them. Compare this with a completed cash purchase.|An ordinary order alone does not record the purchase. Receiving and paying for goods creates a measurable transaction.
+Transaction effects|An owner introduces ₹5,000 cash into a new business. Show the accounting effect.|Cash increases by ₹5,000 and owner’s capital increases by ₹5,000. Both sides of the accounting equation rise equally.
+Double entry|A business buys furniture for ₹800 cash. Identify the accounts.|Debit Furniture ₹800 and credit Cash ₹800. One asset increases while another decreases.
+Entry preparation|Record ₹600 paid in cash for current office rent.|Debit Rent ₹600 and credit Cash ₹600. Rent is an expense and cash leaves the business.
+Posting|Where is a cash receipt of ₹200 from debtor Ravi posted?|Debit Cash and credit Ravi’s account for ₹200. The customer balance decreases as cash increases.
+Cash book|Opening cash is ₹900. Receive ₹450 and pay ₹280. Find closing cash.|₹900 + ₹450 − ₹280 = ₹1,070.
+Verification|Does a balanced trial balance prove that all transactions were recorded?|No. A transaction omitted on both sides does not disturb equality of debit and credit totals.
+Business purpose|Why can a business make a loss even when its goods sell?|Total expenses can exceed sales revenue. Demand alone does not guarantee profit.
+Business operations|Classify transporting goods from a factory to a store.|Transport is a service supporting trade. It bridges the distance between production and sale.
+Business formation|Why might a repair shop choose a location near a residential area?|Proximity to likely customers can reduce travel time and improve access. Rent still needs to be compared.
+Business functions|Distinguish production and marketing for a notebook business.|Production converts materials into notebooks. Marketing identifies customer needs and communicates the offer.
+Tourism impacts|Give a benefit and a cost of large visitor numbers at a historic site.|Local guides may gain income while crowding can increase wear on the site. Both effects matter in planning.
+Everyday dialogue|Ask a friend in German when the bus leaves.|Wann fährt der Bus ab? The question word Wann asks for time.
+Announcements|A station announces “Der Zug fährt um neun Uhr ab.” What time should you record?|The train departs at nine o’clock. Um introduces the time.
+Personal messages|Write a short German message saying you are coming tomorrow.|Ich komme morgen. The finite verb komme occupies the second position in the statement.
+Instrumental tone|Why can a flute and a violin sound different on the same note?|Different vibration patterns and overtones create different timbres even when the fundamental pitch matches.
+Compositions|What can distinguish two percussion compositions performed in the same tala?|They may use different sequences of bols, accents and pauses while sharing the same time cycle.
+Percussion|How can a percussionist show a strong beat without changing tempo?|Accent the selected beat while preserving the intervals between beats.
+Dhwani|What makes a vibrating string audible?|Its motion creates pressure variations in the surrounding air. These travel as sound waves to the listener.
+Disciplines|How can a school lunch project combine two fields of home science?|Food and nutrition informs menu planning. Resource management helps allocate money and time.
+Developmental stages|Why may two adolescents of the same age show different abilities?|Development proceeds at different rates and is shaped by experience. Age alone cannot describe an individual’s progress.
+Relationships|Two siblings disagree about a shared desk. Suggest a fair process.|Each explains when the desk is needed. Compare the schedules and agree on a rotation for overlapping times.
+Food groups|Identify the food groups represented by rice, dal and spinach.|Rice is a cereal, dal supplies pulses and spinach is a leafy vegetable.
+Textiles|How does a yarn differ from a fabric?|Fibres can be spun into yarn. Yarns can then be woven or knitted into fabric.
+Household resources|A family has limited money and an available afternoon. Identify two resources and a possible trade-off.|Money and time are resources. Preparing something at home may use more time but require less spending.
+Home environment|Why compare daylight at a desk at different times before choosing its position?|Light and glare change during the day. Observations at different times support a more useful layout.
+Money|How does money simplify an exchange compared with direct barter?|A seller can accept money without needing the buyer’s goods and use it later to buy something else.
+Financial planning|A school trip costs ₹600 in three months. How much must be saved monthly if starting from zero?|Divide ₹600 into three equal parts. The monthly saving is ₹200.
+भाषण|वाचनाचे महत्त्व या भाषणाची सुरुवात कशी कराल?|मित्रांनो, पुस्तक न उघडता आपण किती जग पाहू शकतो? प्रश्नामुळे श्रोत्यांचे लक्ष वेधले जाते.
+आत्मकथा|आत्मकथेतील प्रथमपुरुषी निवेदनाचे उदाहरण द्या.|मी पहिल्यांदा रंगमंचावर उभा राहिलो तेव्हा माझे हात थरथरत होते. निवेदक स्वतःचा अनुभव सांगतो.
+संतवाणी|संतवाणीत साध्या भाषेचा उपयोग का केला जातो?|सोप्या शब्दांत विचार मांडल्याने तो सामान्य श्रोत्यांपर्यंत सहज पोहोचतो.
+कविता|“पहाट हसली” या शब्दांत कोणती कल्पना आहे?|हसण्याचा मानवी गुण पहाटेला दिला आहे. त्यामुळे प्रसन्न वातावरणाची कल्पना येते.
+शब्दांच्या जाती|“लहान मुलगा धावतो” या वाक्यातील विशेषण ओळखा.|लहान हे विशेषण मुलगा या नामाची माहिती देते.
+Markets|How can two sellers offer the same product at different prices?|Costs, service and location can differ. Compare total price and terms before treating the offers as identical.
+Selling|A customer wants a light bag for school. What should the seller clarify?|Ask what the bag must carry and the preferred budget. These requirements guide a suitable comparison.
+Marketing|How does asking customers about needs before designing a product help?|The answers can guide features, price and distribution before resources are committed.
+Set language|For A = {1, 2, 3} and B = {2, 4}, find the intersection and union.|The intersection is {2}. The union contains every distinct element, {1, 2, 3, 4}.
+Inverse powers|If 2 raised to x equals 32, write the equivalent logarithmic statement.|log₂ 32 = 5 because 2⁵ = 32.
+Mappings|Can one input have two distinct outputs in a function?|No. Each input in the domain must have exactly one output. Different inputs may share an output.
+Plane|Which axis contains (0, −6)?|Its horizontal coordinate is zero. It lies on the negative y-axis.
+Counting|Three shirts can each be worn with either of two trousers. How many outfits are possible?|There are two choices for each of three shirts, giving 3 × 2 = 6 outfits.
+Sequences|Find term six in the geometric progression 3, 6, 12, …|The common ratio is 2. The sixth term is 3 × 2⁵ = 96.
+Organisation|Why assign roles before a group service event?|Named responsibilities reduce duplication and help the group identify any missing tasks.
+Civic identity|How can looking after a shared park express citizenship?|It shows responsibility for a space used by others and recognises a common interest beyond personal use.
+Community~Group participation|How could a project leader include a quiet group member in decisions?|Invite a written suggestion before discussion and rotate reporting roles so participation does not depend on speaking first.
+Colour wheel|Name a complementary pair on a traditional red-yellow-blue colour wheel.|Red and green sit opposite one another. Their contrast can draw attention to an area of a painting.
+Still life|How can a drawing show that an apple is in front of a jar?|Let the apple’s outline interrupt part of the jar’s outline. Overlap gives a depth cue.
+Short passage|Read “باران آمد و کوچه خیس شد”. What caused the alley to become wet?|The first clause says that rain fell. It explains why the alley was wet.
+Sentence formation|Arrange من, می‌خوانم and کتاب into a simple Persian statement.|من کتاب می‌خوانم places the subject first and the verb at the end.
+ਕਾਵਿ ਰਚਨਾ|“ਚੰਨ ਹੱਸ ਪਿਆ” ਵਿੱਚ ਕਿਹੜਾ ਮਨੁੱਖੀ ਗੁਣ ਹੈ?|ਹੱਸਣ ਦਾ ਗੁਣ ਚੰਨ ਨੂੰ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+ਵਾਰਤਕ|ਵਾਰਤਕ ਵਿੱਚ ਉਦਾਹਰਨ ਦੇਣ ਦਾ ਕੀ ਲਾਭ ਹੈ?|ਉਦਾਹਰਨ ਨਾਲ ਔਖਾ ਵਿਚਾਰ ਜਾਣੇ-ਪਛਾਣੇ ਅਨੁਭਵ ਨਾਲ ਜੁੜ ਜਾਂਦਾ ਹੈ।
+ਇਕਾਂਗੀ|ਇਕਾਂਗੀ ਵਿੱਚ ਮੰਚ ਨਿਰਦੇਸ਼ ਕਿਉਂ ਲਿਖੇ ਜਾਂਦੇ ਹਨ?|ਮੰਚ ਨਿਰਦੇਸ਼ ਅਦਾਕਾਰਾਂ ਨੂੰ ਹਾਵ-ਭਾਵ ਅਤੇ ਗਤੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਦਿੰਦੇ ਹਨ।
+ਚਿੱਠੀ|ਮਿੱਤਰ ਨੂੰ ਮੇਲੇ ਵਿੱਚ ਆਉਣ ਦਾ ਸੱਦਾ ਲਿਖੋ।|ਪਿਆਰੇ ਮਿੱਤਰ, ਸ਼ਨੀਵਾਰ ਨੂੰ ਸਾਡੇ ਸਕੂਲ ਦੇ ਮੇਲੇ ਵਿੱਚ ਜ਼ਰੂਰ ਆਈਂ।
+Unseen passage~Prescribed text|The hallway emptied. One pupil stayed to stack the chairs. What can be inferred?|The pupil chose to help after others left. The action suggests responsibility, although the motive is not stated.
+Short essay|Plan a short essay about learning a new language.|Introduce the goal, describe one difficulty and a strategy, and close with a specific example of progress.
+Noun forms|Compare Russian книга and книги when used as nominative forms.|Книга names one book and книги names more than one. The ending changes with number.
+Writing|Give a Sanskrit greeting to begin a letter to a friend.|प्रिय मित्र, नमस्ते। The greeting addresses the reader before the message.
+Grammar|Change बालकः पठति to the plural.|बालकाः पठन्ति changes both the subject and verb to plural.
+Literature|Explain the connection between संस्कृतम् and भाषा in a description of Sanskrit.|संस्कृतम् names Sanskrit while भाषा means language. The second word identifies its category.
+Measurement quality|Three measurements agree closely but the scale has a zero error. Are the results necessarily accurate?|No. Close agreement shows precision, but a systematic offset can make every reading inaccurate.
+Motion graphs|Position rises from 2 m to 14 m over 4 s on a straight position-time graph. Find its slope.|The slope is (14 − 2)/4 = 3 m/s. It represents velocity.
+Dynamics|Two carts experience the same nonzero net force. One has twice the mass. Compare their accelerations.|By a = F/m the heavier cart has half the acceleration.
+Mechanical work|A 10 N horizontal force moves a cart 3 m in its own direction. Calculate work.|Work is force times displacement along the force, giving 30 J.
+Atomic models|Why did large deflections of a small fraction of alpha particles challenge a diffuse positive-charge model?|Rare strong deflections suggest that positive charge is concentrated in a small nucleus rather than spread uniformly.
+Valence electrons|How many outer-shell electrons does a neutral atom with shell distribution 2, 8, 3 have?|The outermost occupied shell has three electrons. These are the valence electrons.
+Optics|A microscope uses a 10× eyepiece and a 4× objective. Find total magnification.|Multiply the factors to obtain 40×. Magnification alone does not establish image resolution.
+Societal applications|Why should access be considered when evaluating a new scientific invention?|A useful invention may benefit few people if its cost or location excludes many potential users. Assess availability alongside performance.
+Short story|A performer forgets a line and a friend quietly prompts her. Identify the turning point.|The prompt allows the performance to continue. It changes the scene from uncertainty to recovery.
+Sentence building|Combine “It rained” and “The match continued” to express contrast.|Although it rained, the match continued. The conjunction signals an unexpected outcome.
+اعلان|کتاب میلے کے لیے ایک مختصر اعلان لکھیے۔|جمعہ کو صبح دس بجے اسکول کے ہال میں کتاب میلہ ہوگا۔ سب طلبہ مدعو ہیں۔
+انٹرویو|کسی مصنف سے ایک کھلا سوال پوچھیے۔|آپ کو اپنی پہلی کہانی کا خیال کیسے آیا؟ اس سوال کا جواب تفصیل سے دیا جا سکتا ہے۔
+سبق|سبق کے مرکزی خیال کو کیسے پہچانیں گے؟|اہم واقعات اور کرداروں کے فیصلوں کو دیکھ کر ان میں مشترک بات تلاش کریں گے۔

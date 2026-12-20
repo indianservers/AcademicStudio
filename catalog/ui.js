@@ -553,8 +553,10 @@ export function mount(
             (m.structureSource ? '<p><a target="_blank" rel="noopener noreferrer" href="' +
               h(sourceById.get(m.structureSource).url) + '#page=' + m.structurePage +
               '">Course structure p. ' + m.structurePage + ' ↗</a></p>' : '') +
+            (m.detailTitle ? '<p>The detailed syllabus uses the title “' + h(m.detailTitle) + '”.</p>' : '') +
+            (m.requirementNote ? '<p>' + h(m.requirementNote) + '</p>' : '') +
             (m.units?.length
-              ? '<details class="boardMapping"><summary>View syllabus sections (' + m.units.length + ')</summary>' +
+              ? '<details class="boardMapping"><summary>View ' + h(/requirements$/i.test(m.scope) ? m.scope.toLowerCase() : 'syllabus sections') + ' (' + m.units.length + ')</summary>' +
                 m.units.map(u => '<h4>' + h(u.name) + (u.page || m.detail
                   ? ' <a target="_blank" rel="noopener noreferrer" href="' + h(src.url) + '#page=' + (u.page || m.detail) + '">p. ' + (u.page || m.detail) + '</a>'
                   : '') + '</h4><div class="smTags">' + tags(u.topics) + '</div>').join('') +

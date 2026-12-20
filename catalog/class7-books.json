@@ -1,0 +1,622 @@
+{
+  "gegp101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp101.pdf",
+    "sha256": "5e2cc8878ff163c7a40bfce14fe322d590d6f6f326423f654a1ece84ef6db5d5",
+    "pages": 38
+  },
+  "gegp102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp102.pdf",
+    "sha256": "3f9a4898905a8043a72c49f7c49e52658a0877dafdb277dc3d9c5f628d8cee99",
+    "pages": 40
+  },
+  "gegp103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp103.pdf",
+    "sha256": "1c723a273318d9d7b146830ca1fd365af64b384c1290f363852ec63d4312642c",
+    "pages": 55
+  },
+  "gegp104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp104.pdf",
+    "sha256": "34f6d4228ab4cff1f9804622aefd55518c6e4cf013acf2eaf5e5d92ebb3e333b",
+    "pages": 41
+  },
+  "gegp105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp105.pdf",
+    "sha256": "0215377a79c8ca5e673fdef22c39aed98c9a92e3d9725b616e61b9a97fda25ed",
+    "pages": 34
+  },
+  "gegp106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp106.pdf",
+    "sha256": "cad0c8c0d298550c6d9db0b855be037cee5af4856da286fc7fb4af7a8739a166",
+    "pages": 32
+  },
+  "gegp107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp107.pdf",
+    "sha256": "e6c4aee5b9f7d24be24b999d0a52c04c9e977a9d48c9e577a8f93dade000e359",
+    "pages": 34
+  },
+  "gegp108": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp108.pdf",
+    "sha256": "649d566aabbdc5508096e279669edeb96c0cf9a03caa71933c383e2a80538034",
+    "pages": 39
+  },
+  "gegp201": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp201.pdf",
+    "sha256": "5c3bf1c0b399fb415696bd3edb2e9bb248806ff4359b81860e4d5985dc4b2e74",
+    "pages": 23
+  },
+  "gegp202": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp202.pdf",
+    "sha256": "f1fcfba8edb1fe7ae4007430b15777890ee77bc920f6fa3b9302c809a7d52011",
+    "pages": 23
+  },
+  "gegp203": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp203.pdf",
+    "sha256": "f2bcd34a7ea217badd90ebda2829c365b6a2dd0ce5f63dc11e7a1a6437f0093d",
+    "pages": 20
+  },
+  "gegp204": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp204.pdf",
+    "sha256": "de3ff27baad26a24ebfa498433bb12d184131f5cb0661ba9825707cdd65ee233",
+    "pages": 30
+  },
+  "gegp205": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp205.pdf",
+    "sha256": "08a56fb462cf4d0568f6e72db023ebafebd73aa72d61bbb65a1e9e1e0ddc953d",
+    "pages": 39
+  },
+  "gegp206": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp206.pdf",
+    "sha256": "3516883abf7943f4b33bb0880971542166672357f0cfbbee8c6dcb30dd9b0bbe",
+    "pages": 28
+  },
+  "gegp207": {
+    "url": "https://ncert.nic.in/textbook/pdf/gegp207.pdf",
+    "sha256": "d067e703f929400fba03a7d8606662003feeb3840fd9e538a0b85ce1ca823dea",
+    "pages": 35
+  },
+  "gecu101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu101.pdf",
+    "sha256": "55e5b0ae85748680168f39679977f43e8273ae803115673338ed1cdbf7766707",
+    "pages": 6
+  },
+  "gecu102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu102.pdf",
+    "sha256": "e2bd98df3f63a3847c295d9e62458b9b22098ec33d97da4bd2238e5754503b80",
+    "pages": 16
+  },
+  "gecu103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu103.pdf",
+    "sha256": "a614bde9f6897e0cfa77e3f5a7eb820afdc11c89479ca7f0caaf1b2e2085866f",
+    "pages": 18
+  },
+  "gecu104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu104.pdf",
+    "sha256": "d9853a7d3276595ca71088a1770eba63e2e7e373bf64d358c1b2bc1e64d15949",
+    "pages": 16
+  },
+  "gecu105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu105.pdf",
+    "sha256": "d5bfcea77a1e89edceb2a5c3617cbb6721d90223deb5eb3c7ec36a429012a86b",
+    "pages": 16
+  },
+  "gecu106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu106.pdf",
+    "sha256": "a91bdc2cc986ab51faf52dae5f9defe8a406b29e2f55366fe0e52edd594ed872",
+    "pages": 16
+  },
+  "gecu107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu107.pdf",
+    "sha256": "c5340809b551610bef0bf58965d1ff91cb3e61d528135c1801a577b1fe8543df",
+    "pages": 16
+  },
+  "gecu108": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu108.pdf",
+    "sha256": "204892238bd67b9e2185827ee13c030079c50bc219e1a8167086b5f0b5b1042b",
+    "pages": 16
+  },
+  "gecu109": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu109.pdf",
+    "sha256": "9c8e63c21665340a87b7cce86f44f118fcd5f99a9f555bcc3925ba883ad0a0fb",
+    "pages": 16
+  },
+  "gecu110": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu110.pdf",
+    "sha256": "dca5bd39d9a877e7a2f67ccfba9447b3c47355bd21d2b0c763e2d6c1613b78f6",
+    "pages": 16
+  },
+  "gecu111": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu111.pdf",
+    "sha256": "c5f4520442e45cc96d9c1d849b34f40387cb888f95330ac13ad0ccbdcc696219",
+    "pages": 16
+  },
+  "gecu112": {
+    "url": "https://ncert.nic.in/textbook/pdf/gecu112.pdf",
+    "sha256": "94c1900a9066a6783f4494f28aa21b0d01cce9cb952275abb5cf380c24de3260",
+    "pages": 20
+  },
+  "gepr101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gepr101.pdf",
+    "sha256": "3e8ea91a79cdde47f3da0cb4cd87e10675c28f3d901f740f0aa8384c0b9656c0",
+    "pages": 42
+  },
+  "gepr102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gepr102.pdf",
+    "sha256": "c2ca48089bc2b3c65bc9b79ff04750c120be10cc6080654a2dc4a977517a3477",
+    "pages": 48
+  },
+  "gepr103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gepr103.pdf",
+    "sha256": "173f4029ef9b911a0ba3114e35a0cb8e969da079102c3c376dc2a66b40945a78",
+    "pages": 48
+  },
+  "gepr104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gepr104.pdf",
+    "sha256": "510a25e15c35222fb3840d9b9579d80316ef7a716cb9ecfeb2308bf762816d5a",
+    "pages": 40
+  },
+  "gepr105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gepr105.pdf",
+    "sha256": "000f001705207ccc74b987dfe157d4b539a134e5ffc29032296441d6f36d86a0",
+    "pages": 48
+  },
+  "gees101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees101.pdf",
+    "sha256": "324ece32b4c7beb55c679d18df111309d7fad68aac178f9d66d49ada091b3b86",
+    "pages": 26
+  },
+  "gees102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees102.pdf",
+    "sha256": "43d8115e9b568aa69ae9c319ae37a78bd6e8f271f68b1f48519ba27604f78786",
+    "pages": 18
+  },
+  "gees103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees103.pdf",
+    "sha256": "b2aa2a75ad57586cedc58d4037a10907b1018062bd7215fc05b59e28bc546090",
+    "pages": 22
+  },
+  "gees104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees104.pdf",
+    "sha256": "769b2d16eb21dc4df684ac0776fa5b89a880d08e5bd74a902624131333924e07",
+    "pages": 16
+  },
+  "gees105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees105.pdf",
+    "sha256": "f28e28634f62926ca8f00338cc3951e390ece3cd8557e6c871c043bbe3ea739d",
+    "pages": 34
+  },
+  "gees106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees106.pdf",
+    "sha256": "b6a9adf1dcaed3c505075bb7e1a5ed759c49fe74b940928a7d0038851c2fad6f",
+    "pages": 28
+  },
+  "gees107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees107.pdf",
+    "sha256": "e6f9b0341a8d44a54b5dc123b888d147f979c15375bedff9bc68c724b8e9e36f",
+    "pages": 22
+  },
+  "gees108": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees108.pdf",
+    "sha256": "a02af4869100ab44192797965c9243892c81d851952dc69ec3d9758bed2c7da1",
+    "pages": 18
+  },
+  "gees109": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees109.pdf",
+    "sha256": "fc090909bd9adf3dae7f490d7b601301475d6f5b283594841d06b35023d06492",
+    "pages": 24
+  },
+  "gees110": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees110.pdf",
+    "sha256": "95b0b011965ec53f99a3e70b58e3c53b1473d9bcb7a47d8befd2454bcfae117b",
+    "pages": 20
+  },
+  "gees111": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees111.pdf",
+    "sha256": "b3e45b2aa51b9948bb7bacdc953214b886992da6ed3d561a54601747edef16af",
+    "pages": 18
+  },
+  "gees112": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees112.pdf",
+    "sha256": "9fb8476d1480fcd2844b84d1cbd26c690c1ffaea0fc64c5d523d0973323e7687",
+    "pages": 26
+  },
+  "gees201": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees201.pdf",
+    "sha256": "6960d2e231f67d3c6e189c3c30cf25ec1958c31a6a248424d7ac0b0c565a550e",
+    "pages": 28
+  },
+  "gees202": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees202.pdf",
+    "sha256": "653ae8cb238af256d7a495c8fae6db54de39ea7295db7aad60dadbb07444dc2c",
+    "pages": 32
+  },
+  "gees203": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees203.pdf",
+    "sha256": "2c03eea83b15b8718697bbdb9bfa57c200e19c6db71014698de73432f0589fbc",
+    "pages": 36
+  },
+  "gees204": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees204.pdf",
+    "sha256": "7925b556e4351fcdb4b7a8f6ee55ae1b10d09220af6c457c4a73e861ee6215dd",
+    "pages": 28
+  },
+  "gees205": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees205.pdf",
+    "sha256": "cef751c3bf0ce41699b520e6de027828bc7ddf077bd8f478d1120db57e74c84b",
+    "pages": 18
+  },
+  "gees206": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees206.pdf",
+    "sha256": "c78925f200070bb78d56e0ac599cbc659226bca8d4f7861c4e6366e43813fc85",
+    "pages": 26
+  },
+  "gees207": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees207.pdf",
+    "sha256": "9eb6c456f5f0fab9fbdcc84d3c433126e118d0568b6e3bb64339b90a3a93d303",
+    "pages": 24
+  },
+  "gees208": {
+    "url": "https://ncert.nic.in/textbook/pdf/gees208.pdf",
+    "sha256": "ed08c46a27f2f3f2a8a944fdcd967c144b6ff69db8fb24e4f8e0c50ceb6ee4de",
+    "pages": 20
+  },
+  "ghml101": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml101.pdf",
+    "sha256": "4895b1bb93348a10c9b14c91b8ba39c0f021309b3d243ff3cbb56c11ebef853b",
+    "pages": 13
+  },
+  "ghml102": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml102.pdf",
+    "sha256": "f681850a11a23e8b683e125fd4bee17841caa257ce2a30e053fd0123d969bf81",
+    "pages": 15
+  },
+  "ghml103": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml103.pdf",
+    "sha256": "bcb4bcdc4bbec7c768617183ec8b1056c068882696afbeb053e5ea7c41d45d6e",
+    "pages": 12
+  },
+  "ghml104": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml104.pdf",
+    "sha256": "a148b84730844e0b7305bb62fcfe472de20b49ae222d4fce29ba4bf33204daed",
+    "pages": 16
+  },
+  "ghml105": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml105.pdf",
+    "sha256": "18dda5c620f5296e5155dca157f04d163e879d324a15e2c672a5bc7dbad0f072",
+    "pages": 16
+  },
+  "ghml106": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml106.pdf",
+    "sha256": "8e3d0d442fef57511479aa111aae988a91d38d36dce6d1cfb7b7dda460afe480",
+    "pages": 10
+  },
+  "ghml107": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml107.pdf",
+    "sha256": "90fca5cb3780c89278a50cc9071a6e6ad483273a3c32765b9b2e75472fa16d70",
+    "pages": 13
+  },
+  "ghml108": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml108.pdf",
+    "sha256": "835dd8d48c923b5157715bfeea22d8e0ccf2367efbbee83b1ca11119b33a63ee",
+    "pages": 20
+  },
+  "ghml109": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml109.pdf",
+    "sha256": "c84b180d9b82f83d319b28ab26669578944f5a8d12cf2a67914d56f051a9b321",
+    "pages": 12
+  },
+  "ghml110": {
+    "url": "https://ncert.nic.in/textbook/pdf/ghml110.pdf",
+    "sha256": "1abfac304d4b4baf5406b8901733f1a0941a23f7f17a04f829593c552e66cc6a",
+    "pages": 27
+  },
+  "gekr101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr101.pdf",
+    "sha256": "96b970f2b5467571d33d01794bd92b4511a2b4daf161202b0948fb4521267598",
+    "pages": 19
+  },
+  "gekr102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr102.pdf",
+    "sha256": "8f93d5591351360a658c69e9c1c71f42eb2a13b2a0f74f20659b34b2ff8aaedf",
+    "pages": 10
+  },
+  "gekr103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr103.pdf",
+    "sha256": "b6b03e0b78d7b63bccd48501958aad9ee51ba72c6ecfad2619d1efa56a52332a",
+    "pages": 16
+  },
+  "gekr104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr104.pdf",
+    "sha256": "a2625c1b18f9d252909eec4af82fa8ebb1b887172d97cfbf19b9868538500d12",
+    "pages": 10
+  },
+  "gekr105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr105.pdf",
+    "sha256": "91c3928a4c7da68c7d91a47b9c6460d585edb751527b9e8a7c301bc9923d5b55",
+    "pages": 10
+  },
+  "gekr106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr106.pdf",
+    "sha256": "01aa8ea7919491e7d494da0a9d0df617ec213d577ef7fe257533b8d4c9d447f8",
+    "pages": 7
+  },
+  "gekr107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr107.pdf",
+    "sha256": "671ad382c0b4aa8b20748aaf0a219b190a7e0bcb67dce0b5b50efcf0e4873ae9",
+    "pages": 13
+  },
+  "gekr108": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr108.pdf",
+    "sha256": "5438f13de5947ec2be31303de3bcbde508b03443144b77ad7c3d3746173a4d66",
+    "pages": 12
+  },
+  "gekr109": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr109.pdf",
+    "sha256": "2d3707a144414088601eafe549bacbf1aa609dfcdd5c24657434fb38bdaf0401",
+    "pages": 8
+  },
+  "gekr110": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr110.pdf",
+    "sha256": "aab0c1b5a849859376853bdf03f60c8e0b957707b365808d3ed1d06af6bdc0b4",
+    "pages": 13
+  },
+  "gekr111": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr111.pdf",
+    "sha256": "6bd9d30bfabc4ddd488a87bd376b8256c15165f1bfcd9f8d29afd9ec21122dc8",
+    "pages": 14
+  },
+  "gekr112": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr112.pdf",
+    "sha256": "60bd72b0dc28fce1461b668ced7ef466455e553d327f668c0c435d67c6cc41b0",
+    "pages": 7
+  },
+  "gekr113": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr113.pdf",
+    "sha256": "742b59732dd19004f285b8bb215e730f5169b71795cc75f6bdaae0a2a3dd894c",
+    "pages": 3
+  },
+  "gekr114": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr114.pdf",
+    "sha256": "020debeb9d243418d4dedf1908591ddae4a9319e0cafe6cdbdcf4b6c7f76dc30",
+    "pages": 9
+  },
+  "gekr115": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr115.pdf",
+    "sha256": "8cd6ee0b7695ecca9c03f1066b2a31648cce6c7ca5967c6f73b22c12fc6f4124",
+    "pages": 14
+  },
+  "gekr116": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr116.pdf",
+    "sha256": "a055b328ecef65955191e8405df7857210071f200d9335a3da0e11e49a8caed2",
+    "pages": 10
+  },
+  "gekr117": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr117.pdf",
+    "sha256": "0e97667d0c488a229c17ccb910ecd4d6ba656c9964ebb2d97fad52a2f37ee3ed",
+    "pages": 10
+  },
+  "gekr118": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr118.pdf",
+    "sha256": "2c1ab77feed4c9e9852398545affbd2ec3b69a20ae0e09e5f86df5e21a767dc4",
+    "pages": 8
+  },
+  "gekr119": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr119.pdf",
+    "sha256": "9ce103cc21a6d4a94e2751fe98a8bb47c6fd07a978f449ef017ef01de90473b2",
+    "pages": 10
+  },
+  "gekr120": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekr120.pdf",
+    "sha256": "157fbe194b7829e378ef64663fbb75273951c2ffb4d8dc3c303ef4d03d02c77a",
+    "pages": 5
+  },
+  "geky101": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky101.pdf",
+    "sha256": "74f2cca580aebf563d22065efb3dc021f020fe179d2c427ac5cdb64535fcd3c8",
+    "pages": 20
+  },
+  "geky102": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky102.pdf",
+    "sha256": "36bf4042284ad7eb9df5b3b86652a03982c93ed781652e26ed2d2e8619bf5102",
+    "pages": 28
+  },
+  "geky103": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky103.pdf",
+    "sha256": "a86362ce7bca5d9161791ee623044089011fe6e378ac2fd42272f5d30fe917f0",
+    "pages": 30
+  },
+  "geky104": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky104.pdf",
+    "sha256": "9ad6d9667cf59bea9e7abf39ccb6d1d3a386ac5d45ee7555d7f41b8168a79c19",
+    "pages": 32
+  },
+  "geky105": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky105.pdf",
+    "sha256": "4e7f1bd5ab4499c8da820b8ddc745acf895654ffcdabb5f1299285836434996e",
+    "pages": 36
+  },
+  "geky106": {
+    "url": "https://ncert.nic.in/textbook/pdf/geky106.pdf",
+    "sha256": "f5c53d8dddf99c00702d6a654cf3dc24b5dcb485fec76ceacd8a83b5fc190689",
+    "pages": 94
+  },
+  "gsde101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde101.pdf",
+    "sha256": "89edc92d5958a79da59a33c5c667ab977554ba15f422d777afb7e8e7aca644b2",
+    "pages": 14
+  },
+  "gsde102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde102.pdf",
+    "sha256": "800c902a9adf21d33a790e2f282c8945a5038faa2f4f3f70ff3351af74faead8",
+    "pages": 14
+  },
+  "gsde103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde103.pdf",
+    "sha256": "7f0c264395724c75301574131952f54fce64474bfb837fd13951fbbf3b08ba97",
+    "pages": 10
+  },
+  "gsde104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde104.pdf",
+    "sha256": "9a499d7702be68b8848f12a036ce99fa87cd62f9afc28827c8dee9b67d2e7bfe",
+    "pages": 8
+  },
+  "gsde105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde105.pdf",
+    "sha256": "af7ccc2f30c0c0185b16f4b59d06bfcd5ae4220c6d7ec0015ded8e41846d5cb4",
+    "pages": 10
+  },
+  "gsde106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde106.pdf",
+    "sha256": "f05e59e891927ab6f835bd918bdbbfc9ea201395ce8406851e2f016e819aabf7",
+    "pages": 14
+  },
+  "gsde107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde107.pdf",
+    "sha256": "987e7bcf374b47b06e4cff5e856b4e4b5fd2573376458aefb5352c066cacd018",
+    "pages": 14
+  },
+  "gsde108": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde108.pdf",
+    "sha256": "485e603b995063035e54452d9430a3954e9208d50ac69370e5a1ae6fa12897cf",
+    "pages": 11
+  },
+  "gsde109": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde109.pdf",
+    "sha256": "dd5c211f08c909e5f5ff68f9d874388f9d800fff14fd083fa7e3466f34b53d67",
+    "pages": 8
+  },
+  "gsde110": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde110.pdf",
+    "sha256": "02b4c38f1e1322662a1d6d4a4372d1670c3dadbb8b901633e83b54ceeaa684f8",
+    "pages": 11
+  },
+  "gsde111": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde111.pdf",
+    "sha256": "43652a1e09b36993a8d7791b1da7826df282a8dc0bafafb261e0b92668082f25",
+    "pages": 12
+  },
+  "gsde112": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde112.pdf",
+    "sha256": "db98d387817d62855068c9b90d59d70c7a9ff33d2767dcf79546cc2e8581abd9",
+    "pages": 10
+  },
+  "gsde113": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde113.pdf",
+    "sha256": "321cc8d17bab35cac1e50929f836aaffe9bab09b6c33b460fc81be3b7aa09a99",
+    "pages": 12
+  },
+  "gsde114": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde114.pdf",
+    "sha256": "20f6640eb35a1119bd9e44e56bbe662bd2ca6c41daa71a69203e5e8303d1d256",
+    "pages": 7
+  },
+  "gsde115": {
+    "url": "https://ncert.nic.in/textbook/pdf/gsde115.pdf",
+    "sha256": "b6f65178d276270272b69dc922245344013886b4cd5f8129c0c3b49ffd41f898",
+    "pages": 7
+  },
+  "guky101": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky101.pdf",
+    "sha256": "6d7d195bfffa0fecd72d364f30d5b66e44f0b25f7c7faaf65249838bfebe4d02",
+    "pages": 8
+  },
+  "guky102": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky102.pdf",
+    "sha256": "4597afb9d97664fe88ca21edc2ea9a2138ada333f1e32d3409abd5112b7edf18",
+    "pages": 9
+  },
+  "guky103": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky103.pdf",
+    "sha256": "b74326bc988ee0a62edc16269755cb3fe2fc074bfb363095154c104cce8c9231",
+    "pages": 11
+  },
+  "guky104": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky104.pdf",
+    "sha256": "edcece2ad0667cd2d7317f09c55c29682e2e1ad6e6f1b8827d12cf58de4b7ba5",
+    "pages": 11
+  },
+  "guky105": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky105.pdf",
+    "sha256": "b58406173d63cbf1dfd738f5abf012e5fcc9a76814e4d3ec51c6c20f90fe733f",
+    "pages": 7
+  },
+  "guky106": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky106.pdf",
+    "sha256": "6b7ba7bd6641658e5d74271ee94df82cf01314c70d5c424bc5f3b30bd213087c",
+    "pages": 10
+  },
+  "guky107": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky107.pdf",
+    "sha256": "726b6552d27280db99c4462828449f1dedfe830707dac6ae42074a3d630a4278",
+    "pages": 12
+  },
+  "guky108": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky108.pdf",
+    "sha256": "30e4c0e55d6f5898dfc5443cbce53180ace8e25d7cbd7dd10f909942179b61c8",
+    "pages": 7
+  },
+  "guky109": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky109.pdf",
+    "sha256": "8cfb814ed51d27d78c12f56fc76c24f827be3773ec7a4e32959e59c94ab24672",
+    "pages": 10
+  },
+  "guky110": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky110.pdf",
+    "sha256": "e55d5c7eff356b51d58f831724ca82025d8468e6edc2b31dd3dc1ccf671d6380",
+    "pages": 9
+  },
+  "guky111": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky111.pdf",
+    "sha256": "a9c129645f0f0cd37f3b96eb3f469ea3def5788da43c33e53bdd120bfe30c6d0",
+    "pages": 11
+  },
+  "guky112": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky112.pdf",
+    "sha256": "6e8827d0f447f7e2a4aba74b4217a70a24fbef2c8c9ce942d0e1a214b99c054c",
+    "pages": 11
+  },
+  "guky113": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky113.pdf",
+    "sha256": "313833c33b5fecf9625dd7d9d27960f93f8e32de31c2f48cb67b9f3a9c703585",
+    "pages": 10
+  },
+  "guky114": {
+    "url": "https://ncert.nic.in/textbook/pdf/guky114.pdf",
+    "sha256": "94bf7f42179b5bc9131e640b3bd8e2cc74e5ee6f2b66d2a9479f602677a62eb2",
+    "pages": 14
+  },
+  "gekb101": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb101.pdf",
+    "sha256": "c0830692211af80ae8c40d2b5dc91245f5e04ff78077905dd08af17d5e946ea5",
+    "pages": 24
+  },
+  "gekb102": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb102.pdf",
+    "sha256": "57cb6cab42a8769430d407eb432029e0da26b0293daf9ebbd50c5c4c2abd33ea",
+    "pages": 24
+  },
+  "gekb103": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb103.pdf",
+    "sha256": "f37c429ccd0638dcb0fef6ea2ae6b2070604428a72c8764268b211c0ed105b69",
+    "pages": 34
+  },
+  "gekb104": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb104.pdf",
+    "sha256": "428b78990cb3b8bd9dd451bc876e7f362c9812cfb6478ede01d495faadf0cdb4",
+    "pages": 24
+  },
+  "gekb105": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb105.pdf",
+    "sha256": "618dce597059306b1be727ed0d4ce3ef9ff9af68b4af4c10805100e5838fd990",
+    "pages": 31
+  },
+  "gekb106": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb106.pdf",
+    "sha256": "6cc0d1917a0fca8283fbd9a1aba8719bc8b19300f56595e8895b97e9eca85519",
+    "pages": 23
+  },
+  "gekb107": {
+    "url": "https://ncert.nic.in/textbook/pdf/gekb107.pdf",
+    "sha256": "fa16ca0795020c61d88052185bd1fbb8bd126253007e09d240bd20e961d92f1f",
+    "pages": 3
+  }
+}

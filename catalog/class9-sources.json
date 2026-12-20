@@ -1,0 +1,740 @@
+{
+  "syllabi": {
+    "Mathematics": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+      "pages": 13,
+      "sha256": "932ea66d6fbfcefce8182f28ab921c886187f5dea674321088b5c7230bbe6c32"
+    },
+    "Science": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceSt_SecP1_2026-27.pdf",
+      "pages": 20,
+      "sha256": "ab19589aede5ad8b0b2f87964914c1a55a987f39032903871baa973c02ed6e24"
+    },
+    "English": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+      "pages": 16,
+      "sha256": "bc533abf3af07ceae60ad94790f975ac6458b4d86554cb311f37ad3463e9aa18"
+    },
+    "Social Science": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+      "pages": 14,
+      "sha256": "c81d9237b8e74d462e57776e162d534ff04feff27ed72eb236621361a9061735"
+    },
+    "Hindi": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_SecP1IX_2026-27.pdf",
+      "pages": 10,
+      "sha256": "cdcc2a4a06a7023c1126d3043732af2788a19751cf3b4ccd62e85b23fa8fd528"
+    },
+    "Computer Applications": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Computer_Applications_SecP1IX_2026-27.pdf",
+      "pages": 3,
+      "sha256": "0d9f887a6b3a39ca838a2a9636c62663d5d48decc83dd96ea0280d3d1414ed8b"
+    },
+    "Information Technology": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-IX.pdf",
+      "pages": 12,
+      "sha256": "a5f5416a7e2c65fed27efe440d4603747083d7d7ac4ab9a27d8d2876b4689501"
+    },
+    "Artificial Intelligence": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/417-AI-IX.pdf",
+      "pages": 14,
+      "sha256": "fb9d13efca6fc2879984d3673029725b96f0e686bc2407ac5588203f50258e79"
+    },
+    "Arabic": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Arabic_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "d9e649da8b812c87a05c27821e980780936755b9382036b953d51dd44250c96e"
+    },
+    "Art Education": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Art_Education_SecP1IX_2026-27.pdf",
+      "pages": 17,
+      "sha256": "e53934c6c73a505473ebc76b563c8408d673ae31d5b23bb36e4d67725ab4a5eb"
+    },
+    "Assamese": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Assamese_SecP1_2026-27.pdf",
+      "pages": 9,
+      "sha256": "9abf0a4536e4ee8bd492b215fc3710847a1160d956079636c2be184f82de3ae3"
+    },
+    "Bahasa Melayu": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bahasa_Melayu_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "ea31449f302b2a4565d47622d030764d65726ed9a3bf9284186269c885b4c104"
+    },
+    "Beauty And Wellness": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/407-BEAUTY_AND_WELLNESS-IX.pdf",
+      "pages": 7,
+      "sha256": "7afd54f4c97b5c39b5eca7284d0af8fdf75863aaf5d32fa2408c91f03e864dc4"
+    },
+    "Bengali": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bengali_SecP1_2026-27.pdf",
+      "pages": 16,
+      "sha256": "2c40f9858d8b673eabddbed471513de6d62d4715e1cd8d6b6135fa563185351e"
+    },
+    "Bhoti": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bhoti_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "5eecadbe21a43830435e5562e049150800adc47d321d1e2d9f17d43f174f257c"
+    },
+    "Bhutia": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bhutia_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "6d486639df4f005ba91a24354161b530aae4af6b2de43f400aa03b4ff8633331"
+    },
+    "Bodo": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bodo_SecP1_2026-27.pdf",
+      "pages": 4,
+      "sha256": "c7cc92864eddd92d3698f9eee616b34267115552106f33a39674b85d842b2b69"
+    },
+    "Carnatic Music (Melodic Instruments)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Carnatic_Melodic_Sec_2025-26.pdf",
+      "pages": 4,
+      "sha256": "72d52f3b7c580fa8c506996fe7c0c089ef3cbf90db09265afbf5b0290996db34"
+    },
+    "Carnatic Music (Percussion Instruments)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Carnatic_Percussion_Sec_2025-26.pdf",
+      "pages": 5,
+      "sha256": "3054e0aaf489ac7f3659958c2f6cd834aff3fbe629722f4ae2f4cdf5c3ff447f"
+    },
+    "Carnatic Music (Vocal)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Carnatic_Vocal_Sec_2025-26.pdf",
+      "pages": 5,
+      "sha256": "151c5e37786d9d496e5fe93d3cbe9ac4dda32a2d11d0778f3989d50c2a2d5943"
+    },
+    "Dogri": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Dogri_SecP1_2026-27.pdf",
+      "pages": 1,
+      "sha256": "e8c606c392ec5f91775169407b59be42a2071addb4cd16ca62a0d0f2e0ba60cd"
+    },
+    "Elements of Book Keeping & Accountancy": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_BK_Acc_SecP1IX_2026-27.pdf",
+      "pages": 2,
+      "sha256": "7f3e506bb84dbb4fa0fa0d26a31ace47f35cf168cabed5a568f61542e57ed2f5"
+    },
+    "Elements of Business": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_Business_SecP1IX_2026-27.pdf",
+      "pages": 1,
+      "sha256": "22d880bf8bac6210742c0da83171600c84a2363cbfcef59c26d3a62054753f33"
+    },
+    "French": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/French_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "624f707f47b3e9719adb89c3b8f2f04ff10a1d0f1257956f5fd80b02619b4a0c"
+    },
+    "Front Office Operations": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/410-FRONT_OFFICE_OPERATIONS-IX.pdf",
+      "pages": 5,
+      "sha256": "73a1687cd059d8f1b7625ea00d57fd38125ac474a5f5de59e34e08b89e6f8ebb"
+    },
+    "German": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/German_SecP1_2026-27.pdf",
+      "pages": 9,
+      "sha256": "d2cb72345ea6e85bbeb6815c35e40d3afbf42bb8be499be22a801633105386b5"
+    },
+    "Gujarati": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Gujarati_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "1bc98f0b972c4bd43f0396f5b861a354bd583d68590dab2ea8fa4aaaa6f03420"
+    },
+    "Gurung": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Gurung_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "f50e3ecfb93415e710d608899c28ccc02d003475878e9a9128f8ca8eb7c4140a"
+    },
+    "Hindustani Music (Melodic Instruments)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Hindustani_Music_Melodic_Sec_2025-26.pdf",
+      "pages": 7,
+      "sha256": "2649c8bd71b6cc4fc71ba9615cd24f53e835e94ee34b03b6948d6c4004541ed2"
+    },
+    "Hindustani Music (Percussion Instruments)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Hindustani_Music_Percussion_Sec_2025-26.pdf",
+      "pages": 7,
+      "sha256": "6817222c3dfde3d55af1d8f4163f8a5e4f0afae7a3c7b6e26bb1ec562ec5ba81"
+    },
+    "Hindustani Music (Vocal)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/Sec/Hindustani_Music_Vocal_Sec_2025-26.pdf",
+      "pages": 7,
+      "sha256": "14760ce65b0a09bf5a4feb8a2e65d3ac5a074a1149e65ec6b95c6fbb83026d9b"
+    },
+    "Home Science": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Home_Science_SecP1IX_2026-27.pdf",
+      "pages": 8,
+      "sha256": "47a7cf7576f0b9b2ed0eef5caa7c06bc1159ce73fe2098e0f721bcd9dcc9c036"
+    },
+    "Introduction To Financial Markets": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/405-FMM-IX.pdf",
+      "pages": 9,
+      "sha256": "636682d0ae15c569f51fd83d0ef74037ffd1e90752d259d74e811ee51682e811"
+    },
+    "Introduction To Tourism": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/406-INTRODUCTION_TOURISM-IX.pdf",
+      "pages": 9,
+      "sha256": "c8d21e5ba24a69473136d1d193ef7d6fe261e3692ef6e8c3f7c4a9afd6571c38"
+    },
+    "Japanese": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "662ade4c9501df7c465675261fb5eb7cb5823c8d3a4f5e2ab067cbcb519f2a59"
+    },
+    "Kannada": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Kannada_SecP1IX_2026-27.pdf",
+      "pages": 14,
+      "sha256": "4711de9d590c9fd2b31e953a84cb0160602e07500ce1f3096a5039ba611177db"
+    },
+    "Kashmiri": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Kashmiri_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "78bdc864bb66bb94fd79c90860b438100a9374748e66b27a5976c67243124c15"
+    },
+    "Kaushal Vikas": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/publication/secondary/Vocational_Education_(Kaushal_Vikas).pdf",
+      "pages": 10,
+      "sha256": "3f79c9913f9f224a5989c89c3ebb3ea7f06fea407363ba531b411779e910c7e8"
+    },
+    "Kokborok": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/KOKBOROK_SecP1_2026-27.pdf",
+      "pages": 9,
+      "sha256": "4d5b1de236e7f68c34ecfaf771ee63b146e821821ca543cf7e24b46fc9e84ed1"
+    },
+    "Konkani": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/KONKANI_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "50ed2e4c28bba637eb0bd5a0e4a4bf36b335aef46e93f67b50aef3d5becc087e"
+    },
+    "Lepcha": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Lepcha_SecP1_2026-27.pdf",
+      "pages": 7,
+      "sha256": "9b4df26e6564c57054c76d4bbd149d28a2a8912a1ef9f0cc80eaf36a69f2fe42"
+    },
+    "Limboo": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Limboo_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "5250c612d7c629105831838206aab88f562173ce0994bb591c8c3964b07038e5"
+    },
+    "Maithili": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MAITHILI_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "9cacaad2795bb210749b4aaef546708caea2a692200e1c807bcf87859936b9fe"
+    },
+    "Malayalam": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Malyalam_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "52bd7327c43524837c8054755b48ec3707dcb282c8b7ae3117749ea511930d95"
+    },
+    "Manipuri": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Manipuri_SecP1_2026-27.pdf",
+      "pages": 7,
+      "sha256": "46d2e390c169b1d258d8d28f98c367f7de7e8d3fc7843b30bbfbc661cfa67219"
+    },
+    "Marathi": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Marathi_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "0bb3bccb661439de1f3364f40c3675b8932e5595179462c9b38c8e9b615403e5"
+    },
+    "Marketing And Sales": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/412-MARKETING_SALES_IX.pdf",
+      "pages": 8,
+      "sha256": "be69774bff334cfdd601a220007dda22159514ff6d8759384be694c4dc698deb"
+    },
+    "Mathematics at Advanced Level": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MathsAd_SecP1_2026-27.pdf",
+      "pages": 97,
+      "sha256": "24cb27010ff2c13832c58b3aaf4213537148a7396812982e34cb752e0a718cb4"
+    },
+    "Mizo": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Mizo_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "81829d0f0c0ae68eb23a4d4b5a73b68281467d67b68180556cdbfa7bd4a7a8ef"
+    },
+    "National Cadet Corps (NCC)": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/NCC_SecP1IX_2026-27.pdf",
+      "pages": 5,
+      "sha256": "b1242ed77956b5f08ed5044bb3936b325bba4292781fd35d85c53d7d9cda169c"
+    },
+    "Nepali": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Nepali_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "94e6fcbf59340739d02618114ba4add4a83485c28c3a6266db16359970bf794a"
+    },
+    "Odia": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Odia_SecP1_2026-27.pdf",
+      "pages": 6,
+      "sha256": "9bc3b9782dc87f5d52aca8f6223184345f4485f5eea444a16b0d5d3837f7bb4b"
+    },
+    "Painting": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Painting_SecP1IX_2026-27.pdf",
+      "pages": 5,
+      "sha256": "13a4605cbfe93e69be7ef2737ca4540c975c4e36406f9a162badae212681e130"
+    },
+    "Persian": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Persian_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "0c8171707ff5800584ce1549b43e81587eaf6bb39b137e75f2c3a8e55c3423f0"
+    },
+    "Physical Education & Well Being": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/PEWB_SecP1_2026-27.pdf",
+      "pages": 10,
+      "sha256": "9703fb3905379ef932fa50e1f32c63504eea3ffc1ee26f8c63fe3a4ae22deb10"
+    },
+    "Punjabi": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Punjabi_SecP1_2026-27.pdf",
+      "pages": 13,
+      "sha256": "2fc3df41975105d252de0a679e529de93a4906993679bb44f59d0f8fc6c44a2b"
+    },
+    "Rai": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Rai_SecP1_2026-27.pdf",
+      "pages": 4,
+      "sha256": "92a78f253af1cc01372275cdbfafe6380db5dd1cf768d3c0427cbf6394018eaf"
+    },
+    "Retail": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/401-RETAIL-IX.pdf",
+      "pages": 10,
+      "sha256": "ff0efbdc07affe16d5e3987f625cdd447f5a1a88224d28b6b3f7a615efb1f1b9"
+    },
+    "Russian": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Russian_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "f9d544028b5db5b2ad706ecd0f1a1e224704a0d5886e5449a0d8d9504deb44c4"
+    },
+    "Sanskrit": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sanskrit_SecP1IX_2026-27.pdf",
+      "pages": 10,
+      "sha256": "76440b45e36c2723da473808017a75f98579d448b8487bef853ba4e054a6ca03"
+    },
+    "Santhali": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Santhali_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "d52c0e9f4f9470ab4d09920ae852225898162413e8c0e1f3ee06af9f1f4e8336"
+    },
+    "Science at Advanced Level": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceAd_SecP1_2026-27.pdf",
+      "pages": 85,
+      "sha256": "2f78065cf205139edc9423d4374848c0da999d89fb0f6798261b7c4b43ff8c3f"
+    },
+    "Sherpa": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sherpa_SecP1_2026-27.pdf",
+      "pages": 4,
+      "sha256": "09a77a3abc2cecc9aef545369cf2b49d33f384061363f79b4e0c4aca20d19fdc"
+    },
+    "Sindhi": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sindhi_SecP1_2026-27.pdf",
+      "pages": 5,
+      "sha256": "9a133956c3bf9adefc05bb88e187cb98c9d72fc80c46d6af32206c65033bedf4"
+    },
+    "Spanish": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Spanish_SecP1_2026-27.pdf",
+      "pages": 11,
+      "sha256": "a7a4f9cc11fcf9aadbd2a58c91a6fcf69cd93cf5b5c596ec8b7316e8a69c5491"
+    },
+    "Tamang": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Tamang_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "f4f5abb58032bb9ca37e33887ad06382787408aac7801fe342c2a7b0e29cca82"
+    },
+    "Tamil": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Tamil_SecP1_2026-27.pdf",
+      "pages": 14,
+      "sha256": "1c203b932436824118d8cd9ae701ad6efcc805a225b3ee13177a526ee21479cc"
+    },
+    "Tangkhul": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Tangkhul_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "d99ee5a7aaab9799e70e0bee7897460d9454b9421bf37273a8a7bb07162f3eb3"
+    },
+    "Telugu AP": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Telugu_SecP1_2026-27.pdf",
+      "pages": 4,
+      "sha256": "d0738dd20b5510163bf315e3aa9c48bb8dac676b228398596957c87f8082674a"
+    },
+    "Telugu Telangana": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Telugu_Telangana_SecP1_2026-27.pdf",
+      "pages": 31,
+      "sha256": "f6e130e6591cae706f6f9dc87540413963c9891ed9ca408e06c813e1d8419d28"
+    },
+    "Thai": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Thai_SecP1_2026-27.pdf",
+      "pages": 2,
+      "sha256": "fdf61ea57b9e0ceb9360881debb236639ad2465af767849b37f5f8dd68858a35"
+    },
+    "Tibetan": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Tibetan_SecP1_2026-27.pdf",
+      "pages": 3,
+      "sha256": "6c4f6ab60b3eddb40a1aec6da604f376344b730884d6b056fb7e36b316fc1de6"
+    },
+    "Urdu": {
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Urdu_SecP1IX_2026-27.pdf",
+      "pages": 20,
+      "sha256": "71f9b9c83a195d2a5c66c0d4da74cbe2c4447e464175f666e89be9ac9ae08103"
+    },
+    "Vocational Education (Kaushal Vikas)": {
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/publication/secondary/Vocational_Education_(Kaushal_Vikas).pdf",
+      "pages": 10,
+      "sha256": "3f79c9913f9f224a5989c89c3ebb3ea7f06fea407363ba531b411779e910c7e8"
+    }
+  },
+  "texts": {
+    "iemh103-irrational": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh103.pdf",
+      "page": 27
+    },
+    "iemh102-coefficient": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh102.pdf",
+      "page": 2
+    },
+    "iemh108-common difference": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh108.pdf",
+      "page": 8
+    },
+    "iemh104-identity": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh104.pdf",
+      "page": 6
+    },
+    "iemh205-solution": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh205.pdf",
+      "page": 4
+    },
+    "iemh101-quadrant": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh101.pdf",
+      "page": 6
+    },
+    "iemh201-converse": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh201.pdf",
+      "page": 1
+    },
+    "iemh201-transversal": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh201.pdf",
+      "page": 5
+    },
+    "iemh204-congruen": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh204.pdf",
+      "page": 26
+    },
+    "iemh204-diagonal": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh204.pdf",
+      "page": 10
+    },
+    "iemh105-chord": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+      "page": 11
+    },
+    "iemh106-Heron": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh106.pdf",
+      "page": 23
+    },
+    "iemh206-volume": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh206.pdf",
+      "page": 23
+    },
+    "iemh202-data": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh202.pdf",
+      "page": 2
+    },
+    "iemh107-event": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "page": 13
+    },
+    "iesc101-evidence": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc101.pdf",
+      "page": 4
+    },
+    "iesc102-membrane": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc102.pdf",
+      "page": 11
+    },
+    "iesc102-osmosis": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc102.pdf",
+      "page": 5
+    },
+    "iesc103-meristem": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc103.pdf",
+      "page": 4
+    },
+    "iesc103-muscle": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc103.pdf",
+      "page": 11
+    },
+    "iesc104-acceleration": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc104.pdf",
+      "page": 9
+    },
+    "iesc105-solution": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc105.pdf",
+      "page": 4
+    },
+    "iesc106-inertia": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc106.pdf",
+      "page": 7
+    },
+    "iesc107-work": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc107.pdf",
+      "page": 2
+    },
+    "iesc107-mechanical advantage": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc107.pdf",
+      "page": 17
+    },
+    "iesc108-neutron": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc108.pdf",
+      "page": 8
+    },
+    "iesc109-mass": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc109.pdf",
+      "page": 18
+    },
+    "iesc110-frequency": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc110.pdf",
+      "page": 11
+    },
+    "iesc111-pollination": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc111.pdf",
+      "page": 9
+    },
+    "iesc112-species": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc112.pdf",
+      "page": 5
+    },
+    "iesc113-water": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc113.pdf",
+      "page": 11
+    },
+    "iebe101-grandmother": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe101.pdf",
+      "page": 7
+    },
+    "iebe101-Himavant": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe101.pdf",
+      "page": 24
+    },
+    "iebe102-pot making": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe102.pdf",
+      "page": 7
+    },
+    "iebe102-vocations": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe102.pdf",
+      "page": 26
+    },
+    "iebe103-fans": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe103.pdf",
+      "page": 4
+    },
+    "iebe103-palette": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe103.pdf",
+      "page": 19
+    },
+    "iebe104-Ravi": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe104.pdf",
+      "page": 10
+    },
+    "iebe104-playthings": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe104.pdf",
+      "page": 31
+    },
+    "iebe105-Malik": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe105.pdf",
+      "page": 6
+    },
+    "iebe105-runners": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe105.pdf",
+      "page": 21
+    },
+    "iebe106-violin": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe106.pdf",
+      "page": 12
+    },
+    "iebe106-ocean": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe106.pdf",
+      "page": 26
+    },
+    "iebe107-hamlets": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe107.pdf",
+      "page": 3
+    },
+    "iebe107-summer birds": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe107.pdf",
+      "page": 19
+    },
+    "iebe108-dreamscape": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe108.pdf",
+      "page": 4
+    },
+    "iebe108-challenge": {
+      "url": "https://ncert.nic.in/textbook/pdf/iebe108.pdf",
+      "page": 16
+    },
+    "iest101-evidence": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest101.pdf",
+      "page": 6
+    },
+    "iest102-erosion": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest102.pdf",
+      "page": 9
+    },
+    "iest103-wind": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest103.pdf",
+      "page": 8
+    },
+    "iest104-agriculture": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest104.pdf",
+      "page": 7
+    },
+    "iest105-trade": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest105.pdf",
+      "page": 37
+    },
+    "iest106-representative": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest106.pdf",
+      "page": 12
+    },
+    "iest107-constituency": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest107.pdf",
+      "page": 4
+    },
+    "iest108-opportunity cost": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest108.pdf",
+      "page": 4
+    },
+    "iest109-demand": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest109.pdf",
+      "page": 3
+    },
+    "iest201-continental shelf": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest201.pdf",
+      "page": 15
+    },
+    "iest202-biodiversity": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest202.pdf",
+      "page": 9
+    },
+    "iest203-resistance": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest203.pdf",
+      "page": 2
+    },
+    "iest105-trade routes": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest105.pdf",
+      "page": 35
+    },
+    "iest204-accountability": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest204.pdf",
+      "page": 1
+    },
+    "iest206-entrepreneur": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest206.pdf",
+      "page": 14
+    },
+    "iest205-budget": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest205.pdf",
+      "page": 4
+    },
+    "iest205-interest": {
+      "url": "https://ncert.nic.in/textbook/pdf/iest205.pdf",
+      "page": 7
+    },
+    "iees101-communication": {
+      "url": "https://ncert.nic.in/vocational/pdf/iees101.pdf",
+      "page": 7
+    },
+    "iees102-strength": {
+      "url": "https://ncert.nic.in/vocational/pdf/iees102.pdf",
+      "page": 5
+    },
+    "iees103-computer": {
+      "url": "https://ncert.nic.in/vocational/pdf/iees103.pdf",
+      "page": 22
+    },
+    "iees104-entrepreneur": {
+      "url": "https://ncert.nic.in/vocational/pdf/iees104.pdf",
+      "page": 14
+    },
+    "iees105-resources": {
+      "url": "https://ncert.nic.in/vocational/pdf/iees105.pdf",
+      "page": 4
+    },
+    "ieeo101-services": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieeo101.pdf",
+      "page": 3
+    },
+    "ieeo102-keyboard": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieeo102.pdf",
+      "page": 1
+    },
+    "ieeo103-document": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieeo103.pdf",
+      "page": 50
+    },
+    "ieeo104-formula": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieeo104.pdf",
+      "page": 28
+    },
+    "ieeo105-slide": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieeo105.pdf",
+      "page": 14
+    },
+    "ievt101-appearance": {
+      "url": "https://ncert.nic.in/vocational/pdf/ievt101.pdf",
+      "page": 9
+    },
+    "ievt102-manicure": {
+      "url": "https://ncert.nic.in/vocational/pdf/ievt102.pdf",
+      "page": 10
+    },
+    "ievt103-hair shaft": {
+      "url": "https://ncert.nic.in/vocational/pdf/ievt103.pdf",
+      "page": 6
+    },
+    "ieva101-retail": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieva101.pdf",
+      "page": 2
+    },
+    "ieva103-stock": {
+      "url": "https://ncert.nic.in/vocational/pdf/ieva103.pdf",
+      "page": 2
+    },
+    "ievc105-customer": {
+      "url": "https://ncert.nic.in/vocational/pdf/ievc105.pdf",
+      "page": 4
+    },
+    "iekv101-plants": {
+      "url": "https://ncert.nic.in/textbook/pdf/iekv101.pdf",
+      "page": 15
+    },
+    "iekv105-material": {
+      "url": "https://ncert.nic.in/textbook/pdf/iekv105.pdf",
+      "page": 4
+    },
+    "iekv109-people": {
+      "url": "https://ncert.nic.in/textbook/pdf/iekv109.pdf",
+      "page": 1
+    },
+    "iekv111-tourism": {
+      "url": "https://ncert.nic.in/textbook/pdf/iekv111.pdf",
+      "page": 3
+    },
+    "iekv112-hospitality": {
+      "url": "https://ncert.nic.in/textbook/pdf/iekv112.pdf",
+      "page": 1
+    },
+    "iehp102-muscle": {
+      "url": "https://ncert.nic.in/textbook/pdf/iehp102.pdf",
+      "page": 11
+    },
+    "iehp104-inclusion": {
+      "url": "https://ncert.nic.in/textbook/pdf/iehp104.pdf",
+      "page": 6
+    },
+    "iehp106-yoga": {
+      "url": "https://ncert.nic.in/textbook/pdf/iehp106.pdf",
+      "page": 1
+    },
+    "ihga101-हीरा": {
+      "url": "https://ncert.nic.in/textbook/pdf/ihga101.pdf",
+      "page": 11
+    },
+    "ihsh101-संस्कृत": {
+      "url": "https://ncert.nic.in/textbook/pdf/ihsh101.pdf",
+      "page": 1
+    },
+    "iesc105-suspension": {
+      "url": "https://ncert.nic.in/textbook/pdf/iesc105.pdf",
+      "page": 16
+    }
+  }
+}

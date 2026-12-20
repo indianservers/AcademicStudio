@@ -28,7 +28,14 @@ export async function coverageDashboard({
     dlg.remove();
     if (changed) render();
   };
-  const publisher = cloud.publisher;
+  if(import.meta.env.LOCAL_STUDIO){
+    const link=document.createElement("a");
+    link.href="/mysql-library/?q="+encodeURIComponent(c.subject);
+    link.textContent="Review local MySQL drafts for "+c.subject;
+    link.target="_blank";
+    $("[data-prepare]").before(link);
+  }
+  const publisher = cloud.publisher && !import.meta.env.LOCAL_STUDIO;
   const catalogue = await loadClass10(c);
   const list = entries.length
     ? entries
@@ -46,9 +53,10 @@ export async function coverageDashboard({
       issues: {},
     })),
   );
-  const library = cloud.user ? await import("./publication.js") : null;
+  const library = cloud.user && !import.meta.env.LOCAL_STUDIO ? await import("./publication.js") : null;
   const status = $("[role=status]");
   const source = (row, i) =>
+    import.meta.env.LOCAL_STUDIO ? (row.live[i] ? "Published" : "Missing") :
     row.ready && i < 15 ? catalogue.label(row.ch).split(" · ")[0] : "Template";
   const stage = (row, i) =>
     row.issues[i]
@@ -72,7 +80,7 @@ export async function coverageDashboard({
       ),
       "NCERT-based": count((r, i) => source(r, i) === "NCERT-based"),
     };
-    if (library) metrics["Approved & published"] = count((r, i) => r.live[i]);
+    if (library || import.meta.env.LOCAL_STUDIO) metrics["Approved & published"] = count((r, i) => r.live[i]);
     if (publisher)
       Object.assign(metrics, {
         "Generated or authored": count((r, i) => r.draft[i] || r.live[i]),
@@ -91,9 +99,10 @@ export async function coverageDashboard({
           if (!r.label.toLowerCase().includes(term)) return "";
           const ids = resourceIds.filter(
             (i) =>
+              (!import.meta.env.LOCAL_STUDIO || r.live[i]) && (
               filter === "All" ||
               filter === stage(r, i) ||
-              filter === source(r, i),
+              filter === source(r, i)),
           );
           if (!ids.length) return "";
           return `<details><summary>${h(r.label)} · ${ids.length} resources</summary>${ids.map((i) => `<div class="row packLog"><span>${name(i)} · ${stage(r, i)}${r.live[i] ? " · v" + r.live[i].version : ""}</span><button data-row="${j}" data-kind="${i}">${publisher ? "Review" : "Preview"}</button></div>`).join("")}</details>`;
@@ -166,6 +175,11 @@ export async function coverageDashboard({
     };
   };
   try {
+    if(import.meta.env.LOCAL_STUDIO){
+      const {localApproved}=await import("./local-library/client.js");
+      const live=await localApproved(rows.map(r=>r.scope));
+      rows.forEach((r,i)=>r.live=live[i]);
+    }
     if (library)
       for (let j = 0; j < rows.length; j += 4) {
         if (!dlg.open) return;
@@ -182,7 +196,7 @@ export async function coverageDashboard({
           }),
         );
       }
-    status.textContent = publisher
+    status.textContent = import.meta.env.LOCAL_STUDIO ? "Local MySQL approvals appear here. Open the review queue for pending content." : publisher
       ? "Missing means no central draft or release. A template may still be available. Publishing a revision clears its correction flag."
       : library
         ? "Published resources and local templates. Editorial counts require a publisher account."

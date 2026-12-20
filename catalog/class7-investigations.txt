@@ -1,0 +1,27 @@
+gegp101|Chart 6,04,015 by place value.|Move the 4 one place left, replacing it with zero. Find the increase.|40,000 − 4,000 = 36,000.
+gegp102|Draw two calculation trees for 6 + 2 × 5 using brackets.|Find the difference in outcomes.|40 − 16 = 24 because only the bracketed sum is multiplied in (6 + 2) × 5.
+gegp103|Shade 0.6 and another 0.09 on a hundred grid.|How many boxes remain?|100 − 60 − 9 = 31.
+gegp104|Draw a chain of triangles sharing one side with each predecessor.|How many sticks for eight triangles?|Three plus seven pairs gives 17.
+gegp105|Cross two parallel lines with a transversal. Label an angle 55°.|Count angles of 125°.|Two at each intersection gives four.
+gegp106|Tabulate sums of pairs of consecutive integers.|Can one total 82?|No. Each pair contains one odd and one even number.
+gegp107|Sketch a triangle with two 45° angles.|Classify its third angle.|180° − 90° = 90°, a right angle.
+gegp108|Mark two thirds of twelve boxes then half the marked boxes.|What fraction was marked twice?|Four of twelve, or one third.
+gegp201|Divide a 3 by 4 rectangle diagonally.|Why do the triangles match?|The common diagonal and side pairs of 3 and 4 establish SSS.
+gegp202|Multiply −3 by 2, 1, 0, −1 and −2 in turn.|Predict the next product.|−6, −3, 0, 3, 6 increases by 3 so next is 9.
+gegp203|List multiples of 6 and 8 under 50.|Find the first positive shared multiple.|24 equals 6 × 4 and 8 × 3.
+gegp204|Draw a scale strip for 2.4 m.|How many 0.3 m lengths fit?|24 tenths divided by 3 tenths gives 8.
+gegp205|Plot 4,4,4,4 alongside 1,3,5,7.|Compare the means and ranges.|Both means are 4. The ranges are 0 and 6 respectively.
+gegp206|Arrange equilateral triangles around a point.|How many fill a turn?|Six angles of 60° make 360°.
+gegp207|Draw a balance with three equal boxes and two units against 23 units.|Find one box’s mass.|Remove two units and divide 21 by three to obtain 7 units.
+gecu101|Plan a comparison of two paper plane shapes.|Which controls make the distance comparison fair?|Use identical paper, launch height and launch method. Repeat trials.
+gecu102|Chart both litmus colours in neutral and basic solutions.|Which strip distinguishes them?|Red litmus turns blue only in the base of these two samples.
+gecu103|Diagram two switches in series with a cell and lamp.|How many switch combinations light the intact lamp?|Only one, with both switches closed.
+gecu104|Tabulate properties of copper and sulphur.|Which suits an electrical wire?|Copper conducts and can be drawn into wires.
+gecu105|Classify crushed chalk, melting ice and rusting iron.|Which forms a new substance?|Rusting forms iron compounds. The other changes are physical.
+gecu106|Chart fictional yearly height gains A 4 then 6 cm and B 7 then 3 cm.|Compare growth patterns.|Both total 10 cm but A gained more in the second year and B in the first.
+gecu107|Draw water circulation when heated from below.|Explain the upward arrow above the heat source.|Under ordinary warm conditions heated water becomes less dense and rises.
+gecu108|Plot distances 0,12,12,24 m at 0,2,4,6 s.|Identify the pause and average speed.|Distance stays constant from 2 to 4 s. Average speed is 24/6 = 4 m/s.
+gecu109|Sketch routes for swallowed food and inhaled air.|Name the passages towards stomach and lungs.|The oesophagus carries food. The windpipe carries air.
+gecu110|Draw arrows for sunlight, water and carbon dioxide reaching a leaf.|Which input supplies carbon for sugars?|Carbon dioxide provides carbon while light supplies energy.
+gecu111|Sketch an object 4 cm from a plane mirror.|Find the object-image distance.|Four centimetres on each side gives 8 cm.
+gecu112|Draw Earth between Sun and Moon in a straight line.|What happens if the Moon enters Earth’s shadow?|A lunar eclipse occurs as Earth blocks sunlight.

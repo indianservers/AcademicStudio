@@ -1,0 +1,2106 @@
+[
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev101.pdf",
+    "title": "Family and Friends",
+    "sha256": "16d57d64453c3f2c0e74aa93fa4b2d02ae53d2fb2dca3824f6fbcf8acdb18ba8",
+    "sections": [
+      [
+        3,
+        "Playing Together"
+      ],
+      [
+        5,
+        "Singing Together"
+      ],
+      [
+        7,
+        "Types of Families"
+      ],
+      [
+        9,
+        "Helping Each Other"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev102.pdf",
+    "title": "Going to the Mela",
+    "sha256": "6b319db51be412ae1945819ce053c6535421c45b7f7f5fe28ae450af66b7bc53",
+    "sections": [
+      [
+        1,
+        "Preparing for the Mela"
+      ],
+      [
+        7,
+        "At the Mela"
+      ],
+      [
+        11,
+        "Sharing Experience"
+      ],
+      [
+        12,
+        "Reading a Sketch"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev103.pdf",
+    "title": "Celebrating Festivals",
+    "sha256": "674c08e607fdfe6be8662323dc0f444c6885422a0a38844168f31edc2a44e58b",
+    "sections": [
+      [
+        1,
+        "Festival of Flowers"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev104.pdf",
+    "title": "Getting to Know Plants",
+    "sha256": "eb3755a47f3ce56379fe4427801d3b5e4fe9fc9d0132106b088135a22d641f7a",
+    "sections": [
+      [
+        3,
+        "So Many Kinds of Plants"
+      ],
+      [
+        5,
+        "Shrubs"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev105.pdf",
+    "title": "Plants and Animals Live Together",
+    "sha256": "45ccdcffab2cf363f12326fa3730c590e787965a0f15e453ec845ebe7bf76c60",
+    "sections": [
+      [
+        3,
+        "Life in the Soil"
+      ],
+      [
+        7,
+        "Sounds of Birds"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev106.pdf",
+    "title": "Living in Harmony",
+    "sha256": "c6ff12909dfe671eb18647d47c05e7eea646e0610974853148843e5ad401b638",
+    "sections": [
+      [
+        4,
+        "The Mango Tree"
+      ],
+      [
+        5,
+        "Medicine Plants"
+      ],
+      [
+        6,
+        "We Need Each Other"
+      ],
+      [
+        7,
+        "Get to Know an Animal"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev107.pdf",
+    "title": "Water—A Precious Gift",
+    "sha256": "cd42cb5b8674897c326ff05b9c4f5c30b5a428c8035b351b00993be9823a2691",
+    "sections": [
+      [
+        9,
+        "Water in Our Daily Lives"
+      ],
+      [
+        9,
+        "Storing Water"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev108.pdf",
+    "title": "Food We Eat",
+    "sha256": "88b5d32e26c28f5d6d1ed203e548c652c230f8229d23da16f04eb89220f609c1",
+    "sections": [
+      [
+        2,
+        "Story of Shirin — the Runner"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev109.pdf",
+    "title": "Staying Healthy and Happy",
+    "sha256": "533b7395b960d76ba192d2aca12e0177025fdbef66f7e12693f39d0e8b2aed17",
+    "sections": [
+      [
+        7,
+        "Name the Game!"
+      ],
+      [
+        8,
+        "I Spy!"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev110.pdf",
+    "title": "This World of Things",
+    "sha256": "309ead0009e901e3bb651ee2759f1392f9e2b1a3c91ad93402e88e51e1555600",
+    "sections": [
+      [
+        9,
+        "Talk to your Grandparents"
+      ],
+      [
+        10,
+        "Orchestra"
+      ],
+      [
+        10,
+        "Odd Pairs"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev111.pdf",
+    "title": "Making Things",
+    "sha256": "2bc47bbe9b1d516d506fa31d15fa4a39a4b8ea22440de83acf56613578323f0e",
+    "sections": [
+      [
+        5,
+        "Patterns in Nature"
+      ],
+      [
+        7,
+        "Patterns in Indian Pottery"
+      ],
+      [
+        8,
+        "Brick by Brick"
+      ],
+      [
+        12,
+        "Make a Wall"
+      ],
+      [
+        12,
+        "Safety First"
+      ]
+    ]
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/ceev112.pdf",
+    "title": "Taking Charge of Waste",
+    "sha256": "d6246972a3459874cdfa8ff6c6acb200b71e6d4adc0267c3af14fd3d7651642e",
+    "sections": [
+      [
+        1,
+        "National Cleanliness Day"
+      ],
+      [
+        8,
+        "A Place of Pride"
+      ],
+      [
+        11,
+        "Separate Your Waste"
+      ],
+      [
+        12,
+        "Keeping our Surroundings Clean"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev101.pdf",
+    "title": "Living Together",
+    "sha256": "5f4ceaa6a57f16b033db8605b5eee8e0ad6b8ca2e6ebcb1740ef3d015aaccd75",
+    "sections": [
+      [
+        3,
+        "A Tour Around My Village"
+      ],
+      [
+        5,
+        "Van Mahotsav: A Festival for Planting Trees"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev102.pdf",
+    "title": "Exploring Our Neighbourhood",
+    "sha256": "a50dbbac024f5daf88b6be29dcded4d9e9454c4561c3fd46e6cd86c71de39c65",
+    "sections": [
+      [
+        1,
+        "On Our Way Back Home"
+      ],
+      [
+        4,
+        "Interview with Elders"
+      ],
+      [
+        8,
+        "Savings for the Future"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev103.pdf",
+    "title": "Nature Trail",
+    "sha256": "104732b1691cea7bef1a650a3e59c8ff496b93be37753dbff0be5e5dd3a66d2d",
+    "sections": [
+      [
+        3,
+        "The Adventure Begins"
+      ],
+      [
+        5,
+        "Safety Rules"
+      ],
+      [
+        7,
+        "Animals in the Forest"
+      ],
+      [
+        15,
+        "My Bird Diary"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev104.pdf",
+    "title": "Growing up with Nature",
+    "sha256": "64d1975477e7927dd10e4021dd81185e0a1ca88cc10a483cffe7f3c63baad45a",
+    "sections": [
+      [
+        1,
+        "A Journey Through a Forest"
+      ],
+      [
+        2,
+        "Welcome to the Village!"
+      ],
+      [
+        6,
+        "The Jenu Kurubas"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev105.pdf",
+    "title": "Food for Health",
+    "sha256": "0f0d0b9559ead32ff09eb6a09f44e7f70c2bee4b54bb2df075c9ab17a2aba7fe",
+    "sections": [
+      [
+        5,
+        "Mystery Masala"
+      ],
+      [
+        7,
+        "How Does Food Help Us?"
+      ],
+      [
+        8,
+        "Food Groups"
+      ],
+      [
+        11,
+        "Make a Food Diary"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev106.pdf",
+    "title": "Happy and Healthy Living",
+    "sha256": "16fe029296a5cf708721fa4035bb5dadd5fc932b937a25bc6f4dea543e352028",
+    "sections": [
+      [
+        2,
+        "Journey of the Grains"
+      ],
+      [
+        7,
+        "Mindful Eating"
+      ],
+      [
+        9,
+        "Valuing Food"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev107.pdf",
+    "title": "How Things Work",
+    "sha256": "2df6ff55568abfa56071b6cdeadcf75f1eb0e23349f808624a8ac8289e9b5797",
+    "sections": [
+      [
+        8,
+        "Floating and Sinking"
+      ]
+    ]
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/deev110.pdf",
+    "title": "Our Sky",
+    "sha256": "e2e234a351039e97c12136f58b1410b3933207b2408bceba818f0e47324d5707",
+    "sections": [
+      [
+        1,
+        "Pictures of the Sky"
+      ],
+      [
+        1,
+        "Morning Sky"
+      ],
+      [
+        1,
+        "Night Sky"
+      ],
+      [
+        7,
+        "Play with Shadows"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev101.pdf",
+    "title": "Water — The Essence of Life",
+    "sha256": "dd9dc913db77fdaf5eaab8f46724c4dade510cb87eda098633239fb030d2d156",
+    "sections": [
+      [
+        6,
+        "Observing Changes"
+      ],
+      [
+        7,
+        "Water Cycle"
+      ],
+      [
+        8,
+        "Groundwater"
+      ],
+      [
+        10,
+        "Surface Water"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev102.pdf",
+    "title": "Journey of a River",
+    "sha256": "d6b82400924c083a833ed5d9349cbc60d3366a467a38477f40ae2e467743bd73",
+    "sections": [
+      [
+        1,
+        "Where I Begin, Where I Flow"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev103.pdf",
+    "title": "The Mystery of Food",
+    "sha256": "f841cd982c06092d4056ba7de1cf9aaddbca9cad7401861b8fc935f89ff0150e",
+    "sections": [
+      [
+        3,
+        "Food Spoilage"
+      ],
+      [
+        8,
+        "Pickling and Oiling"
+      ],
+      [
+        8,
+        "Refrigeration and Freezing"
+      ],
+      [
+        11,
+        "Indigestion and Home Remedies"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev104.pdf",
+    "title": "Our School — A Happy Place",
+    "sha256": "24f341c89983db9446d4c00fffae99b13b7239e4fcabcbf24fc60f051c6395c5",
+    "sections": [
+      [
+        1,
+        "Green School"
+      ],
+      [
+        3,
+        "Be a School Explorer!"
+      ],
+      [
+        5,
+        "Waste Management"
+      ],
+      [
+        7,
+        "Segregation Game"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev105.pdf",
+    "title": "Our Vibrant Country",
+    "sha256": "3c5569c2a391f91d02255f2b7778e39bab2b0cd3a5db2318724d8a90c0400a66",
+    "sections": [
+      [
+        3,
+        "A Special Day in School"
+      ],
+      [
+        4,
+        "Republic Day Celebration at Delhi"
+      ],
+      [
+        8,
+        "Finding India in Currency Notes"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev106.pdf",
+    "title": "Some Unique Places",
+    "sha256": "bd27c521573bec0807e17e2f78794a293814de9aa2002152a994661a8cc8e0f4",
+    "sections": [
+      [
+        2,
+        "Islands of India"
+      ],
+      [
+        4,
+        "Safety Measures"
+      ],
+      [
+        6,
+        "Sundarbans: Home of the Mangroves"
+      ],
+      [
+        12,
+        "Western Ghats"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev107.pdf",
+    "title": "Energy — How Things Work",
+    "sha256": "9d314f09449453e160bb1465cbc25b297b65b25450b10e87a612d86ac01e85f1",
+    "sections": [
+      [
+        3,
+        "What is Energy?"
+      ],
+      [
+        6,
+        "Rubber Band Guitar"
+      ],
+      [
+        6,
+        "Sun-powered Water Warmer"
+      ],
+      [
+        7,
+        "Sources of Energy"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev108.pdf",
+    "title": "Clothes — How Things are Made",
+    "sha256": "6007266cc7bd7832cd9b6157540f0106bf50c216ff6135fd51bda843ff3482f5",
+    "sections": [
+      [
+        1,
+        "Patterns with Threads"
+      ],
+      [
+        4,
+        "Traditions of Weaving"
+      ],
+      [
+        8,
+        "Crafting with Needle and Thread"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev109.pdf",
+    "title": "Rhythms of Nature",
+    "sha256": "4086eae4d6f930d11453da262fc1add6e16a60e0626f9c50cd6a5f6fa05c203a",
+    "sections": [
+      [
+        5,
+        "Changes Around Us in a Day"
+      ],
+      [
+        6,
+        "Demonstration — Day and Night"
+      ],
+      [
+        7,
+        "Seasons’ Journal"
+      ]
+    ]
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/eeev110.pdf",
+    "title": "Earth — Our Shared Home",
+    "sha256": "138822abfc78d0bbd27687b7b882f06b9f84a40b4012752a2e3965efddecafcb",
+    "sections": [
+      [
+        1,
+        "The Blue Planet"
+      ],
+      [
+        12,
+        "Web of Life"
+      ],
+      [
+        13,
+        "One Earth, One Family!"
+      ],
+      [
+        15,
+        "Forest and Climate Change"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu101.pdf",
+    "title": "The Wonderful World of Science",
+    "sha256": "8173ff76c173f2775d490aaa4beb311c08ba343212de44142caa9090d6e44183",
+    "sections": []
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu103.pdf",
+    "title": "Mindful Eating: A Path to a Healthy Body",
+    "sha256": "8152108ef9672c8588183481c2d9aceea3bef0121f66827421f77b0c83fa03c8",
+    "sections": [
+      [
+        1,
+        "3.1 What Do We Eat?"
+      ],
+      [
+        5,
+        "3.2 What are the Components of Food?"
+      ],
+      [
+        14,
+        "3.3 How to Test Different Components of Food?"
+      ],
+      [
+        17,
+        "3.4 Balanced Diet"
+      ],
+      [
+        19,
+        "3.5 Millets: Nutrition-rich Cereals"
+      ],
+      [
+        20,
+        "3.6 Food Miles: From Farm to Our Plate"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu104.pdf",
+    "title": "Exploring Magnets",
+    "sha256": "e455c054ef54832a898da0d65368e3e21dea3146aabdf57d7a96ca9f805944bb",
+    "sections": [
+      [
+        2,
+        "4.1 Magnetic and Non-magnetic Materials"
+      ],
+      [
+        4,
+        "4.2 Poles of Magnet"
+      ],
+      [
+        5,
+        "4.3 Finding Directions"
+      ],
+      [
+        8,
+        "4.4 Attraction and Repulsion between Magnets"
+      ],
+      [
+        11,
+        "4.5 Fun with Magnets"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu105.pdf",
+    "title": "Measurement of Length and Motion",
+    "sha256": "7d3ee8442e26b6f496661f934ea295eec231b5eb9ff4db3b86a5fe3575184693",
+    "sections": [
+      [
+        2,
+        "5.1 How do we Measure?"
+      ],
+      [
+        4,
+        "5.2 Standard Units"
+      ],
+      [
+        6,
+        "5.3 Correct Way of Measuring Length"
+      ],
+      [
+        9,
+        "5.4 Measuring the length of a curved line"
+      ],
+      [
+        9,
+        "5.5 Describing Position"
+      ],
+      [
+        12,
+        "5.6 Moving Things"
+      ],
+      [
+        13,
+        "5.7 Types of Motion"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu106.pdf",
+    "title": "Materials Around Us",
+    "sha256": "724430ffe475776fd2fb6690152d5e3a869a202cbbbafbc325562a223bdf64b8",
+    "sections": [
+      [
+        1,
+        "6.1 Observing Objects Around Us"
+      ],
+      [
+        3,
+        "6.2 How to Group Materials?"
+      ],
+      [
+        6,
+        "6.3 What are the different Properties of Materials?"
+      ],
+      [
+        15,
+        "6.4 What is Matter?"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu107.pdf",
+    "title": "Temperature and its Measurement",
+    "sha256": "27baf8b9f3d6b5e33f02dd8ea08dadfce95ec68c466fd81b721f6b9d865afd73",
+    "sections": [
+      [
+        1,
+        "7.1 Hot or Cold?"
+      ],
+      [
+        3,
+        "7.2 Temperature"
+      ],
+      [
+        3,
+        "7.3 Measuring Temperature"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu108.pdf",
+    "title": "A Journey through States of Water",
+    "sha256": "c85586ac03db887157e2773fa22d15ac444921a5b744a5bd0939fa92d0081c4a",
+    "sections": [
+      [
+        2,
+        "8.1 Investigating Water’s Disappearing Act"
+      ],
+      [
+        4,
+        "8.2 Another Mystery"
+      ],
+      [
+        8,
+        "8.3 What are the different States of Water?"
+      ],
+      [
+        9,
+        "8.4 How can we change the States of Water?"
+      ],
+      [
+        11,
+        "8.5 How can Water be Evaporated Faster or Slower?"
+      ],
+      [
+        14,
+        "8.6 Cooling Effect"
+      ],
+      [
+        15,
+        "8.7 How do Clouds give us Rain?"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu109.pdf",
+    "title": "Methods of Separation in Everyday Life",
+    "sha256": "1f35f9f23d3bf085e2806057a13f584dafe7016d54291010761150eb1237220c",
+    "sections": [
+      [
+        2,
+        "Fig. 9.1: Handpicking"
+      ],
+      [
+        2,
+        "Fig. 9.2: Threshing"
+      ],
+      [
+        4,
+        "Fig. 9.4: Winnowing"
+      ],
+      [
+        5,
+        "Fig. 9.5: Sieving"
+      ],
+      [
+        9,
+        "Fig. 9.11: Filtration"
+      ],
+      [
+        12,
+        "Fig. 9.12: Magnetic separation"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu110.pdf",
+    "title": "Living Creatures: Exploring their Characteristics",
+    "sha256": "f19717a6196b75fb719f5122ad107ec440339399137a626e3f3c77eb91607aa9",
+    "sections": [
+      [
+        2,
+        "10.1 What Sets the Living Apart from the Non-living?"
+      ],
+      [
+        6,
+        "10.2 Essential Conditions for Germination"
+      ],
+      [
+        9,
+        "10.3 Growth and Movement in Plants"
+      ],
+      [
+        12,
+        "10.4 Life Cycle of a Plant"
+      ],
+      [
+        14,
+        "10.5 Life Cycle of Animals"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu111.pdf",
+    "title": "Nature’s Treasures",
+    "sha256": "59908f5a38e8b654a21e05b8f8872f2dd1c2dac6e2321055f04064c7a49e0cfc",
+    "sections": [
+      [
+        2,
+        "11.1 Air"
+      ],
+      [
+        5,
+        "11.2 Water"
+      ],
+      [
+        8,
+        "11.3 Energy from the Sun"
+      ],
+      [
+        10,
+        "11.4 Forests"
+      ],
+      [
+        12,
+        "11.5 Soil, Rocks and Minerals"
+      ],
+      [
+        15,
+        "11.6 Fossil Fuels"
+      ],
+      [
+        17,
+        "11.7 Natural Resources: renewable and non-renewable"
+      ],
+      [
+        18,
+        "11.8 Resources we use"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu112.pdf",
+    "title": "Beyond Earth",
+    "sha256": "514963bedfef5679733b4d2b6b7274629ebc9031dcded7777bf0324bf7404928",
+    "sections": [
+      [
+        3,
+        "12.1 Stars and Constellations"
+      ],
+      [
+        6,
+        "12.2 Night Sky Watching"
+      ],
+      [
+        8,
+        "12.3 Our Solar System"
+      ],
+      [
+        17,
+        "12.4 The Milky Way Galaxy"
+      ],
+      [
+        17,
+        "12.5 The Universe"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/fepr101.pdf",
+    "title": "Fables and Folk Tales",
+    "sha256": "256fda6b053cda4dbc836dcbd88e984d1f4d9f04849c8465129506cc2a162ddb",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        3,
+        "Let us discuss"
+      ],
+      [
+        8,
+        "Let us learn"
+      ],
+      [
+        10,
+        "Let us listen"
+      ],
+      [
+        10,
+        "Let us speak"
+      ],
+      [
+        11,
+        "Let us write"
+      ],
+      [
+        12,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 6,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/fepr105.pdf",
+    "title": "Culture and Tradition",
+    "sha256": "3d58845dbed7a3721a11602ff63c06b5b299aafe75b57d60072aa232ef013b46",
+    "sections": [
+      [
+        2,
+        "Let us discuss"
+      ],
+      [
+        3,
+        "Let us read"
+      ],
+      [
+        7,
+        "Let us learn"
+      ],
+      [
+        8,
+        "Let us listen"
+      ],
+      [
+        8,
+        "Let us speak"
+      ],
+      [
+        9,
+        "Let us write"
+      ],
+      [
+        9,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu101.pdf",
+    "title": "The Ever-Evolving World of Science",
+    "sha256": "55e5b0ae85748680168f39679977f43e8273ae803115673338ed1cdbf7766707",
+    "sections": [
+      [
+        5,
+        "1.1 Happy Exploring!"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu102.pdf",
+    "title": "Exploring Substances: Acidic, Basic, and Neutral",
+    "sha256": "e2bd98df3f63a3847c295d9e62458b9b22098ec33d97da4bd2238e5754503b80",
+    "sections": [
+      [
+        2,
+        "2.1 Nature — Our Science Laboratory"
+      ],
+      [
+        11,
+        "2.2 What Happens When Acidic Substances Mix with Basic Substances?"
+      ],
+      [
+        12,
+        "2.3 Neutralisation in Daily Life"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu103.pdf",
+    "title": "Electricity: Circuits and their Components",
+    "sha256": "a614bde9f6897e0cfa77e3f5a7eb820afdc11c89479ca7f0caaf1b2e2085866f",
+    "sections": [
+      [
+        2,
+        "3.1 A Torchlight"
+      ],
+      [
+        3,
+        "3.2 A Simple Electrical Circuit"
+      ],
+      [
+        11,
+        "3.3 Circuit Diagrams"
+      ],
+      [
+        12,
+        "3.4 Electrical Conductors and Insulators"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu104.pdf",
+    "title": "The World of Metals and Non-metals",
+    "sha256": "d9853a7d3276595ca71088a1770eba63e2e7e373bf64d358c1b2bc1e64d15949",
+    "sections": [
+      [
+        2,
+        "4.1 Properties of Materials"
+      ],
+      [
+        8,
+        "4.2 Effect of Air and Water on Metals: Iron"
+      ],
+      [
+        11,
+        "4.3 Effect of Air and Water on Other Metals"
+      ],
+      [
+        12,
+        "4.4 Substances that Behave Differently"
+      ],
+      [
+        13,
+        "4.5 Are Non-metals Essential in Everyday Life?"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu105.pdf",
+    "title": "Changes Around Us: Physical and Chemical",
+    "sha256": "d5bfcea77a1e89edceb2a5c3617cbb6721d90223deb5eb3c7ec36a429012a86b",
+    "sections": [
+      [
+        3,
+        "5.1 A Substance May Change in Appearance but Remain the Same!"
+      ],
+      [
+        4,
+        "5.2 A Substance May Change in Appearance and Not Remain the Same!"
+      ],
+      [
+        6,
+        "5.3 Some Other Processes Involving Chemical Changes"
+      ],
+      [
+        8,
+        "5.4 Can Physical and Chemical Changes Occur in the Same Process?"
+      ],
+      [
+        10,
+        "5.5 Are Changes Permanent?"
+      ],
+      [
+        10,
+        "5.6 Are All Changes Desirable?"
+      ],
+      [
+        11,
+        "5.7 Some Slow Natural Changes"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu106.pdf",
+    "title": "Adolescence: A Stage of Growth and Change",
+    "sha256": "a91bdc2cc986ab51faf52dae5f9defe8a406b29e2f55366fe0e52edd594ed872",
+    "sections": [
+      [
+        2,
+        "6.1 Growing With Age: The Teenage Years"
+      ],
+      [
+        5,
+        "6.2 Changes that Indicate Reproductive Capability"
+      ],
+      [
+        6,
+        "6.3 Emotional and Behavioural Changes"
+      ],
+      [
+        7,
+        "6.4 Making Adolescence a Joyful Experience"
+      ],
+      [
+        12,
+        "6.5 The ‘Why’ Question for Adolescence"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu107.pdf",
+    "title": "Heat Transfer in Nature",
+    "sha256": "c5340809b551610bef0bf58965d1ff91cb3e61d528135c1801a577b1fe8543df",
+    "sections": [
+      [
+        2,
+        "7.1 Conduction of Heat"
+      ],
+      [
+        4,
+        "7.2 Convection"
+      ],
+      [
+        8,
+        "7.3 Radiation"
+      ],
+      [
+        10,
+        "7.4 Water Cycle"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu108.pdf",
+    "title": "Measurement of Time and Motion",
+    "sha256": "204892238bd67b9e2185827ee13c030079c50bc219e1a8167086b5f0b5b1042b",
+    "sections": [
+      [
+        2,
+        "8.1 Measurement of Time"
+      ],
+      [
+        8,
+        "8.2 Slow or Fast"
+      ],
+      [
+        9,
+        "8.3 Speed"
+      ],
+      [
+        12,
+        "8.4 Uniform and Non-uniform Linear Motion"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu109.pdf",
+    "title": "Life Processes in Animals",
+    "sha256": "9c8e63c21665340a87b7cce86f44f118fcd5f99a9f555bcc3925ba883ad0a0fb",
+    "sections": [
+      [
+        2,
+        "9.1 Nutrition in Animals"
+      ],
+      [
+        8,
+        "9.2 Respiration in Animals"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu110.pdf",
+    "title": "Life Processes in Plants",
+    "sha256": "dca5bd39d9a877e7a2f67ccfba9447b3c47355bd21d2b0c763e2d6c1613b78f6",
+    "sections": [
+      [
+        2,
+        "10.1 How Do Plants Grow?"
+      ],
+      [
+        4,
+        "10.2 How Do Plants Get Food for their Growth?"
+      ],
+      [
+        11,
+        "10.3 Transport in Plants"
+      ],
+      [
+        13,
+        "10.4 Do Plants Respire?"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu111.pdf",
+    "title": "Light: Shadows and Reflections",
+    "sha256": "c5f4520442e45cc96d9c1d849b34f40387cb888f95330ac13ad0ccbdcc696219",
+    "sections": [
+      [
+        2,
+        "11.1 Sources of Light"
+      ],
+      [
+        3,
+        "11.2 Does Light Travel in a Straight Line?"
+      ],
+      [
+        4,
+        "11.3 Light through Transparent, Translucent, and Opaque Materials"
+      ],
+      [
+        5,
+        "11.4 Shadow Formation"
+      ],
+      [
+        7,
+        "11.5 Reflection of Light"
+      ],
+      [
+        9,
+        "11.6 Images Formed in a Plane Mirror"
+      ],
+      [
+        10,
+        "11.7 Pinhole Camera"
+      ],
+      [
+        12,
+        "11.8 Making Some Useful Items"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu112.pdf",
+    "title": "Earth, Moon, and the Sun",
+    "sha256": "94c1900a9066a6783f4494f28aa21b0d01cce9cb952275abb5cf380c24de3260",
+    "sections": [
+      [
+        2,
+        "12.1 Rotation of the Earth"
+      ],
+      [
+        7,
+        "12.2 Revolution of the Earth"
+      ],
+      [
+        11,
+        "12.3 Eclipses"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/gepr101.pdf",
+    "title": "Learning Together",
+    "sha256": "3e8ea91a79cdde47f3da0cb4cd87e10675c28f3d901f740f0aa8384c0b9656c0",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        3,
+        "Let us discuss"
+      ],
+      [
+        8,
+        "Let us learn"
+      ],
+      [
+        12,
+        "Let us listen"
+      ],
+      [
+        13,
+        "Let us speak"
+      ],
+      [
+        14,
+        "Let us write"
+      ],
+      [
+        14,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/gepr103.pdf",
+    "title": "Dreams and Discoveries",
+    "sha256": "173f4029ef9b911a0ba3114e35a0cb8e969da079102c3c376dc2a66b40945a78",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        4,
+        "Let us discuss"
+      ],
+      [
+        11,
+        "Let us learn"
+      ],
+      [
+        15,
+        "Let us listen"
+      ],
+      [
+        15,
+        "Let us speak"
+      ],
+      [
+        16,
+        "Let us write"
+      ],
+      [
+        17,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/gepr104.pdf",
+    "title": "Travel and Adventure",
+    "sha256": "510a25e15c35222fb3840d9b9579d80316ef7a716cb9ecfeb2308bf762816d5a",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        6,
+        "Let us discuss"
+      ],
+      [
+        13,
+        "Let us learn"
+      ],
+      [
+        15,
+        "Let us listen"
+      ],
+      [
+        16,
+        "Let us speak"
+      ],
+      [
+        17,
+        "Let us write"
+      ],
+      [
+        18,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 7,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/gepr105.pdf",
+    "title": "Bravehearts",
+    "sha256": "000f001705207ccc74b987dfe157d4b539a134e5ffc29032296441d6f36d86a0",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        9,
+        "Let us discuss"
+      ],
+      [
+        16,
+        "Let us learn"
+      ],
+      [
+        18,
+        "Let us listen"
+      ],
+      [
+        19,
+        "Let us speak"
+      ],
+      [
+        20,
+        "Let us write"
+      ],
+      [
+        20,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu101.pdf",
+    "title": "Exploring the Investigative World of Science",
+    "sha256": "6880453a226ff6d8a9d690583ec20986444521fa9885e29d481965340158a978",
+    "sections": []
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu102.pdf",
+    "title": "The Invisible Living World: Beyond Our Naked Eye",
+    "sha256": "44e418ea2de5db0c1ff2f17ad2569f1a6152e68d1dd939964dc403280c17148d",
+    "sections": [
+      [
+        3,
+        "2.1 What Is a Cell?"
+      ],
+      [
+        6,
+        "2.1.1 Variation in shape and structure of cells"
+      ],
+      [
+        7,
+        "2.2 What Are the Levels of Organisation in the Body of a Living Organism?"
+      ],
+      [
+        8,
+        "2.3 What Are Microorganisms?"
+      ],
+      [
+        11,
+        "2.4 How Are We Connected to Microbes?"
+      ],
+      [
+        11,
+        "2.4.1 Key players in cleaning the environment"
+      ],
+      [
+        13,
+        "2.4.2 Microorganisms and food"
+      ],
+      [
+        15,
+        "2.4.3 Amazing microalgae: tiny helpers in water"
+      ],
+      [
+        16,
+        "2.5 Why Is Cell Considered to Be a Basic Unit of Life?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu103.pdf",
+    "title": "Health: The Ultimate Treasure",
+    "sha256": "49a37e79e8ba271ecfad48cd6b3303d34bb33cc66c76b2359d2b1554f3e6087c",
+    "sections": [
+      [
+        2,
+        "3.1 Health: Is It More Than Not Falling Sick?"
+      ],
+      [
+        2,
+        "3.2 How Can We Stay Healthy?"
+      ],
+      [
+        3,
+        "3.2.1 Maintain a healthy lifestyle"
+      ],
+      [
+        4,
+        "3.2.2 Keep the environment clean"
+      ],
+      [
+        4,
+        "3.3 How Do We Know That We Are Unwell?"
+      ],
+      [
+        5,
+        "3.4 Diseases: What Are the Causes and Types?"
+      ],
+      [
+        5,
+        "3.4.1 How are communicable diseases caused and spread?"
+      ],
+      [
+        8,
+        "3.4.2 How are non-communicable diseases caused?"
+      ],
+      [
+        10,
+        "3.5 How to Prevent and Control Diseases?"
+      ],
+      [
+        12,
+        "3.5.1 Treatment of diseases"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu104.pdf",
+    "title": "Electricity: Magnetic and Heating Effects",
+    "sha256": "ce743fd7c7b46b8cb5bddd311a1ceec0f77ded78a7f30e99876ca560a7d7f6d2",
+    "sections": [
+      [
+        2,
+        "4.1 Does an Electric Current Have a Magnetic Effect?"
+      ],
+      [
+        4,
+        "4.1.1 Electromagnets"
+      ],
+      [
+        7,
+        "4.2 Does a Current Carrying Wire Get Hot?"
+      ],
+      [
+        10,
+        "4.3 How Does a Battery Generate Electricity?"
+      ],
+      [
+        10,
+        "4.3.1 Voltaic cell"
+      ],
+      [
+        12,
+        "4.3.2 Dry cells"
+      ],
+      [
+        12,
+        "4.3.3 Rechargeable batteries"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu105.pdf",
+    "title": "Exploring Forces",
+    "sha256": "e9e58080c80e1f6a4b2887ffd8433df875cf18f390d53f26eb8a996b205a8da8",
+    "sections": [
+      [
+        2,
+        "5.1 What Is a Force?"
+      ],
+      [
+        3,
+        "5.2 What Can a Force Do to the Objects on Which It Is Applied?"
+      ],
+      [
+        4,
+        "5.3 Are Forces an Interaction Between Two or More Objects?"
+      ],
+      [
+        5,
+        "5.4 What Are the Different Types of Forces?"
+      ],
+      [
+        5,
+        "5.4.1 Contact forces"
+      ],
+      [
+        8,
+        "5.4.2 Non-contact forces"
+      ],
+      [
+        11,
+        "5.5 Weight and Its Measurement"
+      ],
+      [
+        15,
+        "5.6 Floating and Sinking"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu106.pdf",
+    "title": "Pressure, Winds, Storms, and Cyclones",
+    "sha256": "412b6dd3d2431ad61f85f1f8f1fd3d43d6f617d2ea2e2e2373e792c8d4355383",
+    "sections": [
+      [
+        2,
+        "6.1 Pressure"
+      ],
+      [
+        6,
+        "6.2 Pressure Exerted by Air"
+      ],
+      [
+        8,
+        "6.3 Formation of Wind"
+      ],
+      [
+        10,
+        "6.4 High-Speed Winds Result in Lowering of Air Pressure"
+      ],
+      [
+        11,
+        "6.5 Storms, Thunderstorms, and Lightning"
+      ],
+      [
+        13,
+        "6.6 Cyclone"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu107.pdf",
+    "title": "Particulate Nature of Matter",
+    "sha256": "36e2285f24c68257565ce80269985747ec4d6274222f2b3a33638f4cdfe92de1",
+    "sections": [
+      [
+        2,
+        "7.1 What Is Matter Composed of?"
+      ],
+      [
+        4,
+        "7.2 What Decides Different States of Matter?"
+      ],
+      [
+        5,
+        "7.2.1 Solid state"
+      ],
+      [
+        7,
+        "7.2.2 Liquid state"
+      ],
+      [
+        8,
+        "7.2.3 Gaseous state"
+      ],
+      [
+        10,
+        "7.3 How Does the Interparticle Spacing Differ in the Three States of Matter?"
+      ],
+      [
+        12,
+        "7.4 How Particles Move in Different States of Matter?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu108.pdf",
+    "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "sha256": "275edc2c38f72c75862de365a614e59ecc7477434b9075c1796e52a2875a1011",
+    "sections": [
+      [
+        2,
+        "8.1 What Are Mixtures?"
+      ],
+      [
+        3,
+        "8.1.1 Is air a mixture?"
+      ],
+      [
+        5,
+        "8.1.2 Types of mixtures"
+      ],
+      [
+        5,
+        "8.2 What Are Pure Substances?"
+      ],
+      [
+        6,
+        "8.3 What Are the Types of Pure Substances?"
+      ],
+      [
+        8,
+        "8.3.1 Elements"
+      ],
+      [
+        9,
+        "8.3.2 Compounds"
+      ],
+      [
+        13,
+        "8.4 How Do We Use Elements, Compounds, and Mixtures?"
+      ],
+      [
+        14,
+        "8.5 What Are Minerals?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu109.pdf",
+    "title": "The Amazing World of Solutes, Solvents, and Solutions",
+    "sha256": "70bedff48c0bf93db66fd37148ead74ee46a0aab4879b14f02857950011eacc7",
+    "sections": [
+      [
+        2,
+        "9.1 What Are Solute, Solvent, and Solution?"
+      ],
+      [
+        3,
+        "9.2 How Much Solute Can a Fixed Amount of Solvent Dissolve?"
+      ],
+      [
+        4,
+        "9.2.1 How does temperature affect the solubility of a solute?"
+      ],
+      [
+        6,
+        "9.3 Solubility of Gases"
+      ],
+      [
+        7,
+        "9.4 Why Do Objects Float or Sink in Water?"
+      ],
+      [
+        7,
+        "9.5 What Is Density?"
+      ],
+      [
+        8,
+        "9.5.1 Determination of density"
+      ],
+      [
+        14,
+        "9.5.2 Effect of temperature on density"
+      ],
+      [
+        15,
+        "9.5.3 Effect of pressure on density"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu110.pdf",
+    "title": "Light: Mirrors and Lenses",
+    "sha256": "41be07dc5b17b6dfa3d9dd75a65a3a9fdc464dd685f658dd202c6f5ccdc8f73f",
+    "sections": [
+      [
+        2,
+        "10.1 What Are Spherical Mirrors?"
+      ],
+      [
+        4,
+        "10.2 What Are the Characteristics of Images Formed by Spherical Mirrors?"
+      ],
+      [
+        6,
+        "10.3 What Are the Laws of Reflection?"
+      ],
+      [
+        11,
+        "10.4 What Is a Lens?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu111.pdf",
+    "title": "Keeping Time with the Skies",
+    "sha256": "35f46ca4aeb55d895f35803400363efb360454ae006347395b51f08da9cc71eb",
+    "sections": [
+      [
+        2,
+        "11.1 How Does the Moon’s Appearance Change and Why?"
+      ],
+      [
+        3,
+        "11.1.1 Phases of the Moon"
+      ],
+      [
+        4,
+        "11.1.2 Locating the Moon"
+      ],
+      [
+        5,
+        "11.1.3 Making sense of our observations"
+      ],
+      [
+        9,
+        "11.2 How Did Calendars Come into Existence?"
+      ],
+      [
+        10,
+        "11.2.1 Lunar calendars"
+      ],
+      [
+        11,
+        "11.2.2 Solar calendars"
+      ],
+      [
+        12,
+        "11.2.3 Luni-solar calendars"
+      ],
+      [
+        13,
+        "11.2.4 The Indian National Calendar"
+      ],
+      [
+        14,
+        "11.3 Are Festivals Related to Astronomical Phenomena?"
+      ],
+      [
+        16,
+        "11.4 Why Do We Launch Artificial Satellites in Space?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu112.pdf",
+    "title": "How Nature Works in Harmony",
+    "sha256": "f9d70cc4401b86b28c3d3c2b6c7296636110c28654af4aa318c5f98eb48a3269",
+    "sections": [
+      [
+        2,
+        "12.1 How Do We Experience and Interpret Our Surroundings?"
+      ],
+      [
+        4,
+        "12.2 Who All Live Together in Nature?"
+      ],
+      [
+        5,
+        "12.3 Does Every Organism in a Community Matter?"
+      ],
+      [
+        6,
+        "12.4 What Are the Different Types of Interactions Among Organisms and their Surroundings?"
+      ],
+      [
+        9,
+        "12.5 Who Eats Whom?"
+      ],
+      [
+        11,
+        "12.6 What Happens to Waste in Nature?"
+      ],
+      [
+        12,
+        "12.7 How Does One Change Lead to Another?"
+      ],
+      [
+        13,
+        "12.8 How Do Interactions Maintain Balance in Ecosystems?"
+      ],
+      [
+        14,
+        "12.9 What Are the Benefits of an Ecosystem?"
+      ],
+      [
+        16,
+        "12.9.1 Human-made ecosystems"
+      ],
+      [
+        16,
+        "12.9.2 How do healthy ecosystems serve our farms?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu113.pdf",
+    "title": "Our Home: Earth, a Unique Life Sustaining Planet",
+    "sha256": "cb06970aeefb4618d3fdd7fb6a1108c06d137f24d563410fdb9d08c5503a9a23",
+    "sections": [
+      [
+        2,
+        "13.1 Why Is Earth a Unique Planet?"
+      ],
+      [
+        3,
+        "13.2 What Do the Planets of Our Solar System Look Like?"
+      ],
+      [
+        5,
+        "13.3 What Makes the Earth Suitable for Life to Exist?"
+      ],
+      [
+        5,
+        "13.3.1 Position of the Earth"
+      ],
+      [
+        6,
+        "13.3.2 Size of the Earth"
+      ],
+      [
+        8,
+        "13.3.3 Magnetic field of the Earth"
+      ],
+      [
+        8,
+        "13.4 What Allows Life to Be Sustained on Earth?"
+      ],
+      [
+        8,
+        "13.4.1 Air, water, and sunlight"
+      ],
+      [
+        9,
+        "13.4.2 Soil, rocks, and minerals"
+      ],
+      [
+        10,
+        "13.4.3 Plants, animals, and microorganisms"
+      ],
+      [
+        10,
+        "13.4.4 The importance of balance"
+      ],
+      [
+        10,
+        "13.5 What Keeps Life from Disappearing?"
+      ],
+      [
+        11,
+        "13.5.1 Asexual reproduction"
+      ],
+      [
+        12,
+        "13.5.2 Sexual reproduction"
+      ],
+      [
+        14,
+        "13.6 What Are the Threats to Life on Earth?"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/hepr101.pdf",
+    "title": "Wit and Wisdom",
+    "sha256": "5075bd97c3015e9c6d83dffdcbea28fd48149ceb1ae345b5e8c1e961ab92fef7",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        7,
+        "Let us discuss"
+      ],
+      [
+        9,
+        "Let us learn"
+      ],
+      [
+        12,
+        "Let us listen"
+      ],
+      [
+        13,
+        "Let us speak"
+      ],
+      [
+        15,
+        "Let us write"
+      ],
+      [
+        16,
+        "Let us explore"
+      ]
+    ]
+  },
+  {
+    "grade": 8,
+    "subject": "English",
+    "url": "https://ncert.nic.in/textbook/pdf/hepr102.pdf",
+    "title": "Values and Dispositions",
+    "sha256": "2e5ec55b2d8d317c0921309e1f16e1975c012c4d288bcc7fa1aeba42a34c3874",
+    "sections": [
+      [
+        2,
+        "Let us read"
+      ],
+      [
+        11,
+        "Let us discuss"
+      ],
+      [
+        14,
+        "Let us learn"
+      ],
+      [
+        18,
+        "Let us listen"
+      ],
+      [
+        18,
+        "Let us speak"
+      ],
+      [
+        19,
+        "Let us write"
+      ],
+      [
+        20,
+        "Let us explore"
+      ]
+    ]
+  }
+]

@@ -4,6 +4,8 @@
   "description": "",
   "scripts": {
     "dev": "vite",
+    "library:seed": "node local-library/seed.mjs",
+    "library:local": "node local-library/studio.mjs",
     "workbook:test": "node --test workbook/model.test.js && node workbook/browser.mjs",
     "diagrams:test": "node diagram-studio/test.mjs",
     "maps:test": "node --test mind-mapping/graph.test.js",

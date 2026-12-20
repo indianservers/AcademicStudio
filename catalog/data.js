@@ -27,8 +27,8 @@ const schoolMappings = baseMappings.map(m=>{
   const chapters = named || (m.group === "Languages" ? languageUnits(m) : skillUnits(m));
   if (!chapters.length) return m;
   const previous = chapters.every(ch => ch.name.startsWith("2025–26") && ch.sourceUrl);
-  return {...m,...(previous ? {year:"2025–26",url:chapters[0].sourceUrl.split("#")[0]} : {}),units: [...chapters.map(({name,topicDetails,sourceUrl,page})=>({
-    name,topicDetails,sourceUrl:sourceUrl||m.url,...(page ? {page} : {}),topics:topicDetails.map(t=>registerTopic(t.title))
+  return {...m,...(previous ? {year:"2025–26",url:chapters[0].sourceUrl.split("#")[0]} : {}),units: [...chapters.map(({name,topicDetails,sourceUrl,page,sections})=>({
+    name,topicDetails,sourceUrl:sourceUrl||m.url,...(page ? {page} : {}),...(sections?.length ? {sections} : {}),topics:topicDetails.map(t=>registerTopic(t.title))
   })),...(named?[]:m.units)]};
 });
 const masters = new Map(subjects.map(s=>[s.id,s]));
@@ -48,6 +48,7 @@ export function mappedChapters(units = [], reference = "") {
     const url = unit.sourceUrl || reference;
     return {
       ...(unit.topicDetails ? {topicDetails:structuredClone(unit.topicDetails)} : {}),
+      ...(unit.sections ? {sections:structuredClone(unit.sections)} : {}),
       ...(url ? {sourceUrl: unit.page ? url.split("#")[0] + "#page=" + unit.page : url} : {}),
       name: unit.name, topics: topics.join(", "), periods: 0, actual: 0, done: 0, date: "", outcome: ""
     };

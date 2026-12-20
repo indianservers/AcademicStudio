@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
+import drafts from "./jntuh-draft.json" with { type: "json" };
+import textbookChapters from "./ncert-chapters.json" with { type: "json" };
 import {
   validate,
   collections,
@@ -9,6 +11,94 @@ import {
   courseContext,
   mappedChapters,
 } from "./data.js";
+test("revised JNTUK ECE sheets preserve the original structure and the three lab parts", () => {
+  const ece = collections.courses.filter(c => c.source === "rev7k31");
+  for (const [title, page] of [["Management Science",148],["Constitution of India",183],["Digital Signal and Image Processing Lab",182]]) {
+    const c = ece.find(row => row.title === title);
+    assert.equal(c.structureSource, "kece");
+    assert.equal(c.detail, page);
+    assert.equal(c.semester, 7);
+    assert.ok(c.units.every(u => u.topicDetails[0].concepts.length));
+  }
+  const lab = ece.find(c => c.detail === 182);
+  assert.deepEqual(["A","B","C"].map(part => lab.units.filter(u => u.name.startsWith("Part "+part)).length), [7,5,10]);
+});
+test("Periyar foundation and elective subjects resolve to the correct five-unit tables", () => {
+  for (const [title, page, count] of [["Problem Solving Techniques",24,1],["Digital Logic Fundamentals",186,4],["Nano Technology",188,4],["Tamil",null,4]]) {
+    const rows = collections.courses.filter(c => c.university === "Periyar University" && c.title === title);
+    assert.equal(rows.length,count);
+    for (const c of rows) {
+      assert.equal(c.units.length,5);
+      assert.equal(c.detail,page ?? [4,8,12,14][c.semester-1]);
+    }
+  }
+});
+test("AP social science includes economics and the scanned ninth class second semester", () => {
+  for (const [key, pages] of [
+    ["8-economics",[328,226,264]],["9-history",[68,112,76,132,172]],
+    ["9-political-science",[164,198,230,216,252]],["9-economics",[278,308,290,316]]
+  ]) {
+    const { units } = collections.schoolMappings.find(m => m.id === "ap-"+key);
+    assert.deepEqual(units.map(u => u.page),pages);
+    assert.notEqual(units[0].sourceUrl,units.at(-1).sourceUrl);
+    assert.ok(units.every(u => u.sourceSha256?.length === 64 && u.topicDetails[0].concepts.length));
+  }
+});
+test("project regulations preserve the programme table and separate assessment from taught units", () => {
+  for (const c of collections.courses.filter(c => /^(hreg2|kreg2)/.test(c.source))) {
+    assert.match(c.scope, /^(Project|Assessment) requirements$/);
+    assert.ok(c.structureSource && c.structurePage > 0 && c.units.length);
+    assert.ok(c.units.every(u => u.name.startsWith("Requirement") && u.topicDetails[0].concepts.length));
+  }
+  const lab = collections.courses.find(c => c.source === "kaids" && c.detailTitle);
+  assert.equal(lab.units.length, 16);
+  assert.equal(lab.units.at(-1).page, 67);
+});
+test("Periyar common papers retain the BSc reference and semester eligibility", () => {
+  const papers = collections.courses.filter(c => ["per61","per63","per65"].includes(c.source));
+  assert.ok(papers.length > 0);
+  for (const c of papers) {
+    assert.equal(c.structureSource, "syllabus-periyar");
+    assert.equal(c.units.length, 5);
+    if (c.source === "per63") assert.equal(c.semester % 2, c.code === "23USTAT04" ? 1 : 0);
+  }
+});
+test("school links open the actual chapter and the correct semester book", () => {
+  const maths = collections.schoolMappings.find(m => m.id === "ap-7-mathematics");
+  assert.deepEqual(maths.units.slice(6,9).map(u => u.page), [362,10,64]);
+  assert.notEqual(maths.units[6].sourceUrl, maths.units[7].sourceUrl);
+  for (const row of textbookChapters) {
+    const m = collections.schoolMappings.find(m => m.board === "CBSE" && +m.grade === row.grade && m.title === row.subject);
+    const chapter = m.units.find(u => u.name === row.title);
+    assert.equal(chapter.sourceUrl, row.url);
+    assert.match(row.sha256, /^[a-f0-9]{64}$/);
+    assert.deepEqual(chapter.sections || [], row.sections);
+  }
+});
+test("university mappings distinguish syllabus sections from unpublished units", () => {
+  const rows = new Map(collections.courses.map(c => [c.id, c]));
+  for (const c of rows.values()) {
+    if (!c.units?.length) continue;
+    assert.ok(!c.units.every(u => /^(Syllabus concepts|Practical concepts|Syllabus · page)/.test(u.name)), c.id);
+  }
+  assert.equal(new Set(drafts.map(d => d.id)).size, drafts.length);
+  for (const d of drafts) {
+    const c = rows.get(d.id);
+    assert.deepEqual([c.university, c.regulation, c.branch, c.title], ["JNTUH", "R25", d.branch, d.title]);
+    assert.ok(!c.units?.length, d.id);
+    assert.match(d.url, /^https:\/\/jntuh\.ac\.in\/uploads\/bulletins\/.*draft.*\.pdf$/i);
+    assert.match(d.sha256, /^[a-f0-9]{64}$/);
+    assert.ok(d.units.length && d.units.every(u => u.title && u.page > 0));
+  }
+});
+test("AI and predictive analytics reference the R22 AI&DS unit pages", () => {
+  for (const [title, page] of [["Fundamentals of AI", 98], ["Introduction to Predictive Analytics", 106]]) {
+    const course = collections.courses.find(c => c.source === "h125" && c.title === title);
+    assert.equal(course.units.length, 5);
+    assert.equal(course.units[0].page, page);
+    assert.ok(course.units.every(u => u.topicDetails?.[0].title));
+  }
+});
 test("subject mappings cover each semester in the selected programme structures", () => {
   for (const [source, count] of [["ac",8],["ae",8],["annaa",8],["oub",6]]) {
     const rows=collections.courses.filter(c=>c.source==="syllabus-"+source);

@@ -1,5 +1,6 @@
-import { loadClass10 } from "./class10-library.js";
+import { loadCurriculumLibrary } from "./curriculum-library.js";
 import { aimerPanel } from "./catalog/aimer-ui.js";
+import { bindStudy } from "./self-study.js";
 import { buildPack, scopeFor, types } from "./materials.js";
 import "./teacher.css";
 import {planContext,loadOptions,makePages} from "./lesson-document.js";
@@ -128,13 +129,25 @@ export async function bindTeacher(
     root.querySelector(".readySearch input")?.focus());
   if (!ch) {
     status.textContent = "No chapters are mapped to this subject yet.";
+    if (c.authority === "JNTUH" && c.regulation === "R25" && c.mappingId) {
+      const draft = await import("./catalog/jntuh-draft.json").catch(()=>null);
+      const match = draft?.default.find(row=>row.id===c.mappingId);
+      if (match && grid?.isConnected) {
+        status.textContent = "The final syllabus is pending. JNTUH has published a draft for this subject.";
+        grid.innerHTML = `<details class="cxRecord" style="grid-column:1/-1">
+          <summary>Review JNTUH draft · ${h(match.title)}</summary>
+          <p>For reference only. Units and semester placements may change.</p>
+          ${match.units.map(unit=>`<p><a href="${h(match.url)}#page=${unit.page}" target="_blank" rel="noopener noreferrer">${h(unit.name)} · ${h(unit.title)} ↗</a><br>${h(unit.concepts.join(" · "))}</p>`).join("")}
+        </details>`;
+      }
+    }
     return;
   }
   const target = state.whole ? null : current;
   const scope = scopeFor(c, path, ch, target);
   let catalogue;
   try {
-    catalogue = await loadClass10(c);
+    catalogue = await loadCurriculumLibrary(c);
   } catch {
     if (status.isConnected) status.textContent = "Could not load the subject resources. Reload to retry.";
     return;
@@ -154,6 +167,7 @@ export async function bindTeacher(
   const label = (i) =>
     types[i][0] + " · " + (i === 13 ? ch.name : target?.title || ch.name);
   const body = (i) => drafts[i] ?? records[i]?.body ?? pack[i];
+  bindStudy(root,state,catalogue,body,h,render);
   const lesson = () => ({
     ...planContext({c,ch,items,target,path,cloud,published:records[0]}),
     preparedPlan: shared?.[0]
@@ -167,7 +181,7 @@ export async function bindTeacher(
       ? "Editorial draft"
       : records[i]
         ? "Published · v" + records[i].version
-        : shared ? catalogue.label(ch)
+        : shared ? catalogue.label(ch, target)
         : !pack[i]
           ? "Awaiting content"
           : (target ? [target] : items).every((t) => t.sample)
@@ -191,6 +205,7 @@ export async function bindTeacher(
           : groups[filter];
       grid.innerHTML =
         list
+          .filter(i=>!import.meta.env.LOCAL_STUDIO||records[i])
           .filter((i) =>
             [
               ...types[i],
@@ -221,7 +236,7 @@ export async function bindTeacher(
               icon,
             }),
           )
-          .join("") || "<p>No matching resources for this selection.</p>";
+          .join("") || (import.meta.env.LOCAL_STUDIO ? "<p>No approved MySQL resources match this selection.</p>" : "<p>No matching resources for this selection.</p>");
       paint();
       return;
     }
@@ -244,7 +259,16 @@ export async function bindTeacher(
     paint();
   }
   draw();
-  if (cloud.user) {
+  if (import.meta.env.LOCAL_STUDIO && !review) {
+    const {localApproved}=await import("./local-library/client.js");
+    try {
+      [records]=await localApproved([scope]);
+      loaded=true;
+      if(grid.isConnected) draw();
+    } catch {
+      status.textContent="Could not load local MySQL resources.";
+    }
+  } else if (cloud.user) {
     status.textContent = "Checking the shared library…";
     service()
       .then((s) =>
@@ -272,6 +296,7 @@ export async function bindTeacher(
   });
   search.oninput = draw;
   root.querySelector("[data-whole]")?.addEventListener("click", () => {
+    state.study = undefined;
     state.whole = !state.whole;
     render();
   });

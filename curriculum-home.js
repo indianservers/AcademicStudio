@@ -1,3 +1,4 @@
+import {restoreSelection} from "./navigation.js";
 import { curriculumUpdate, catalogueTopics } from "./catalog/explorer-directory.js";
 import { buildGraph } from "./brain/graph.js";
 import "./curriculum-home.css";
@@ -196,6 +197,7 @@ export function curriculum({ db, c, cloud, seg, topics, esc: h, icon, btn }) {
       };
     }),
   }));
+  restoreSelection(state,entries);
   if (!entries[state.chapter]) state.chapter = 0;
   const { ch, items = [] } = entries[state.chapter] || {};
   if (!items[state.topic]) state.topic = 0;
@@ -319,7 +321,7 @@ export function curriculum({ db, c, cloud, seg, topics, esc: h, icon, btn }) {
           .join("")}`;
     }
   }
-  const menu = `<button type="button" data-action="menu" aria-label="Toggle navigation">${icon("PanelLeft")}</button>`;
+  const menu = `<button type="button" data-action="menu" aria-label="Toggle navigation">${icon("PanelLeft")}</button><button type="button" data-action="sharePage" title="Copy page link" aria-label="Copy page link">${icon("Link")}</button>`;
   state.library={ch,items,current,path,entries}
   if(workspace.mode!=="admin"){
     if(workspace.mode==="teacher" && !workspace.allResources)
@@ -329,7 +331,9 @@ export function curriculum({ db, c, cloud, seg, topics, esc: h, icon, btn }) {
     const caption = ch?.name.startsWith("Syllabus skills ·") ? "Language skills only · Prescribed texts pending"
       : /^Part [AB] ·/.test(ch?.name) ? "Selected vocational skills"
       : source.includes("//ncert.") || source.includes("//cbseacademic.") ? "Suggested learning paths" : "Syllabus sections";
-    const guide = source && notes.length ? `<details class="cxRecord"><summary>Study guide · Subtopics and concepts</summary>
+    const sections = source.startsWith("https://ncert.nic.in/") ? ch.sections : null;
+    const guide = source && (notes.length || sections?.length) ? `<details class="cxRecord"><summary>Study guide · Subtopics and concepts</summary>
+      ${sections?.length ? `<h3>NCERT chapter sections</h3><ul>${sections.map(([page,label])=>`<li><a target="_blank" rel="noopener noreferrer" href="${h(source.split("#")[0])}#page=${Number(page)}">${h(label)} · p. ${Number(page)}</a></li>`).join("")}</ul>`:""}
       ${notes.map(t=>{
         const sub=t.detail.subtopics?.filter(label=>label!==t.title) || [];
         return `<p><strong>${h(t.title)}</strong>${sub.length?" · "+h(sub.join(" · ")):""}<br>Key concepts · ${h(t.concepts.join(" · "))}</p>`
@@ -394,7 +398,7 @@ export function bindCurriculum(root, { course, pick, render, generate, mind,...h
     root
       .querySelector(".cxTabs [aria-pressed=true]")
       ?.scrollIntoView({ block: "nearest", inline: "nearest" });
-    if (matchMedia("(max-width:720px)").matches && tab !== 0)
+    if (matchMedia("(max-width:720px)").matches && (tab !== 0 || workspace.mode === "teacher"))
       root.querySelector(".cxWork").scrollIntoView();
     else window.scrollTo(0, 0);
   }
@@ -407,7 +411,7 @@ export function bindCurriculum(root, { course, pick, render, generate, mind,...h
           el.parentElement.open = false;
           return;
         }
-        Object.assign(state, { chapter: i, topic: 0, folded: false,whole:true });
+        Object.assign(state, { chapter: i, topic: 0, folded: false,whole:true,study:undefined });
         show(0);
       }),
   );

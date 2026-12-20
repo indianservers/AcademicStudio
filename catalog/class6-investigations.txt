@@ -1,0 +1,22 @@
+fegp101|Draw square arrays of 1, 4, 9 and 16 dots.|What border must be added for the next square?|A row of five and four more along the side add nine dots to make 25.
+fegp102|Mark a quarter-turn on a paper clock.|How many 30° steps fit inside it?|A quarter-turn is 90°, so three steps fit.
+fegp103|Write the two-digit palindromes in order.|Which number divides all of them?|11 divides every entry because each is eleven times its repeated digit.
+fegp104|Draw bars for 8, 12 and 20 books at two books per square.|How many more squares does the last bar use than the first?|10 − 4 = 6 squares, representing 12 books.
+fegp105|Make rectangular arrays of 24 counters.|How many distinct pairs of dimensions exist, ignoring rotation?|Four pairs, 1 × 24, 2 × 12, 3 × 8 and 4 × 6.
+fegp106|Sketch rectangles 8 by 3 and 6 by 4 on a centimetre grid.|Which uses less border for the same area?|Both cover 24 cm². The 6 by 4 rectangle uses 20 cm instead of 22 cm.
+fegp107|Fold two equal strips into fourths and eighths.|Which eighth mark aligns with three quarters?|Six eighths coincide with three quarters because each quarter spans two eighths.
+fegp108|Mark two centres 4 cm apart and draw circles of radius 3 cm around each.|How many points are exactly 3 cm from both centres?|Two intersection points, one on each side of the line joining the centres.
+fegp109|Trace a square and try folding through opposite corners and side midpoints.|How many reflection axes work?|Two diagonals and two midpoint lines give four axes.
+fegp110|Plot −6 and 2 on a line.|Find their midpoint by counting intervals.|Eight intervals separate them. Four right from −6 gives −2.
+fecu101|Compare two toy cars rolling down a ramp.|How would you isolate the effect of ramp height?|Use the same car for both heights, keeping surface and release method constant. Repeat each run.
+fecu102|Make a leaf chart using length and vein pattern.|Can two leaves share a vein group but differ in length?|Yes. Vein arrangement and size are separate features.
+fecu103|Sketch two lunches, rice alone and rice with dal and vegetables.|Which includes more types of nutrients and why?|The second adds protein from pulses and fibre and micronutrients from vegetables.
+fecu104|Sketch two bar magnets with N facing S and then N facing N.|Where should the arrows point?|Towards each other for unlike poles and away for like poles.
+fecu105|Mark a paper strip from 3.1 cm to 8.7 cm on a ruler.|Compare the strip with a 6 cm line.|The strip is 5.6 cm, so it is shorter by 0.4 cm.
+fecu106|Draw a sorting grid for transparent and opaque objects, each hard or soft.|Where do a clear glass marble and a cotton pillow belong?|The marble is hard and transparent. The pillow is soft and opaque.
+fecu107|Draw a scale from 30°C to 35°C with 25 equal intervals.|Read the eighth interval above 30°C.|Each interval is 0.2°C. Eight give 1.6°C so the reading is 31.6°C.
+fecu108|Sketch a puddle shrinking and droplets forming on a cool window.|Label each change of state.|The puddle loses liquid by evaporation. Vapour becomes liquid on the window by condensation.
+fecu109|Plan a separation flow chart for gravel, sand and water.|Which two methods recover the solids separately?|Sieve out the gravel with a coarse mesh then filter the remaining sand from water.
+fecu110|Draw the butterfly life cycle as a ring.|Why use a ring rather than a line ending at the adult?|Adults produce eggs and the stages repeat in the next generation.
+fecu111|Chart a tap losing two cups of water per hour.|Estimate the loss over a six-hour school day.|At a constant rate it loses 2 × 6 = 12 cups.
+fecu112|Sketch the Sun, Earth and Moon with arrows for light reaching an observer from the Moon.|Where does the light originate?|Sunlight reaches the Moon and reflects towards Earth.

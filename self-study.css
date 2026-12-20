@@ -1,0 +1,208 @@
+.selfStudy {
+  margin: 18px 0;
+  color: #171942;
+  overflow-wrap: anywhere;
+}
+.selfStudy h3 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+.studyModes,
+.studyTiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.selfStudy .studyModes button,
+.studyTiles > div,
+.studyMap details {
+  --tone: #3b43bb;
+  --wash: #eff0ff;
+  background: var(--wash);
+  color: var(--tone);
+  border: 1px solid color-mix(in srgb, var(--tone) 22%, white);
+  border-radius: 12px;
+}
+.selfStudy :is(.studyModes, .studyTiles, .studyMap) > :nth-child(4n + 2),
+.studyMap details:nth-child(4n + 2) {
+  --tone: #006d61;
+  --wash: #e3f8f3;
+}
+.selfStudy :is(.studyModes, .studyTiles) > :nth-child(4n + 3),
+.studyMap details:nth-child(4n + 3) {
+  --tone: #7336a4;
+  --wash: #f6ecff;
+}
+.selfStudy :is(.studyModes, .studyTiles) > :nth-child(4n + 4),
+.studyMap details:nth-child(4n + 4) {
+  --tone: #97430e;
+  --wash: #fff2df;
+}
+.selfStudy .studyModes button {
+  padding: 15px 6px;
+  justify-content: center;
+  font-weight: 700;
+  gap: 8px;
+  font-size: 15px;
+}
+.selfStudy .studyModes button:is(:hover, [aria-expanded="true"]) {
+  background: var(--tone);
+  color: white;
+}
+.studyModes svg {
+  width: 21px;
+  height: 21px;
+}
+#studyView {
+  margin: 12px 0;
+  padding: 16px;
+  border: 1px solid #d9dcf0;
+  border-radius: 14px;
+  background: white;
+}
+.studyHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.studyTiles {
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+}
+.studyTiles > div,
+.studyMap details,
+.studyRead details {
+  padding: 16px;
+}
+.studyTiles b {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--tone);
+  color: white;
+  width: 36px;
+  height: 36px;
+}
+.selfStudy h4 {
+  font-size: 19px;
+  margin: 12px 0 6px;
+  color: inherit;
+}
+.selfStudy p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #252948;
+  margin: 8px 0;
+  white-space: pre-line;
+  max-width: 75ch;
+}
+.studyTerms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.studyTerms span {
+  background: white;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.selfStudy button[data-topic] {
+  color: inherit;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 8px 0 0;
+  margin-top: 4px;
+}
+.selfStudy summary {
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.selfStudy details[open] summary {
+  margin-bottom: 10px;
+}
+.studyMap > strong {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #232457;
+  color: white;
+}
+.studyMap > div {
+  margin-left: 20px;
+  padding: 12px 0 0 24px;
+  border-left: 2px solid #c5c8e6;
+}
+.studyMap details {
+  position: relative;
+  margin-bottom: 10px;
+}
+.studyMap details:before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 24px;
+  width: 25px;
+  border-top: 2px solid #c5c8e6;
+}
+.studyRead details {
+  border-top: 1px solid #e2e5f4;
+}
+.studyExample,
+.studyRecall {
+  padding: 16px;
+  background: #edf7ff;
+  border-radius: 12px;
+}
+.studyRecall {
+  text-align: center;
+}
+.studyRecall p {
+  margin: 12px auto;
+}
+.studyRecall button {
+  margin: 14px 3px 0;
+}
+@container (max-width:720px) {
+  .studyModes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .selfStudy .studyModes button {
+    font-size: 14px;
+    gap: 5px;
+  }
+  #studyView {
+    padding: 10px;
+  }
+}
+@container (max-width:340px) {
+  .selfStudy .studyModes button {
+    flex-direction: column;
+  }
+}
+.studyFactors {
+  margin: 10px 0;
+  padding: 12px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.9;
+}
+.studyFactors b {
+  display: inline-block;
+  min-width: 24px;
+  border-radius: 5px;
+  background: var(--tone);
+  color: white;
+  line-height: 1.5;
+}
+.studyFactors strong {
+  font-size: 14px;
+}

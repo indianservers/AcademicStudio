@@ -90,9 +90,11 @@ import {
   validateQuestion,
 } from "./curriculum.js";
 
-import { LayoutGrid, Star, Download, Presentation, Bookmark, CircleUserRound, ChevronDown, Clock } from "lucide";
+import { Link, LayoutGrid, Star, Download, Presentation, Bookmark, CircleUserRound, ChevronDown, Clock } from "lucide";
+import {readRoute,address,updateHead,copyLink} from "./navigation.js";
 import { workspace } from "./teacher.js";
 const icons = {
+  Link,
   LayoutGrid, Star, Download, Presentation, Bookmark, CircleUserRound, ChevronDown, Clock,
   House,
   BrainCircuit,
@@ -282,7 +284,47 @@ async function start() {
   const directory=directoryFor(db);
   const saved=restoreCourse(directory,cloud,seg);
   if(saved<db.courses.length)index=saved;else previewSubject=directory.courses[saved];
-  render();
+  openLocation();
+  window.addEventListener("popstate",openLocation);
+}
+let currentLink, restoring=false;
+function openLocation(event){
+  const directory=directoryFor(db);
+  const route=readRoute(directory,cloud,event?.state?.selection);
+  modal.close();
+  if(!route){
+    currentLink=null;
+    updateHead("/unavailable/");
+    document.querySelector("aside").replaceChildren();
+    document.querySelector("header").replaceChildren();
+    main.innerHTML='<section><h1>Page unavailable</h1><p>This page may require a different workspace or account.</p><a href="/">Open Academic Studio</a></section>';
+    return;
+  }
+  const {target,params}=route;
+  page=route.page;
+  if(target&&!target.catalogue)index=db.courses.indexOf(target);
+  if(page||target)previewSubject=target?.catalogue?target:null;
+  workspace.mode=route.mode;
+  workspace.allResources=!params.has("pack");
+  if(!page)workbench(previewSubject||db.courses[index]).route=params;
+  src=pos=topic=0;
+  focus=query="";
+  doc=null;
+  graphState={};
+  brainSession={};
+  restoring=true;
+  try{render()}finally{restoring=false}
+}
+function syncLocation(){
+  const active=previewSubject||c;
+  const next=address(page,active,workbench(active),workspace);
+  if(next===currentLink&&!restoring)return;
+  const landing=restoring&&!location.search&&location.pathname.endsWith("/");
+  if(landing)history.replaceState({selection:next},"",location.href);
+  else if(restoring)history.replaceState(null,"",next);
+  else history.pushState(null,"",next);
+  currentLink=next;
+  updateHead(landing?location.pathname:next);
 }
 let queue = Promise.resolve();
 function save(awaitCommit = false) {
@@ -615,6 +657,7 @@ function render() {
     if (examState.course !== c.bankId) examState = { course: c.bankId };
     html = '<div class="exam"></div>' + (examState.id || cloud.role === "Viewer" ? "" : '<div class="classic">' + html + "</div>");
   } else examState = {};
+  syncLocation();
   main.innerHTML = "<section>" + html + "</section>";
   paint();
   bindViews();
@@ -855,6 +898,7 @@ document.addEventListener("click", async (e) => {
     return;
   }
   const [a, b] = action.split(":");
+  if(a==="sharePage")return copyLink(e.target.closest("button"),currentLink);
   if (a === "menu") {
     if (matchMedia("(max-width: 900px)").matches) $("aside").classList.toggle("open");
     else document.body.classList.toggle("navCollapsed");
@@ -1784,6 +1828,7 @@ function shell() {
       )
       .join("") +
     "<hr>" +
+    '<a class="directoryLink" href="/subjects/">Browse all subjects</a>' +
     btn("Add course", "course", "Plus") +
     '<div class="bottom">' +
     btn(cloud.user ? "Sign out" : "Google sign-in", "auth", "ShieldCheck") +
@@ -1822,6 +1867,7 @@ function shell() {
           .join("") +
         "</select>"
       : "") +
+    '<button data-action="sharePage" aria-label="Copy page link" title="Copy page link">' + icon("Link") + "</button>" +
     btn("", "help", "CircleHelp", "link") +
     btn(cloud.user?.email || "Local workspace", "go:8", "School") +
     "</div>";

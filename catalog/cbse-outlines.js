@@ -1,4 +1,6 @@
 import { vocationalPaths } from "./skill-paths.js";
+import mathTextbooks from "./math-textbooks.json" with {type:"json"};
+import otherTextbooks from "./ncert-chapters.json" with {type:"json"};
 import skillPages from "./skill-pages.json" with {type:"json"};
 // Attach the common Part A skills to syllabi listing all five units for this class.
 const employability = {
@@ -99,16 +101,16 @@ Ticking Clocks and Turning Calendar|Time>Elapsed time>Duration
 The Transport Museum|Money>Ticket costs>Total;Change
 Data Handling|Graphs>Reading charts>Scale;Frequency`);
 book(6,math,"fegp1",`
-Patterns in Mathematics|Sequences>Figurate numbers>Triangular numbers;Square numbers
-Lines and Angles|Geometry>Measuring turns>Ray;Vertex;Degree
-Number Play|Digit patterns>Reversing numbers>Palindrome
-Data Handling and Presentation|Data displays>Tally charts;Bar graphs>Frequency;Scale
-Prime Time|Divisibility>Prime factorisation>Factors;Multiples;Coprime numbers
-Perimeter and Area|Rectangles>Boundary and surface>Linear units;Square units
-Fractions|Equivalence>Comparing shares>Numerator;Denominator
-Playing with Constructions|Compass constructions>Circles>Radius;Centre
-Symmetry|Transformations>Reflection;Rotation>Axis;Order
-The Other Side of Zero|Integers>Number line>Opposites;Negative numbers`);
+Patterns in Mathematics|Sequences>Figurate numbers>Triangular numbers;Square numbers|Shape patterns>Growing figures>Regular polygons|Sequence relationships>Odd numbers>Square numbers
+Lines and Angles|Geometry>Measuring turns>Ray;Vertex;Degree|Points and lines>Endpoints>Ray;Line segment|Angle measurement>Reading a protractor>Degrees
+Number Play|Digit patterns>Reversing numbers>Palindrome|Supercells>Neighbour comparisons>Maximum|Kaprekar routine>Rearranging digits>Subtraction|Clock patterns>Time notation>Digit reversal
+Data Handling and Presentation|Data displays>Tally charts;Bar graphs>Frequency;Scale|Tally marks>Grouping observations>Frequency|Pictographs>Picture keys>Half symbols
+Prime Time|Divisibility>Prime factorisation>Factors;Multiples;Coprime numbers|Prime numbers>Factor pairs>Prime;Composite|Common factors and multiples>Sharing and repeats>Factors;Multiples|Co-prime pairs>Shared factors>Relative primality
+Perimeter and Area|Rectangles>Boundary and surface>Linear units;Square units|Area of a triangle>Diagonal halves>Square units
+Fractions|Equivalence>Comparing shares>Numerator;Denominator|Mixed fractions>Regrouping>Whole and part|Fraction operations>Common units>Addition;Subtraction
+Playing with Constructions|Compass constructions>Circles>Radius;Centre|Constructing rectangles>Perpendicular sides>Right angles
+Symmetry|Transformations>Reflection;Rotation>Axis;Order|Rotational symmetry>Repeating turns>Order
+The Other Side of Zero|Integers>Number line>Opposites;Negative numbers|Token model>Zero pairs>Signed counters`);
 book(7,math,"gegp1",`
 Large Numbers Around Us|Numeration>Estimation>Rounding;Place value
 Arithmetic Expressions|Operations>Grouping terms>Brackets;Precedence
@@ -123,7 +125,7 @@ Geometric Twins|Congruence>Matching triangles>Corresponding sides
 Operations with Integers|Signed numbers>Products and quotients>Sign rules
 Finding Common Ground|Common factors>Prime decomposition>HCF;LCM
 Another Peek Beyond the Point|Decimal operations>Scaling by powers of ten>Place value
-Connecting the Dots...|Graphs>Plotting points>Coordinates
+Connecting the Dots...|Data interpretation>Comparing distributions>Mean;Range
 Constructions and Tilings|Tessellations>Fitting polygons>Angles around a point
 Finding the Unknown|Equations>Balancing sides>Inverse operations`);
 book(8,math,"hegp1",`
@@ -138,9 +140,9 @@ book(8,math,"hegp2",`
 Fractions in Disguise|Rational numbers>Decimal forms>Terminating decimals
 The Baudhayana-Pythagoras Theorem|Right triangles>Side lengths>Hypotenuse;Sum of squares
 Proportional Reasoning-2|Proportion>Comparing rates>Direct variation;Inverse variation
-Exploring Some Geometric Themes|Geometry>Angle relationships>Parallel lines
-Tales by Dots and Lines|Graphs>Connections>Vertices;Edges
-Algebra Play|Expressions>Factoring>Common factor
+Exploring Some Geometric Themes|Geometry>Fractals and views>Self-similarity;Projections
+Tales by Dots and Lines|Graphs>Line graphs>Time series;Change
+Algebra Play|Expressions>Calendar patterns>Variables;Equivalent sums
 Area|Composite shapes>Decomposition>Area additivity`);
 book(5,"Mathematics","eemm1",`We the Travellers — I|Large numbers>Comparing distances>Place value
 Fractions|Fraction operations>Equal shares>Equivalent fractions
@@ -180,17 +182,17 @@ How Things are Made|Production>Craft processes>Materials
 Different Lands, Different Lives|Landforms>Local livelihoods>Adaptation
 Our Sky|Sky observation>Day and night>Sun;Moon`);
 book(6,"Science","fecu1",`The Wonderful World of Science|Inquiry>Testing predictions>Evidence
-Diversity in the Living World|Classification>Plant groups>Venation;Root systems|Habitats>Animal adaptations>Survival
-Mindful Eating: A Path to a Healthy Body|Nutrition>Food components>Carbohydrates;Proteins;Fats|Diet>Deficiency diseases>Vitamins;Minerals
-Exploring Magnets|Magnetic materials>Testing attraction>Iron|Poles>Interactions>Repulsion;Attraction
-Measurement of Length and Motion|Length>Reading a scale>SI unit|Motion>Paths>Circular motion;Linear motion
-Materials Around Us|Classification>Material properties>Solubility;Transparency;Hardness
-Temperature and its Measurement|Thermometers>Scale readings>Celsius;Range
-A Journey through States of Water|State changes>Heating and cooling>Evaporation;Condensation|Water cycle>Cloud formation>Precipitation
-Methods of Separation in Everyday Life|Mixtures>Particle size>Sieving;Filtration|Settling>Separating liquids>Sedimentation;Decantation
-Living Creatures: Exploring their Characteristics|Life processes>Plant response>Growth;Movement|Life cycles>Frog development>Metamorphosis
-Nature’s Treasures|Resources>Conservation>Renewable resources;Fossil fuels
-Beyond Earth|Solar system>Orbiting bodies>Planets;Satellites|Night sky>Star patterns>Constellations`);
+Diversity in the Living World|Classification>Plant groups>Venation;Root systems|Habitats>Animal adaptations>Survival|Plant forms>Roots and stems>Taproot;Fibrous roots
+Mindful Eating: A Path to a Healthy Body|Nutrition>Food components>Carbohydrates;Proteins;Fats|Diet>Deficiency diseases>Vitamins;Minerals|Food tests>Interpreting results>Starch|Millets>Grain diversity>Local crops|Food miles>Transport distance>Farm to plate
+Exploring Magnets|Magnetic materials>Testing attraction>Iron|Poles>Interactions>Repulsion;Attraction|Finding directions>Compass>North and south
+Measurement of Length and Motion|Length>Reading a scale>SI unit|Motion>Paths>Circular motion;Linear motion|Standard units>Length conversion>Metre;Centimetre|Curved lengths>Flexible measures>Thread
+Materials Around Us|Classification>Material properties>Solubility;Transparency;Hardness|Matter>Mass and volume>Space occupied|Solubility>Mixing materials>Soluble;Insoluble
+Temperature and its Measurement|Thermometers>Scale readings>Celsius;Range|Temperature and touch>Comparing readings>Measurement
+A Journey through States of Water|State changes>Heating and cooling>Evaporation;Condensation|Water cycle>Cloud formation>Precipitation|Evaporative cooling>Energy transfer>Cooling
+Methods of Separation in Everyday Life|Mixtures>Particle size>Sieving;Filtration|Settling>Separating liquids>Sedimentation;Decantation|Winnowing and threshing>Grain processing>Air movement|Filtration>Separating insoluble solids>Residue
+Living Creatures: Exploring their Characteristics|Life processes>Plant response>Growth;Movement|Life cycles>Frog development>Metamorphosis|Seed germination>Reading evidence>Air;Water|Frog development>Metamorphosis>Tadpole
+Nature’s Treasures|Resources>Conservation>Renewable resources;Fossil fuels|Air and wind>Moving air>Wind energy|Solar energy>Uses of sunlight>Heat;Electricity|Forests and soil>Conservation>Erosion|Fossil fuels>Resource renewal>Coal;Petroleum
+Beyond Earth|Solar system>Orbiting bodies>Planets;Satellites|Night sky>Star patterns>Constellations|Galaxies and universe>Cosmic scale>Milky Way`);
 book(7,"Science","gecu1",`The Ever-Evolving World of Science|Scientific inquiry>Revising explanations>Evidence
 Exploring Substances: Acidic, Basic, and Neutral|Indicators>Litmus test>Acid;Base|Reactions>Neutralisation>Salt;Water
 Electricity: Circuits and their Components|Circuits>Current path>Cell;Switch;Conductor
@@ -298,6 +300,18 @@ Vector Algebra|Vector products>Scalar and vector products>Projection;Orthogonali
 Three Dimensional Geometry|Lines in space>Direction ratios>Direction cosines;Skew lines
 Linear Programming|Graphical method>Constraints>Feasible region;Objective function
 Probability|Conditional probability>Bayes’ theorem>Independence;Posterior probability`);
+// Chapter PDFs and numbered textbook sections are distinct from the study paths.
+// First PDF page of each chapter in the 2026–27 CBSE course tables.
+for (const [grade,pages] of [
+  [9,[4,5,5,6,6,7,7,7,8,9,9,10,11,12,12]],
+  [10,[3,3,4,4,4,5,5,6,6,6,7,7,7,7]],
+  [11,[2,2,2,3,3,3,3,3,3,4,4,4,4,4]],
+  [12,[7,7,7,7,8,8,8,8,8,9,9,9,9]],
+]) {
+  const chapters=outlines.get(grade+"/Mathematics");
+  if (chapters.length!==pages.length) throw Error("Check maths page references for "+grade);
+  chapters.forEach((chapter,index)=>{chapter.page=pages[index]});
+}
 book(5,"The World Around Us","eeev1",`Water — The Essence of Life|Water needs>Sources>Fresh water;Conservation
 Journey of a River|River course>Landforms>Tributary;Delta
 The Mystery of Food|Nutrition>Digestion>Nutrients
@@ -498,26 +512,27 @@ book(7,"Hindi","ghml1",`माँ कह एक कहानी|कथात्�
 book(8,"Hindi","hhml1",`स्वदेश|काव्य>देश भावना>पहचान
 दो गौरैया|कथा>सहजीवन>संवेदना
 एक आशीर्वाद|कविता>प्रेरणा>आशा
-दोहावली|दोहा>जीवन मूल्य>नीति
+हरिद्वार|यात्रा-वृत्तांत>प्रकृति चित्रण>उपमा
 कबीर के दोहे|भक्ति काव्य>समाज>प्रतीक
 एक टोकरी भर मिट्टी|कहानी>भूमि>न्याय
 मत बाँधो|कविता>बंधन>स्वतंत्रता
 नए मेहमान|एकांकी>पात्र>संवाद
 आदमी का अनुपात|कविता>तुलना>व्यंग्य
 तरुण के स्वप्न|उद्बोधन>युवा शक्ति>प्रेरणा`);
-book(6,"Social Science","fees1",`Locating Places on the Earth|Maps>Grid references>Latitude;Longitude;Scale
-Oceans and Continents|World map>Land and water>Continents;Ocean basins
-Landforms and Life|Relief>Settlement patterns>Mountains;Plateaus;Plains
-Timeline and Sources of History|Historical evidence>Dating events>Chronology;BCE and CE
+book(6,"Social Science","fees1",`Introduction – Why Social Science?|Social inquiry>Different perspectives>Evidence
+Locating Places on the Earth|Maps>Grid references>Latitude;Longitude;Scale|Coordinates>Locating places>Latitude;Longitude|Time zones>Earth’s rotation>Local time
+Oceans and Continents|World map>Land and water>Continents;Ocean basins|Continents>Atlas reading>Land masses
+Landforms and Life|Relief>Settlement patterns>Mountains;Plateaus;Plains|Plateaus>Elevation>Highlands
+Timeline and Sources of History|Historical evidence>Dating events>Chronology;BCE and CE|Historical timelines>Ordering dates>BCE;CE
 India, That Is Bharat|Historical geography>Names of India>Texts;Inscriptions
-The Beginnings of Indian Civilisation|Harappan settlements>Town planning>Drainage;Trade
-India’s Cultural Roots|Knowledge traditions>Early philosophies>Vedic traditions;Buddhism;Jainism
+The Beginnings of Indian Civilisation|Harappan settlements>Town planning>Drainage;Trade|Harappan trade>Material evidence>Seals;Beads
+India’s Cultural Roots|Knowledge traditions>Early philosophies>Vedic traditions;Buddhism;Jainism|Buddhism>Teachings>Compassion|Jainism>Principles>Ahimsa|Vedic traditions>Transmission>Recitation
 Unity in Diversity|Regional cultures>Shared traditions>Pluralism
 Family and Community|Social groups>Roles>Responsibility
-Grassroots Democracy – Governance|Public institutions>Levels of government>Representation
-Grassroots Democracy – Rural Government|Panchayati Raj>Village decisions>Gram Sabha
+Grassroots Democracy – Governance|Public institutions>Levels of government>Representation|Levels of government>Public services>Local;State;Union
+Grassroots Democracy – Rural Government|Panchayati Raj>Village decisions>Gram Sabha|Rural administration>Three tiers>Block;District
 Grassroots Democracy – Urban Government|Municipalities>Civic services>Ward;Councillor
-The Value of Work|Activities>Paid and unpaid work>Economic value
+The Value of Work|Activities>Paid and unpaid work>Economic value|Value addition>Making goods>Production costs
 Economic Activities Around Us|Sectors>Production chain>Primary;Secondary;Tertiary`);
 book(7,"Social Science","gees1",`Geographical Diversity of India|Physical regions>Relief features>Himalayas;Coastal plains
 Understanding the Weather|Weather observations>Instruments>Temperature;Rainfall
@@ -565,13 +580,15 @@ School Habitat Garden|Garden design>Local species>Biodiversity
 Tie and Dye|Textile design>Patterns>Resist dyeing
 AI Assistant|Digital literacy>Checking responses>Reliability
 Storytime with Puppets|Performance>Script writing>Dialogue
-Family Health Handbook|Communication>Organising information>Health literacy`);
+Family Health Handbook|Communication>Organising information>Health literacy
+Planning for Kaushal Mela|Exhibition planning>Presenting projects>Audience;Feedback`);
 book(8,"Vocational Education","hekb1",`Hydroponics: Growing Plants without Soil|Soilless farming>Plant needs>Water;Minerals
 Feeding and Caring for Farm Animals|Animal welfare>Daily needs>Shelter;Nutrition
 Working with Wood and Bamboo|Design>Material selection>Strength
 Home Automation|Control systems>Input and output>Sensors
 Water Audit for Water Management|Water use>Measuring consumption>Conservation
-Creating Advertisements|Communication>Target audience>Persuasion`);
+Creating Advertisements|Communication>Target audience>Persuasion
+Planning for Kaushal Mela|Exhibition planning>Project display>Roles;Feedback`);
 book(3,"Arts","cebu1",`Visual Arts|Objects in Art>Drawing>Outline|Plants in Art>Leaves>Pattern|Animals in Art>Animal forms>Shape|People Around Us>Portraits>Expression|Celebrations>Festivals>Colour
 Music|National anthem>Group singing>Unison|Rhythm>Clapping>Beat|Travel Around>Regional songs>Melody|Musical instruments>Sound sources>Timbre|Celebratory notes>Occasion songs>Mood
 Movement and Dance|Let us Dance>Body movement>Balance|Dance for Joy>Facial expression>Emotion|Play and dance>Group action>Timing|Dance with Nature>Imitation>Gesture
@@ -588,7 +605,8 @@ Dance|Everyday movement>Gesture>Imitation|Rhythm and tempo>Speed>Pulse|Dances of
 book(6,"Arts","fekr1",`Visual Arts|Objects and Still Life>Arrangement>Composition|Changing the Typical Picture>Reframing>Viewpoint|Portraying People>Features>Proportion|Paper Crafts>Folding>Form|Seals to Prints>Impressions>Repetition
 Music|Music and Emotions>Listening>Mood|Musical Instruments>Classification>Timbre|Tala and Raga>Indian music>Rhythmic cycle;Melody|Melodies of Diversity>Folk song>Region|Songwriting>Lyrics>Refrain|Music and Society>Community>Identity
 Dance|Body in Motion>Movement>Space|Breaking Barriers>Participation>Inclusion|Harmony in Motion>Group dance>Synchronisation|Dances of Our Land>Regional traditions>Style
-Theatre|Emotions>Acting>Expression|Design>Stage>Props|Theatre groups>Rehearsal>Ensemble|Puppetry>Shadows and strings>Manipulation|Finale>Performance>Integration`);
+Theatre|Emotions>Acting>Expression|Design>Stage>Props|Theatre groups>Rehearsal>Ensemble|Puppetry>Shadows and strings>Manipulation|Finale>Performance>Integration
+Integrated arts and review|Integration of All Art Forms>Collaborative production>Coordination|Assessment>Portfolio>Reflection`);
 book(7,"Arts","gekr1",`Theatre|Understanding Emotions>Acting>Expression|Mime>Silent action>Gesture|Stage design>Lighting>Focus|Indian storytelling>Oral forms>Narration
 Music|Making Music>Composition>Melody|Emotion and Creativity>Performance>Mood|Ragas and Talas>Structure>Rhythm|People’s music>Community>Folk traditions|Performance>Rehearsal>Ensemble
 Dance and Movement|Sculpture>Posture>Stillness|Vocabulary>Step patterns>Technique|Creativity>Movement>Improvisation|Personalities>Performers>Style|Natya>Drama>Expression
@@ -645,20 +663,26 @@ book(7,"Sanskrit","gsde1",`वन्दे भारतमातरम्|Verse>
 अन्नाद् भवन्ति भूतानि|Food>Origins>Ablative
 दशमः कः?|Numbers>Order>Ordinal
 द्वीपेषु रम्यः द्वीपोऽण्डमानः|Geography>Place expressions>Locative plural
-वीराङ्गना पन्नाधाया|Biography>Character>Courage`);
+वीराङ्गना पन्नाधाया|Biography>Character>Courage
+वर्णमात्रा-परिचयः|Vowel signs>देवनागरी>Short and long vowels
+शब्दरूपाणि|Noun forms>Declension>Case;Number
+धातुरूपाणि|Verb forms>Conjugation>Person;Number`);
 book(8,"Sanskrit","hsde1",`सङ्गच्छध्वं संवदध्वम्|Collective action>Commands>Plural imperative
 अल्पानामपि वस्तूनां संहतिः कार्यसाधिका|Narrative>Shared effort>Cooperation
 सुभाषितरसं पीत्वा जीवनं सफलं कुरु|Maxims>Sequential actions>Absolutive
 प्रणम्यो देशभक्तोऽयं गोपबन्धुमहामनाः|Tribute>Respect>Dative plural
 गीता सुगीता कर्तव्या|Verse>Obligation>Gerundive
 डिजिभारतम् – युगपरिवर्तनम्|Modern vocabulary>Technology>Compound nouns
-मञ्जुलमञ्जूषा सुन्दरसंस्कृतभाषा|Poetry>Sound patterns>Alliteration
+मञ्जुलमञ्जूषा सुन्दरसुरभाषा|Poetry>Sound patterns>Alliteration
 पश्यत कोणमैशान्यं भारतस्य मनोहरम्|Description>Address>Imperative
 कोऽरुक्? कोऽरुक्? कोऽरुक्?|Riddles>Question words>Identity
-सन्मित्रे वरं त्यागः (क-भागः)|Narrative>Friendship>Character
-सन्मित्रे वरं त्यागः (ख-भागः)|Narrative>Resolution>Sacrifice
+सन्निमित्ते वरं त्यागः (क-भागः)|Narrative>Duty>Character
+सन्निमित्ते वरं त्यागः (ख-भागः)|Narrative>Resolution>Sacrifice
 सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते|Speech>Pronunciation>Sound accuracy
-वर्णोच्चारण-शिक्षा|Phonetics>Speech sounds>Place of articulation`);
+वर्णोच्चारण-शिक्षा|Phonetics>Speech sounds>Place of articulation
+परिशिष्टम् १ · व्याकरणम्|Prefixes>Word formation>उपसर्ग
+परिशिष्टम् २ · शब्दरूपाणि|Noun forms>Declension>Case;Number
+परिशिष्टम् ३ · धातुरूपाणि|Verb forms>Conjugation>Person;Number`);
 book(1,"Urdu","aush1",`School and friendship|بارش اور پراٹھے>Weather>Rain|چاند میں پریاں رہتی ہیں>Imagination>Fairies|دو دوست>Story>Friendship|آؤ پڑھیں ہم>Reading>Rhyme|چلو اسکول چلیں>School>Action words
 Nature and play|باغ کی سیر>Garden>Plant names|شہزادہ سوہن>Poem>Rhythm|سردی کی دوپہر>Seasons>Winter|چاند کا بچہ>Imagination>Moon|میری بلی>Pets>Description
 Letters and stories|حروف تہجی>Alphabet>Letter recognition|جاڑا آیا>Poetry>Repetition|شیر اور مچھر>Fable>Contrast|آم>Fruit>Taste words|گنتی کا گیت>Numbers>Counting
@@ -683,16 +707,16 @@ Stories and poetry|شہد کی مکھی>Poetry>Cooperation|چار دوست>Drama
 Informational writing|گنگا>River imagery>Landscape|ٹیولپ گارڈن>Letter>Place description|چار سکے>Story>Sequence|چلیے سنبھل سنبھل کر>Movement>Care`);
 book(6,"Urdu","fuky1",`Poetry and nature|دعا>Verse>Prayer|چڑیا کا گھونسلا>Story>Shelter|فصلوں کے تہوار>Culture>Harvest
 Science and society|آب رواں>Water imagery>Motion|ویر عبدالحمید>Biography>Courage|احسان کا بدلہ احسان>Story>Reciprocity|محنت کی عظمت>Drama>Dialogue
-Reading for meaning|میری قوم>Society>Identity|ایک پودا اور گھاس>Poem>Contrast|پنسل کی کہانی>Object narrative>Personification|سیر کو سوا سیر>Folk tale>Wit
+Reading for meaning|میری کوم>Sports biography>Perseverance|ایک پودا اور گھاس>Poem>Contrast|پنسل کی کہانی>Object narrative>Personification|سیر کو سوا سیر>Folk tale>Wit
 Ideas and discovery|پیغام عمل>Verse>Action|میزائل مین>Biography>Science|صحت اور صفائی>Health>Hygiene`);
 book(7,"Urdu","guky1",`Reading and reflection|ترانہ وحدت>Verse>Unity|ایک پرانی کہانی>Fiction>Plot|پہلی اڑان>Essay>Flight|پانی>Personal narrative>Personification
-Nature and society|جگنو>Imagery>Light|بوڑھی ماں کی بات>Story>Relationships|بریگیڈیئر محمد عثمان>Biography>Courage|قدم بڑھاؤ دوستو!>Verse>Motivation
+Nature and society|جگنو>Imagery>Light|بوڑھی اماں کی بات>Story>Relationships|بریگیڈیئر محمد عثمان>Biography>Courage|قدم بڑھاؤ دوستو!>Verse>Motivation
 People and inventions|ڈاکٹر سری پلی رادھا کرشنن>Biography>Education|چیونٹیوں کی قطار>Observation>Cooperation|دو بیلوں کی کہانی>Fiction>Friendship
 Dialogue and essays|ہمارے کھیل>Sports>Teamwork|جھلکاری بائی>Drama>Characterisation|ڈیجیٹل ٹیکنالوجی>Technology>Digital media`);
-book(8,"Urdu","hukl1",`Place and culture|وادی کنگا میں ایک رات>Setting>Imagery|سورج کی گواہی>Fable>Character|نمک کی کہانی>Essay>Everyday materials|اشفاق اللہ خاں>Biography>Patriotism
-Work and thought|کسانوں کا گیت>Verse>Labour|تین سوال>Story>Wisdom|کازیرنگا نیشنل پارک>Wildlife>Conservation|نام دیو مالی>Sketch>Character
-Poetry and prose|رات اور ریل>Imagery>Rhythm|حاضر جواب>Folklore>Wit|سیم ہانگ شا>Essay>Culture|ایوریسٹ کی فتح>Adventure>Perseverance
-Language and environment|اے شریف انسان!>Verse>Address|ہاکی کا جادوگر>Sport>Skill|مصنوعی ذہانت>Technology>Intelligence|پیغام رسانی>Communication>Messages`);
+book(8,"Urdu","hukl1",`Place and culture|وادی گنگا میں ایک رات>Setting>Imagery|سورج کی گواہی>Fable>Character|نمک کی کہانی>Essay>Everyday materials|اشفاق اللہ خاں>Biography>Patriotism|مٹی>Verse>Imagery
+Work and thought|کسانوں کا گیت>Verse>Labour|تین سوال>Story>Wisdom|کازیرنگا نیشنل پارک>Wildlife>Conservation|نام دیو مالی>Sketch>Character|زعفران>Essay>Uses
+Poetry and prose|رات اور ریل>Imagery>Rhythm|حاضر جواب>Folklore>Wit|سیم مانک شا>Biography>Leadership|ایوریسٹ کی فتح>Adventure>Perseverance|عزم و عمل>Verse>Determination
+Language and environment|اے شریف انسانو!>Verse>Address|ہاکی کا جادوگر>Sport>Skill|مصنوعی ذہانت>Technology>Intelligence|اسٹیفن ہاکنگ>Biography>Science|پیغام رسانی>Communication>Messages|نیتی شتکم>Verse>Knowledge`);
 book(8,"Physical Education and Well Being","heky1",`Foundations of Physical Education and Well-being|Relay games>Horse vault race>Coordination|Group movement>Mass drill>Timing
 Physical and Motor Fitness|Fitness components>Movement control>Agility;Balance
 Athletics|Sprinting>Crouch start>Acceleration
@@ -1444,3 +1468,10 @@ book(12,"Punjabi","syllabus",`ਲਾਜ਼ਮੀ ਪੰਜਾਬੀ 12|ਕਵਿ
 book(12,"Biotechnology","syllabus",`Protein structure and engineering|Protein structure>Levels of organisation>Primary structure;Secondary structure
 Genomics and proteomics|Fields of study>Biological information>Genome;Proteome
 Biotechnology applications|Responsible use>Societal implications>Ethics;Oversight`);
+
+for (const {grade,subject="Mathematics",title,url,sections} of [...mathTextbooks,...otherTextbooks]) {
+  const chapter = outlines.get(grade+"/"+subject).find(ch => ch.name === title);
+  if (!chapter) throw new Error("Unmatched NCERT chapter "+title);
+  chapter.sourceUrl = url;
+  chapter.sections = sections;
+}

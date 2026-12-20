@@ -1,0 +1,398 @@
+{
+  "hecu101": {
+    "observation": 2
+  },
+  "hecu102": {
+    "bacteria": 15,
+    "cell": 6
+  },
+  "hecu103": {
+    "disease": 5
+  },
+  "hecu104": {
+    "heating": 8,
+    "magnetic": 3
+  },
+  "hecu105": {
+    "friction": 7,
+    "gravity": 11
+  },
+  "hecu106": {
+    "pressure": 8,
+    "wind": 11
+  },
+  "hecu107": {
+    "particles": 15
+  },
+  "hecu108": {
+    "compound": 9
+  },
+  "hecu109": {
+    "solubility": 6
+  },
+  "hecu110": {
+    "lens": 12,
+    "reflection": 7
+  },
+  "hecu111": {
+    "moon": 4
+  },
+  "hecu112": {
+    "food": 9
+  },
+  "hecu113": {
+    "water": 9
+  },
+  "hees101": {
+    "resources": 1
+  },
+  "hees102": {
+    "empire": 17
+  },
+  "hees103": {
+    "fort": 14
+  },
+  "hees104": {
+    "revenue": 13
+  },
+  "hees105": {
+    "franchise": 2
+  },
+  "hees106": {
+    "executive": 15
+  },
+  "hees107": {
+    "capital": 10
+  },
+  "hees201": {
+    "climate": 31
+  },
+  "hees202": {
+    "salt": 36
+  },
+  "hees203": {
+    "architecture": 1
+  },
+  "hees204": {
+    "justice": 5
+  },
+  "hees205": {
+    "duties": 14
+  },
+  "hees206": {
+    "migration": 10
+  },
+  "hees207": {
+    "urban": 22
+  },
+  "hees208": {
+    "bhakti": 4
+  },
+  "hegp101": {
+    "square": 8
+  },
+  "hegp102": {
+    "power": 4
+  },
+  "hegp103": {
+    "zero": 27
+  },
+  "hegp104": {
+    "diagonals": 4
+  },
+  "hegp105": {
+    "remainder": 13
+  },
+  "hegp106": {
+    "distributive": 7
+  },
+  "hegp107": {
+    "ratio": 3
+  },
+  "hegp201": {
+    "decimal": 8
+  },
+  "hegp202": {
+    "triangle": 8
+  },
+  "hegp203": {
+    "inverse": 11
+  },
+  "hegp204": {
+    "fractal": 5
+  },
+  "hegp205": {
+    "line graph": 15
+  },
+  "hegp206": {
+    "calendar": 7
+  },
+  "hegp207": {
+    "area": 3
+  },
+  "hekb101": {
+    "hydroponic": 5
+  },
+  "hekb102": {
+    "shelter": 6
+  },
+  "hekb103": {
+    "bamboo": 19
+  },
+  "hekb104": {
+    "sensor": 6
+  },
+  "hekb105": {
+    "audit": 3
+  },
+  "hekb106": {
+    "advertisement": 8
+  },
+  "hekb107": {
+    "mela": 2
+  },
+  "hekr101": {
+    "voice": 6
+  },
+  "hekr102": {
+    "script": 4
+  },
+  "hekr103": {
+    "stage": 11
+  },
+  "hekr104": {
+    "feedback": 2
+  },
+  "hekr105": {
+    "rhythm": 6
+  },
+  "hekr106": {
+    "timbre": 1
+  },
+  "hekr107": {
+    "tala": 1
+  },
+  "hekr108": {
+    "inspiration": 1
+  },
+  "hekr109": {
+    "music": 5
+  },
+  "hekr110": {
+    "movement": 3
+  },
+  "hekr111": {
+    "dance": 9
+  },
+  "hekr112": {
+    "emotion": 5
+  },
+  "hekr113": {
+    "innovation": 1
+  },
+  "hekr114": {
+    "choreography": 8
+  },
+  "hekr115": {
+    "design": 14
+  },
+  "hekr116": {
+    "colour": 7
+  },
+  "hekr117": {
+    "perspective": 2
+  },
+  "hekr118": {
+    "people": 2
+  },
+  "hekr119": {
+    "campaign": 1
+  },
+  "heky101": {
+    "drill": 4,
+    "relay": 10
+  },
+  "heky102": {
+    "agility": 6
+  },
+  "heky103": {
+    "sprint": 1
+  },
+  "heky104": {
+    "racket": 36
+  },
+  "heky105": {
+    "forearm": 3,
+    "serve": 8
+  },
+  "heky106": {
+    "breathing": 48,
+    "posture": 65
+  },
+  "hepr101": {
+    "18": 18,
+    "35": 35,
+    "6": 6
+  },
+  "hepr102": {
+    "23": 23,
+    "36": 36,
+    "6": 6
+  },
+  "hepr103": {
+    "26": 26,
+    "41": 41,
+    "7": 7
+  },
+  "hepr104": {
+    "20": 20,
+    "33": 33,
+    "5": 5
+  },
+  "hepr105": {
+    "19": 19,
+    "31": 31,
+    "6": 6
+  },
+  "hhml101": {
+    "1": 1
+  },
+  "hhml102": {
+    "1": 1
+  },
+  "hhml103": {
+    "1": 1
+  },
+  "hhml104": {
+    "1": 1
+  },
+  "hhml105": {
+    "1": 1
+  },
+  "hhml106": {
+    "2": 2
+  },
+  "hhml107": {
+    "1": 1
+  },
+  "hhml108": {
+    "1": 1
+  },
+  "hhml109": {
+    "1": 1
+  },
+  "hhml110": {
+    "2": 2
+  },
+  "hsde101": {
+    "1": 1
+  },
+  "hsde102": {
+    "1": 1
+  },
+  "hsde103": {
+    "1": 1
+  },
+  "hsde104": {
+    "1": 1
+  },
+  "hsde105": {
+    "1": 1
+  },
+  "hsde106": {
+    "1": 1
+  },
+  "hsde107": {
+    "1": 1
+  },
+  "hsde108": {
+    "1": 1
+  },
+  "hsde109": {
+    "1": 1
+  },
+  "hsde110": {
+    "1": 1
+  },
+  "hsde111": {
+    "1": 1
+  },
+  "hsde112": {
+    "1": 1
+  },
+  "hsde113": {
+    "1": 1
+  },
+  "hsde114": {
+    "1": 1
+  },
+  "hsde115": {
+    "1": 1
+  },
+  "hsde116": {
+    "1": 1
+  },
+  "hukl101": {
+    "1": 1
+  },
+  "hukl102": {
+    "1": 1
+  },
+  "hukl103": {
+    "1": 1
+  },
+  "hukl104": {
+    "1": 1
+  },
+  "hukl105": {
+    "1": 1
+  },
+  "hukl106": {
+    "1": 1
+  },
+  "hukl107": {
+    "1": 1
+  },
+  "hukl108": {
+    "1": 1
+  },
+  "hukl109": {
+    "1": 1
+  },
+  "hukl110": {
+    "1": 1
+  },
+  "hukl111": {
+    "1": 1
+  },
+  "hukl112": {
+    "1": 1
+  },
+  "hukl113": {
+    "1": 1
+  },
+  "hukl114": {
+    "1": 1
+  },
+  "hukl115": {
+    "1": 1
+  },
+  "hukl116": {
+    "1": 1
+  },
+  "hukl117": {
+    "1": 1
+  },
+  "hukl118": {
+    "1": 1
+  },
+  "hukl119": {
+    "1": 1
+  },
+  "hukl120": {
+    "1": 1
+  },
+  "hukl121": {
+    "1": 1
+  }
+}

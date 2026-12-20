@@ -1,0 +1,16 @@
+fsde101|1|Alphabet|Classify अ, आ and क् by sound group.|अ and आ are vowels. क् is a consonant without a vowel.|Which vowel is longer, इ or ई?|ई is the long counterpart of इ.
+fsde102|1|Consonants|Separate the consonants in क्ष.|क् combines with ष to form क्ष.|How is त्र formed?|त् + र gives त्र. The first consonant has no intervening vowel.
+fsde103|1|Questions|Ask who a nearby girl is.|एषा का? The feminine forms agree with the person indicated.|Ask what a nearby fruit is.|एतत् किम्? The noun फलम् takes neuter forms.
+fsde104|1|Pronouns|Choose अहम् or त्वम् before पठसि.|त्वं पठसि means you read. The verb addresses one person.|Change the sentence to I read.|अहं पठामि uses a first-person singular verb.
+fsde105|1|Counting|Count one, two and three fruits in Sanskrit.|एकं फलम्, द्वे फले, त्रीणि फलानि. The forms agree with a neuter noun.|How would you say two boys?|द्वौ बालकौ uses masculine dual forms.
+fsde106|1|Daily routine|Translate अहं प्रातः उत्तिष्ठामि.|I get up in the morning. प्रातः indicates time.|Make a sentence about reading in the evening.|अहं सायं पठामि means I read in the evening.
+fsde107|1|Verse|Who speaks in शूराः वयं धीराः वयम्?|वयम् means we. The group describes itself as brave and steadfast.|What is the effect of repeating वयम्?|It gives the lines a rhythm and reinforces the shared voice.
+fsde108|1|Description|Describe one flower in the garden using सुन्दर.|उद्याने सुन्दरं पुष्पम् अस्ति. The adjective agrees with the neuter flower.|Which word means in the garden?|उद्याने is the locative singular of उद्यान.
+fsde109|1|Conversation|How might a host invite one guest to sit politely?|कृपया उपविशतु means please sit down.|What attitude does अतिथिदेवो भव encourage?|It asks the host to treat a guest with exceptional respect.
+fsde110|2|Narrative|Why do the rabbits hold a meeting?|They face a shared danger and need a plan that can protect their community.|What does बुद्धिः suggest about solving the problem?|Intelligence and careful planning can overcome a disadvantage in strength.
+fsde111|1|Sentence patterns|Identify the linked words in यः जानाति सः पण्डितः.|यः introduces the person who knows and सः refers back to the same person.|Complete यः पठति … लिखति with the matching pronoun.|सः completes the pair. The one who reads also writes.
+fsde112|1|Dialogue|What instruction does त्वम् आपणं गच्छ give?|Go to the market. गच्छ addresses one person.|How would you ask someone to come here?|अत्र आगच्छ means come here.
+fsde113|2|Verse|Which three treasures does the verse identify?|जलम्, अन्नम् and सुभाषितम् mean water, food and a wise saying.|Why use रत्नानि for these things?|The metaphor values what sustains life and guides conduct above mere appearance.
+fsde114|1|Maxims|What is described as a great enemy within the body?|आलस्यम् means laziness. It can prevent a person from beginning useful work.|Which word in the title means enemy?|रिपुः is the noun for enemy.
+fsde115|1|Body vocabulary|Match हस्तः and पादः with their common functions.|हस्तः is a hand used to hold things. पादः is a foot used in walking.|How would you say two eyes?|नेत्रे is the dual form of नेत्रम्.
+fsde116|2|Comparison|Why are trees compared to good people?|They give others shade while standing in the sun and bear fruit for others.|Which word signals the comparison?|इव means like or as.

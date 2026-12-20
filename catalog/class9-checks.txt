@@ -1,0 +1,69 @@
+भाषण|स्वच्छतेवरील भाषणाचा शेवट कृतीच्या आवाहनाने करा.|आजपासून प्रत्येकाने आपला कचरा योग्य पेटीत टाकू या. हे आवाहन स्पष्ट कृती सुचवते.
+आत्मकथा|“ती गावात वाढली” हे वाक्य आत्मकथेसाठी बदला.|मी गावात वाढले. निवेदक स्वतःचा अनुभव प्रथमपुरुषी सांगते.
+संतवाणी|संतवाणीत दैनंदिन जीवनातील उदाहरण का प्रभावी ठरते?|परिचित प्रसंगामुळे श्रोत्याला अवघड विचार आपल्या अनुभवाशी जोडता येतो.
+कविता|“वारा कुजबुजला” यात कोणती कल्पना आहे?|कुजबुजणे ही मानवी क्रिया वाऱ्याला दिली आहे. त्यातून मंद आवाजाची जाणीव होते.
+शब्दांच्या जाती|“सीमा पुस्तक वाचते” या वाक्यातील क्रियापद ओळखा.|वाचते हे क्रियापद आहे. त्यावरून सीमा कोणती कृती करते ते कळते.
+Short passage|Read “هوا سرد بود و علی پالتو پوشید”. What did Ali do because of the cold?|He put on a coat. پالتو identifies the garment and سرد describes the cold weather.
+Computer systems|Why can a saved document survive shutdown when an unsaved change disappears?|Persistent storage retains the saved version. The latest changes may exist only in temporary working memory.
+Digital citizenship|A class form asks for a home address to choose a quiz topic. Is the information needed?|A topic choice does not require a home address. Ask for only the preference and omit unnecessary personal data.
+Observation~Still life|A bottle appears twice as tall as the apple beside it. The drawn apple is 4 cm tall. How high should the bottle be?|Use the observed ratio 2 to 1. The bottle should be 8 cm tall if the viewpoint stays fixed.
+Colour wheel|Choose adjacent colours on a traditional colour wheel and contrast them with complementary colours.|Yellow and yellow-green are neighbours. Yellow and violet are opposite and provide a stronger contrast.
+Dhwani~Swar~Pitch|Two strings vibrate at 220 and 440 times a second. Which produces the higher fundamental pitch?|The 440 Hz string vibrates twice as fast. Its fundamental is one octave higher.
+Composers|A singer changes the tempo of an existing piece. Does this alone make the singer its original composer?|No. A change of tempo is a performance choice. The original musical work remains attributable to its creator.
+Melodic structure|Why might a melody remain recognisable after it is played faster?|The sequence of pitches and their relative timing can be preserved even when the overall tempo changes.
+Business purpose|A shop sells goods for ₹1,200 and incurs ₹1,350 total expenses. Calculate its result.|Expenses exceed revenue by ₹150. The shop has a loss despite making sales.
+Business operations~Business functions|A bakery makes bread, advertises it and delivers orders. Identify the three activities.|Baking is production, advertising is promotion within marketing, and delivery is distribution.
+Business formation|A shop has ₹40,000 available. Equipment costs ₹28,000 and opening stock costs ₹15,000. Is the budget sufficient?|The two costs total ₹43,000. There is a shortfall of ₹3,000 even before other expenses.
+Set language|Given A = {2, 4, 6} and B = {4, 8}, find the elements in A but not in B.|Remove the common element 4 from A. The difference is {2, 6}.
+Inverse powers|Find log₃ 81 and express the answer as a power.|The logarithm is 4 because 3⁴ = 81.
+Mappings|Is {(1, 4), (2, 4), (3, 5)} a function from {1, 2, 3}?|Yes. Each input occurs with one output. Two inputs may both map to 4.
+Plane|Reflect (3, −5) across the y-axis.|The horizontal coordinate changes sign. The reflected point is (−3, −5).
+Counting|How many two-digit numbers can be made from 1, 2, 3 and 4 without repeating a digit?|There are four choices for the first digit and three left for the second. The total is 12.
+Sequences|A geometric progression starts at 81 and has common ratio 1/3. Find term five.|The sequence is 81, 27, 9, 3, 1. Four multiplications by 1/3 give 1.
+Instrumental tone|What should stay fixed when comparing the tone colours of two instruments?|Use the same pitch, similar loudness and the same note length. This makes differences in timbre easier to notice.
+Measurement quality|A ruler starts at 1 cm. A pencil spans the marks 1 cm and 13.4 cm. Find its length.|Subtract the starting reading. The length is 12.4 cm rather than 13.4 cm.
+Motion graphs|A horizontal line on a position-time graph lasts 6 seconds. What does its slope indicate?|The slope is zero because position does not change. The object remains at rest during that interval.
+Dynamics|A 5 kg cart has acceleration 2 m/s² east. What net force acts on it?|F = ma gives 10 N east. The net force points in the direction of acceleration.
+Mechanical work|A person holds a bag still for 20 seconds. What mechanical work does the supporting force do on the bag?|The displacement is zero. Mechanical work on the bag is zero even though the person may feel tired.
+Atomic models|What does the passage of most alpha particles through thin foil with little deviation suggest?|Most of the atomic volume does not contain concentrated positive charge capable of strong deflection.
+Valence electrons|Compare neutral atoms with shell populations 2, 7 and 2, 8, 7. What do their outer shells share?|Both have seven valence electrons. Their different total numbers of shells do not change that shared count.
+Optics|Which objective gives 100× total magnification with a 10× eyepiece?|Divide the total by the eyepiece factor. A 10× objective gives 100× overall.
+Societal applications|A new technology saves time but increases waste. What should an evaluation compare?|Measure time saved and waste generated for the same task. Identify who receives the benefit and who bears the cost.
+ਕਾਵਿ ਰਚਨਾ|“ਤਾਰੇ ਹੱਸਦੇ ਹਨ” ਵਿੱਚ ਕਿਹੜੀ ਕਲਪਨਾ ਹੈ?|ਤਾਰਿਆਂ ਨੂੰ ਹੱਸਣ ਦਾ ਮਨੁੱਖੀ ਗੁਣ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਇਸ ਨਾਲ ਦ੍ਰਿਸ਼ ਖੁਸ਼ੀ ਭਰਿਆ ਲੱਗਦਾ ਹੈ।
+ਇਕਾਂਗੀ|ਘਬਰਾਹਟ ਦਿਖਾਉਣ ਲਈ ਇੱਕ ਮੰਚ ਨਿਰਦੇਸ਼ ਲਿਖੋ।|ਪਾਤਰ ਦਰਵਾਜ਼ੇ ਕੋਲ ਰੁਕਦਾ ਹੈ ਅਤੇ ਕੰਬਦੇ ਹੱਥ ਨਾਲ ਦਸਤਕ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਬਿਨਾਂ ਬੋਲੇ ਭਾਵ ਪ੍ਰਗਟ ਹੁੰਦਾ ਹੈ।
+ਚਿੱਠੀ|ਮਿੱਤਰ ਤੋਂ ਕਿਤਾਬ ਮੰਗਣ ਲਈ ਇੱਕ ਨਿਮਰ ਵਾਕ ਲਿਖੋ।|ਕੀ ਤੂੰ ਆਪਣੀ ਕਹਾਣੀਆਂ ਦੀ ਕਿਤਾਬ ਇੱਕ ਹਫ਼ਤੇ ਲਈ ਮੈਨੂੰ ਦੇ ਸਕਦਾ ਹੈਂ?
+Time cycle~Tala|In a repeating eight-beat cycle, count the first beats of the first three cycles from beat one.|The cycles begin at 1, 9 and 17. Add eight each time.
+Tempo|At 120 beats per minute, how long do 16 beats last?|Two beats occur per second. Sixteen beats occupy eight seconds.
+Graha|One phrase starts on beat one and another begins one beat later in a four-beat cycle. When does the second enter?|It enters on beat two. The entry point shifts while the length of the cycle remains four beats.
+Community~Group participation~Organisation|A class has three jobs and six volunteers. Suggest a plan that shares responsibility and allows checking.|Assign a pair to each job. One performs and one checks, then they exchange roles during the next round.
+Disciplines~Household resources|A family has one hour to prepare food and organise a study space. Which resources should be planned together?|Time, available people and equipment all matter. Parallel tasks can save time if they do not compete for the same equipment.
+Developmental stages|Why should a single examination score not be used to describe a child’s entire development?|The score samples a limited academic task. Social, emotional and physical development require other observations.
+Relationships|How can repeating a speaker’s main point help resolve a disagreement?|It lets the speaker correct misunderstandings before a response. Both people can then discuss the same concern.
+Food groups|Classify wheat, chickpeas and carrots into food groups.|Wheat is a cereal, chickpeas are pulses and carrots are vegetables.
+Textiles|Explain why two fabrics made from the same fibre can have different textures.|Yarn thickness, construction and finishing can differ. Fibre type alone does not determine surface texture.
+Home environment|A student’s desk is near a noisy doorway. Suggest a change and an observation to test it.|Move the desk away from the doorway and compare interruptions over equal study periods.
+Money|A notebook costs ₹35 and a pen costs ₹15. How does money help compare their values?|Both prices use the same unit of account. The notebook costs ₹20 more than the pen.
+Financial planning|A pupil saves ₹75 each week for eight weeks. Can the savings cover a ₹650 fee?|The total is ₹600. The pupil needs ₹50 more to cover the fee.
+Compositions~Percussion|A rhythm uses two four-beat phrases. What happens to the total beat count when the second phrase is repeated once more?|The first phrase lasts four beats and the second now lasts eight in total. The full sequence lasts twelve beats.
+اعلان|ایک اعلان میں مقام لکھنا کیوں ضروری ہے؟|مقام کے بغیر قاری کو معلوم نہیں ہوگا کہ تقریب میں شرکت کے لیے کہاں جانا ہے۔
+انٹرویو|سوال “کیا آپ پڑھتے ہیں؟” کو کھلے سوال میں بدلیے۔|آپ کس قسم کی کتابیں پڑھتے ہیں اور کیوں؟ اس سوال میں وضاحت کی گنجائش ہے۔
+Tourism impacts|How could a town reduce visitor congestion without closing its attractions?|Offer timed entry and publish less crowded visiting periods. Compare waiting times before and after the change.
+Writing|Write a short Sanskrit invitation asking a friend to come to school tomorrow.|मित्र, श्वः विद्यालयम् आगच्छ। The sentence addresses a friend and specifies the time and place.
+Grammar|Choose the correct verb for बालकौ, पठति or पठतः.|पठतः agrees with a dual subject. The sentence is बालकौ पठतः।
+Business transactions~Transaction effects|A business pays ₹300 owed to a supplier. How do assets and liabilities change?|Cash decreases by ₹300 and the amount due decreases by ₹300. Both sides of the accounting equation fall equally.
+Double entry~Entry preparation~Posting|Record a cash purchase of equipment for ₹2,000.|Debit Equipment ₹2,000 and credit Cash ₹2,000. Posting transfers the equal amounts to the respective ledger accounts.
+Cash book|Closing cash is ₹850 after receipts of ₹300 and payments of ₹150. Find the opening cash.|Reverse the movements. Opening cash is ₹850 − ₹300 + ₹150 = ₹700.
+Verification|A ₹450 debit is posted as ₹540 while the credit is correct. What difference appears in the trial balance?|Debits exceed credits by ₹90 because the debit was overstated by 540 − 450.
+Computer networks|Why might a school network use a shared folder for lesson files?|A centrally maintained copy reduces duplication and allows authorised users to access the same current resource.
+Civic identity|How can students participate in a decision about a shared library?|Collect suggestions from different classes and explain how the final decision addresses their needs. This links participation to shared responsibility.
+Selling~Marketing|Why ask customers how they use a bag before recommending its features?|A student carrying books may value strength while a traveller may prioritise weight. Use informs the recommendation.
+Unseen text|Read الكتاب على الطاولة. Where is the book?|على الطاولة means on the table. The preposition shows the spatial relationship.
+Gender and number|Give the feminine singular of معلّم and its regular feminine plural.|معلّمة is singular and معلّمات is plural. The endings indicate gender and number.
+Improvisation~Movement patterns|How could a performer show surprise without speaking?|Pause suddenly, widen the eyes and take a small step back. Timing and gesture combine to make the reaction visible.
+Noun forms|Compare the nominative forms стол and столы.|Стол refers to one table. Столы is plural, marked by the ending ы.
+Mathematics for AI|Two scores are 4 and 10. Give the first a weight of 0.75 and the second 0.25. Find the weighted score.|0.75 × 4 + 0.25 × 10 = 3 + 2.5 = 5.5.
+Probability|A fair six-sided die is rolled. What is the probability of a number greater than four?|The favourable outcomes are 5 and 6 out of six possibilities. The probability is 2/6 = 1/3.
+Linear algebra|Multiply the vector (2, −3) by the scalar 4.|Multiply each component by four to obtain (8, −12).
+Bases|Convert binary 10110 to decimal.|Add the nonzero place values 16, 4 and 2 to obtain 22.
+Solutions|Solve 4x + 3 = 19 and check the result.|Subtract 3 and divide by 4 to get x = 4. Substitution gives 16 + 3 = 19.
+Floor plans|A plan uses 1 cm for 3 m. What plan length represents a 12 m wall?|Divide the actual length by 3 m per centimetre. Draw a 4 cm line.

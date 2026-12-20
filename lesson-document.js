@@ -115,6 +115,7 @@ export function planContext({
     points,
     school: school || c.institution || "",
     reviewed: !!published && !translation,
+    localResource: !!published?.local,
     source: translation || published?.body || "",
     outcome: ch.outcome,
   };
@@ -463,7 +464,7 @@ function basePages(ctx, opts) {
         (i ? " (continued)" : ""),
       blocks: [[ctx.title, body]],
     }));
-    if (!ctx.reviewed && original.length) return original;
+    if ((!ctx.reviewed || ctx.localResource) && original.length) return original;
     return [...original, ...pages];
   }
   return pages;

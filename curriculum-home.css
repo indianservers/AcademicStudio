@@ -368,7 +368,7 @@ dialog.cxDrawer {
 .cxDrawer form [hidden] {
   display: none;
 }
-.cx :is(.readyHead, .tpTop) button[data-action="menu"] {
+.cx :is(.readyHead, .tpTop) button:is([data-action="menu"],[data-action="sharePage"]) {
   color: white;
   background: transparent;
   border: 1px solid #ffffff55;

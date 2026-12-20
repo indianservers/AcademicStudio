@@ -1,0 +1,1118 @@
+{
+ "Mathematics": {
+  "id": "932ea66d6fbfcefc-Mathematics",
+  "textbook": {
+   "Number System": [
+    "@chapter",
+    "Real numbers"
+   ],
+   "Introduction to Polynomials": [
+    "@chapter",
+    "Polynomial terms"
+   ],
+   "Sequences and Progressions": [
+    "@chapter",
+    "Patterns"
+   ],
+   "Exploring Algebraic Identities": [
+    "@chapter",
+    "Products"
+   ],
+   "Linear Equations in Two Variables": [
+    "@chapter",
+    "Solution sets"
+   ],
+   "Coordinate Geometry": [
+    "@chapter",
+    "Cartesian plane"
+   ],
+   "Introduction to Euclid’s Geometry": [
+    "@chapter",
+    "Deduction"
+   ],
+   "Lines and Angles": [
+    "@chapter",
+    "Transversals"
+   ],
+   "Triangles": [
+    "@chapter",
+    "Congruence"
+   ],
+   "Quadrilaterals": [
+    "@chapter",
+    "Parallelograms"
+   ],
+   "Circles": [
+    "@chapter",
+    "Chords"
+   ],
+   "Area and Perimeter": [
+    "@chapter",
+    "Triangles"
+   ],
+   "Surface Area and Volume": [
+    "@chapter",
+    "Solids"
+   ],
+   "Statistics": [
+    "@chapter",
+    "Data representation"
+   ],
+   "Introduction to Probability": [
+    "@chapter",
+    "Chance"
+   ]
+  }
+ },
+ "Science": {
+  "id": "ab19589aede5ad8b-Science",
+  "textbook": {
+   "Exploration: Entering the World of Secondary Science": [
+    "@chapter",
+    "Scientific reasoning"
+   ],
+   "Cell: The Building Block of Life": [
+    "@chapter",
+    "Cell structure",
+    "Transport"
+   ],
+   "Tissues in Action": [
+    "@chapter",
+    "Plant tissues",
+    "Animal tissues"
+   ],
+   "Describing Motion Around Us": [
+    "@chapter",
+    "Kinematics"
+   ],
+   "Exploring Mixtures and their Separation": [
+    "@chapter",
+    "Mixtures"
+   ],
+   "How Forces Affect Motion": [
+    "@chapter",
+    "Newton’s laws"
+   ],
+   "Work, Energy and Simple Machines": [
+    "@chapter",
+    "Mechanical energy",
+    "Machines"
+   ],
+   "Journey Inside the Atom": [
+    "@chapter",
+    "Atomic model"
+   ],
+   "Atomic Foundations of Matter": [
+    "@chapter",
+    "Chemical combination"
+   ],
+   "Sound Waves: Characteristics and Applications": [
+    "@chapter",
+    "Waves"
+   ],
+   "Reproduction: How Life Continues": [
+    "@chapter",
+    "Life cycles"
+   ],
+   "Patterns in Life: Diversity and Classification": [
+    "@chapter",
+    "Classification"
+   ],
+   "Earth as a System: Energy, Matter & Life": [
+    "@chapter",
+    "Earth systems"
+   ]
+  }
+ },
+ "English": {
+  "id": "bc533abf3af07cea-English",
+  "textbook": {
+   "Unit 1 · Learning and identity": [
+    "@chapter",
+    "How I Taught My Grandmother to Read",
+    "Bharat Our Land"
+   ],
+   "Unit 2 · Occupations": [
+    "@chapter",
+    "The Pot Maker",
+    "Gifts of Grace"
+   ],
+   "Unit 3 · Change": [
+    "@chapter",
+    "Winds of Change",
+    "Canvas of Soil"
+   ],
+   "Unit 4 · Memories": [
+    "@chapter",
+    "Vitamin-M",
+    "I Cannot Remember My Mother"
+   ],
+   "Unit 5 · Possibilities": [
+    "@chapter",
+    "The World of Limitless Possibilities",
+    "Nine Gold Medals"
+   ],
+   "Unit 6 · Music": [
+    "@chapter",
+    "Twin Melodies",
+    "A Friend Found in Music"
+   ],
+   "Unit 7 · Language": [
+    "@chapter",
+    "Carrier of Words",
+    "Words"
+   ],
+   "Unit 8 · Aspirations": [
+    "@chapter",
+    "Follow That Dream",
+    "Believe in Yourself"
+   ]
+  }
+ },
+ "Social Science": {
+  "id": "c81d9237b8e74d46-Social-Science",
+  "textbook": {
+   "Understanding Social Science": [
+    "@chapter",
+    "Social enquiry"
+   ],
+   "Shaping of the Earth’s Surface": [
+    "@chapter",
+    "Landforms"
+   ],
+   "Atmosphere and Climate": [
+    "@chapter",
+    "Atmospheric processes"
+   ],
+   "Early Humans and Beginning of Civilisation": [
+    "@chapter",
+    "Settlement"
+   ],
+   "State and Society up to 1000 CE": [
+    "@chapter",
+    "Political structures"
+   ],
+   "Democracy": [
+    "@chapter",
+    "Institutions"
+   ],
+   "Elections": [
+    "@chapter",
+    "Electoral process"
+   ],
+   "Building Blocks in Economics": [
+    "@chapter",
+    "Choice"
+   ],
+   "The Price Puzzle": [
+    "@chapter",
+    "Markets"
+   ],
+   "Oceans and Life": [
+    "@chapter",
+    "Ocean geography"
+   ],
+   "Life on Earth": [
+    "@chapter",
+    "Biosphere"
+   ],
+   "Resistance and Resilience (1000–1700 CE)": [
+    "@chapter",
+    "Historical change"
+   ],
+   "India and the World I": [
+    "@chapter",
+    "Cultural exchange"
+   ],
+   "Authority": [
+    "@chapter",
+    "Political authority"
+   ],
+   "From Ideas to Startups": [
+    "@chapter",
+    "Entrepreneurship"
+   ],
+   "Smart Ways to Manage Your Finances": [
+    "@chapter",
+    "Personal finance",
+    "Interest"
+   ]
+  }
+ },
+ "Hindi": {
+  "id": "cdcc2a4a06a7023c-Hindi",
+  "textbook": {
+   "अपठित बोध": [],
+   "व्यावहारिक व्याकरण": [],
+   "पाठ्यपुस्तक": [
+    "गद्य"
+   ],
+   "रचनात्मक लेखन": []
+  }
+ },
+ "Computer Applications": {
+  "id": "0d9f887a6b3a39ca-Computer-Applications",
+  "textbook": {
+   "Basics of Information Technology": [],
+   "Cyber Safety": [],
+   "Office Tools": [
+    "@chapter",
+    "Documents",
+    "Spreadsheets",
+    "Presentations"
+   ]
+  }
+ },
+ "Information Technology": {
+  "id": "a5f5416a7e2c65fe-Information-Technology",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · IT and ITeS": [
+    "@chapter",
+    "IT and ITeS"
+   ],
+   "Part B · Keyboarding": [
+    "@chapter",
+    "Keyboarding"
+   ],
+   "Part B · Digital documentation": [
+    "@chapter",
+    "Digital documentation"
+   ],
+   "Part B · Spreadsheets": [
+    "@chapter",
+    "Spreadsheets"
+   ],
+   "Part B · Presentations": [
+    "@chapter",
+    "Presentations"
+   ],
+   "Syllabus · page 1": [
+    "Digital documentation",
+    "Spreadsheets"
+   ],
+   "Syllabus · page 5": [
+    "Word processing"
+   ]
+  }
+ },
+ "Artificial Intelligence": {
+  "id": "fb9d13efca6fc287-Artificial-Intelligence",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · AI project cycle": [],
+   "Part B · Data literacy": [],
+   "Part B · Mathematics for AI": [],
+   "Part B · Generative AI": [],
+   "Part B · Python": [],
+   "Syllabus · page 1": [],
+   "Syllabus · page 3": [],
+   "Syllabus · page 5": [],
+   "Syllabus · page 6": [
+    "Spreadsheets"
+   ],
+   "Syllabus · page 8": [],
+   "Syllabus · page 10": [
+    "Triangles"
+   ],
+   "Syllabus · page 11": [],
+   "Syllabus · page 12": [],
+   "Syllabus · page 13": []
+  }
+ },
+ "Arabic": {
+  "id": "d9e649da8b812c87-Arabic",
+  "textbook": {
+   "القراءة": [],
+   "الكتابة": [],
+   "Grammar": []
+  }
+ },
+ "Art Education": {
+  "id": "e53934c6c73a5054-Art-Education",
+  "textbook": {
+   "Visual Arts": [],
+   "Music": [],
+   "Theatre": [],
+   "Dance and Movement": []
+  }
+ },
+ "Assamese": {
+  "id": "9abf0a4536e4ee8b-Assamese",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Bahasa Melayu": {
+  "id": "ea31449f302b2a45-Bahasa-Melayu",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Beauty And Wellness": {
+  "id": "7afd54f4c97b5c39-Beauty-And-Wellness",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Beauty and wellness": [
+    "@chapter",
+    "Beauty and wellness"
+   ],
+   "Part B · Nail care": [
+    "@chapter",
+    "Nail care"
+   ],
+   "Part B · Hair care": [
+    "@chapter",
+    "Hair care"
+   ]
+  }
+ },
+ "Bengali": {
+  "id": "2c40f9858d8b673e-Bengali",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Bhoti": {
+  "id": "5eecadbe21a43830-Bhoti",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Bhutia": {
+  "id": "6d486639df4f005b-Bhutia",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Bodo": {
+  "id": "c7cc92864eddd92d-Bodo",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": []
+  }
+ },
+ "Carnatic Music (Melodic Instruments)": {
+  "id": "72d52f3b7c580fa8-Carnatic-Music-Melodic-Instruments-",
+  "textbook": {
+   "2025–26 · Music history": [],
+   "2025–26 · Instrumental music": []
+  }
+ },
+ "Carnatic Music (Percussion Instruments)": {
+  "id": "3054e0aaf489ac7f-Carnatic-Music-Percussion-Instruments-",
+  "textbook": {
+   "2025–26 · Rhythmic vocabulary": [],
+   "2025–26 · Entry points": []
+  }
+ },
+ "Carnatic Music (Vocal)": {
+  "id": "151c5e37786d9d49-Carnatic-Music-Vocal-",
+  "textbook": {
+   "2025–26 · Carnatic music history": [],
+   "2025–26 · Vocal theory": []
+  }
+ },
+ "Dogri": {
+  "id": "e8c606c392ec5f91-Dogri",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Elements of Book Keeping & Accountancy": {
+  "id": "7f3e506bb84dbb4f-Elements-of-Book-Keeping-Accountancy",
+  "textbook": {
+   "Introduction to Book Keeping and Accounting": [],
+   "Accounting Equation": [],
+   "Nature of Accounts": [],
+   "Journal": [],
+   "Ledger": [],
+   "Cash Transactions": [],
+   "Trial Balance": []
+  }
+ },
+ "Elements of Business": {
+  "id": "22d880bf8bac6210-Elements-of-Business",
+  "textbook": {
+   "Fundamentals of Business Activities": [],
+   "Operative Activities in Business": [],
+   "Steps Involved in Establishing Business": [],
+   "Fundamental Areas of Business": []
+  }
+ },
+ "French": {
+  "id": "624f707f47b3e971-French",
+  "textbook": {
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Front Office Operations": {
+  "id": "73a1687cd059d8f1-Front-Office-Operations",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Tourism": [
+    "@chapter",
+    "Tourism"
+   ],
+   "Part B · Tourism impacts": [],
+   "Part B · Hotels": [
+    "@chapter",
+    "Hotels"
+   ]
+  }
+ },
+ "German": {
+  "id": "d2cb72345ea6e85b-German",
+  "textbook": {
+   "Communication": [],
+   "Listening": [],
+   "Writing": []
+  }
+ },
+ "Gujarati": {
+  "id": "1bc98f0b972c4bd4-Gujarati",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Gurung": {
+  "id": "f50e3ecfb93415e7-Gurung",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Hindustani Music (Melodic Instruments)": {
+  "id": "2649c8bd71b6cc4f-Hindustani-Music-Melodic-Instruments-",
+  "textbook": {
+   "2025–26 · Musical sound": [],
+   "2025–26 · Notes": []
+  }
+ },
+ "Hindustani Music (Percussion Instruments)": {
+  "id": "6817222c3dfde3d5-Hindustani-Music-Percussion-Instruments-",
+  "textbook": {
+   "2025–26 · Rhythmic cycles": [],
+   "2025–26 · Instrument structure": []
+  }
+ },
+ "Hindustani Music (Vocal)": {
+  "id": "14760ce65b0a09bf-Hindustani-Music-Vocal-",
+  "textbook": {
+   "2025–26 · Foundations of sound": [],
+   "2025–26 · Pitch": []
+  }
+ },
+ "Home Science": {
+  "id": "47a7cf7576f0b9b2-Home-Science",
+  "textbook": {
+   "Concept and Scope of Home Science": [],
+   "Human Growth and Development I": [],
+   "Family and Values": [],
+   "Food Nutrition and Health": [],
+   "Fibre and Fabric": [],
+   "Resource Management": [],
+   "Safety and Management of Emergencies": []
+  }
+ },
+ "Introduction To Financial Markets": {
+  "id": "636682d0ae15c569-Introduction-To-Financial-Markets",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Money": [],
+   "Part B · Financial planning": []
+  }
+ },
+ "Introduction To Tourism": {
+  "id": "c8d21e5ba24a6947-Introduction-To-Tourism",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Tourism": [
+    "@chapter",
+    "Tourism"
+   ],
+   "Part B · Tourism business": [],
+   "Part B · Tourism products": []
+  }
+ },
+ "Japanese": {
+  "id": "662ade4c9501df7c-Japanese",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Kannada": {
+  "id": "4711de9d590c9fd2-Kannada",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Kashmiri": {
+  "id": "78bdc864bb66bb94-Kashmiri",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Kaushal Vikas": {
+  "id": "3f79c9913f9f224a-Kaushal-Vikas",
+  "textbook": {
+   "Work with Life Forms": [
+    "@chapter",
+    "Local livelihoods"
+   ],
+   "Work with Machines and Materials": [
+    "@chapter",
+    "Design"
+   ],
+   "Work in Human Services": [
+    "@chapter",
+    "Service projects"
+   ]
+  }
+ },
+ "Kokborok": {
+  "id": "4d5b1de236e7f68c-Kokborok",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Konkani": {
+  "id": "50ed2e4c28bba637-Konkani",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Lepcha": {
+  "id": "9b4df26e6564c570-Lepcha",
+  "textbook": {
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Limboo": {
+  "id": "5250c612d7c62910-Limboo",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Grammar": []
+  }
+ },
+ "Maithili": {
+  "id": "9cacaad2795bb210-Maithili",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Malayalam": {
+  "id": "52bd7327c4352483-Malayalam",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Manipuri": {
+  "id": "46d2e390c169b1d2-Manipuri",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Marathi": {
+  "id": "0bb3bccb661439de-Marathi",
+  "textbook": {
+   "अक्षरभारती · गद्य": [],
+   "अक्षरभारती · पद्य": [],
+   "व्याकरण": [],
+   "लेखन": []
+  }
+ },
+ "Marketing And Sales": {
+  "id": "be69774bff334cfd-Marketing-And-Sales",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Markets": [
+    "@chapter",
+    "Markets"
+   ],
+   "Part B · Selling": [],
+   "Part B · Marketing": []
+  }
+ },
+ "Mathematics at Advanced Level": {
+  "id": "24cb27010ff2c138-Mathematics-at-Advanced-Level",
+  "textbook": {
+   "Sets": [],
+   "Logarithms": [],
+   "Relations and Functions": [],
+   "Coordinate Geometry": [],
+   "Combinatorics": [],
+   "Exploring Some More Progressions": []
+  }
+ },
+ "Mizo": {
+  "id": "81829d0f0c0ae68e-Mizo",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "National Cadet Corps (NCC)": {
+  "id": "b1242ed77956b5f0-National-Cadet-Corps-NCC-",
+  "textbook": {
+   "The NCC": [],
+   "National Integration": [],
+   "Civil Affairs": [],
+   "Adventure Training": []
+  }
+ },
+ "Nepali": {
+  "id": "94e6fcbf59340739-Nepali",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Odia": {
+  "id": "9bc3b9782dc87f5d-Odia",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Painting": {
+  "id": "13a4605cbfe93e69-Painting",
+  "textbook": {
+   "Visual Elements": [],
+   "Colour": [],
+   "Practical Composition": []
+  }
+ },
+ "Persian": {
+  "id": "0c8171707ff58005-Persian",
+  "textbook": {
+   "Reading": [],
+   "Writing": [],
+   "Translation": []
+  }
+ },
+ "Physical Education & Well Being": {
+  "id": "9703fb3905379ef9-Physical-Education-Well-Being",
+  "textbook": {
+   "Movement and fitness": [
+    "@chapter",
+    "Physical activity"
+   ],
+   "Games and teamwork": [
+    "@chapter",
+    "Group practice"
+   ],
+   "Well-being": [
+    "@chapter",
+    "Daily habits"
+   ]
+  }
+ },
+ "Punjabi": {
+  "id": "2fc3df41975105d2-Punjabi",
+  "textbook": {
+   "ਸਾਹਿਤ ਮਾਲਾ 9": [],
+   "ਵੰਨਗੀ 9": [],
+   "ਲਿਖਣ ਕਲਾ": []
+  }
+ },
+ "Rai": {
+  "id": "92a78f253af1cc01-Rai",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Retail": {
+  "id": "ff0efbdc07affe16-Retail",
+  "textbook": {
+   "Part A · Communication Skills": [
+    "@chapter",
+    "Communication channels"
+   ],
+   "Part A · Self-management Skills": [
+    "@chapter",
+    "Personal strengths"
+   ],
+   "Part A · Information and Communication Technology Skills": [
+    "@chapter",
+    "ICT basics"
+   ],
+   "Part A · Entrepreneurial Skills": [
+    "@chapter",
+    "Entrepreneurs"
+   ],
+   "Part A · Green Skills": [
+    "@chapter",
+    "Natural resources"
+   ],
+   "Part B · Retailing": [
+    "@chapter",
+    "Retailing"
+   ],
+   "Part B · Receiving goods": [
+    "@chapter",
+    "Receiving goods"
+   ],
+   "Part B · Customer service": [
+    "@chapter",
+    "Customer service"
+   ]
+  }
+ },
+ "Russian": {
+  "id": "f9d544028b5db5b2-Russian",
+  "textbook": {
+   "Reading comprehension": [],
+   "Composition": [],
+   "Grammar": []
+  }
+ },
+ "Sanskrit": {
+  "id": "76440b45e36c2723-Sanskrit",
+  "textbook": {
+   "अपठितावबोधनम्": [],
+   "रचनात्मककार्यम्": [],
+   "अनुप्रयुक्तव्याकरणम्": [],
+   "पठितावबोधनम्": [
+    "@chapter",
+    "Literature"
+   ]
+  }
+ },
+ "Santhali": {
+  "id": "d52c0e9f4f9470ab-Santhali",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Science at Advanced Level": {
+  "id": "2f78065cf205139e-Science-at-Advanced-Level",
+  "textbook": {
+   "Measurement – Foundation of Science": [],
+   "Understanding Motion through Experience": [],
+   "Newton’s Laws of Motion": [],
+   "The Geometry of Power – Advanced Simple Machines": [
+    "@chapter",
+    "Machines"
+   ],
+   "Work and Energy": [],
+   "Structure of Atom": [],
+   "Chemical Bonding": [],
+   "Mixtures and Separation of Mixtures": [
+    "@chapter",
+    "Classification"
+   ],
+   "Microscope and Microscopy": [],
+   "Engineering Life: Miracles in Biotechnology": []
+  }
+ },
+ "Sherpa": {
+  "id": "09a77a3abc2cecc9-Sherpa",
+  "textbook": {
+   "Reading": [],
+   "Writing": [],
+   "Grammar": [],
+   "Literature": []
+  }
+ },
+ "Sindhi": {
+  "id": "9a133956c3bf9ade-Sindhi",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Spanish": {
+  "id": "a7a4f9cc11fcf9aa-Spanish",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Oral language": []
+  }
+ },
+ "Tamang": {
+  "id": "f4f5abb58032bb9c-Tamang",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": []
+  }
+ },
+ "Tamil": {
+  "id": "1c203b9324368241-Tamil",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Tangkhul": {
+  "id": "d99ee5a7aaab9799-Tangkhul",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Telugu AP": {
+  "id": "d0738dd20b551016-Telugu-AP",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Telugu Telangana": {
+  "id": "f6e130e6591cae70-Telugu-Telangana",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": []
+  }
+ },
+ "Thai": {
+  "id": "fdf61ea57b9e0ceb-Thai",
+  "textbook": {
+   "Comprehension": [],
+   "Creative writing": [],
+   "Grammar": []
+  }
+ },
+ "Tibetan": {
+  "id": "6c4f6ab60b3eddb4-Tibetan",
+  "textbook": {
+   "Syllabus skills · Reading comprehension": [],
+   "Syllabus skills · Writing": [],
+   "Syllabus skills · Grammar": [],
+   "Syllabus skills · Literature": []
+  }
+ },
+ "Urdu": {
+  "id": "71f9b9c83a195d2a-Urdu",
+  "textbook": {
+   "مطالعہ": [],
+   "تحریر": [],
+   "ادب": []
+  }
+ },
+ "Vocational Education (Kaushal Vikas)": {
+  "id": "3f79c9913f9f224a-Vocational-Education-Kaushal-Vikas-",
+  "textbook": {
+   "Work with Life Forms": [
+    "@chapter",
+    "Local occupations"
+   ],
+   "Work with Machines and Materials": [
+    "@chapter",
+    "Project work"
+   ],
+   "Work in Human Services": []
+  }
+ }
+}

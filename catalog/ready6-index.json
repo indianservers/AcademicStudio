@@ -1,0 +1,32 @@
+{
+ "Mathematics": {
+  "id": "maths"
+ },
+ "Science": {
+  "id": "science"
+ },
+ "English": {
+  "id": "english"
+ },
+ "Social Science": {
+  "id": "social"
+ },
+ "Hindi": {
+  "id": "hindi"
+ },
+ "Arts": {
+  "id": "arts"
+ },
+ "Physical Education and Well Being": {
+  "id": "physical"
+ },
+ "Sanskrit": {
+  "id": "sanskrit"
+ },
+ "Urdu": {
+  "id": "urdu"
+ },
+ "Vocational Education": {
+  "id": "vocational"
+ }
+}

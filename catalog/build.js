@@ -1,5 +1,6 @@
 import { DatabaseSync } from "node:sqlite";
 import { writeFileSync } from "node:fs";
+import draftRows from "./jntuh-draft.json" with { type: "json" };
 import {
   collections,
   validate,
@@ -21,6 +22,7 @@ CREATE TABLE topics(id TEXT PRIMARY KEY,name TEXT UNIQUE NOT NULL);
 CREATE TABLE topic_aliases(alias TEXT PRIMARY KEY COLLATE NOCASE,topic_id TEXT REFERENCES topics);
 CREATE TABLE schoolMappings(id TEXT PRIMARY KEY,subject_id TEXT REFERENCES subjects,board TEXT,grade INTEGER,title TEXT,code TEXT,year TEXT,source TEXT,units TEXT);
 CREATE TABLE course_units(course_id TEXT REFERENCES courses,position INTEGER,name TEXT,topics TEXT,page INTEGER,PRIMARY KEY(course_id,position));
+CREATE TABLE course_unit_details(course_id TEXT,position INTEGER,details TEXT NOT NULL,PRIMARY KEY(course_id,position),FOREIGN KEY(course_id,position) REFERENCES course_units(course_id,position));
 CREATE TABLE school_tags(subject_id TEXT REFERENCES subjects,tag TEXT,PRIMARY KEY(subject_id,tag));
 CREATE TABLE school_topics(subject_id TEXT,band TEXT,topic_id TEXT,PRIMARY KEY(subject_id,band,topic_id),FOREIGN KEY(subject_id,topic_id) REFERENCES subject_topics);
 CREATE TABLE subject_topics(subject_id TEXT REFERENCES subjects,topic_id TEXT REFERENCES topics,status TEXT NOT NULL,PRIMARY KEY(subject_id,topic_id));
@@ -124,6 +126,8 @@ insert(
 );
 insert("schoolMappings",collections.schoolMappings.map(m => [m.id,m.subjectId,m.board,+m.grade,m.title,m.code,m.year,m.url,JSON.stringify(m.units)]));
 insert("course_units",courses.flatMap(c => (c.units || []).map((u,i) => [c.id,i+1,u.name,JSON.stringify(u.topics),u.page || c.detail])));
+insert("course_unit_details", courses.flatMap(c => (c.units || []).flatMap((u,i) =>
+  u.topicDetails?.length ? [[c.id, i+1, JSON.stringify(u.topicDetails)]] : [])));
 console.log(
   db
     .prepare(
@@ -152,18 +156,39 @@ const labels = (ids) => ids.map((t) => topicById.get(t)).join(" | ");
 // Count each mapping independently, including elective alternatives.
 // A topic hit alone does not establish complete unit coverage.
 const urls = new Map(sources.map(s => [s.id, s.url]));
+const draftById = new Map(draftRows.map(row => [row.id, row]));
+function structureLink(c) {
+  return urls.get(c.structureSource || c.source) + "#page=" + (c.structurePage || c.page);
+}
+const limitedScopes = new Set(["Course outcomes only", "Project requirements", "Assessment requirements", "Activity categories", "Project options", "Course outline"]);
+function reviewPriority(c) {
+  if (/^JNTU[KH]$/.test(c.university) && /^(CSE|ECE|AI\s*&\s*DS)$/.test(c.branch)) return 0;
+  if (c.programme === "B.Sc" && c.branch === "Computer Science") return 1;
+  return /^JNTU[KH]$/.test(c.university) ? 2 : 3;
+}
+csv("pending-subjects", [
+  ["University", "Programme", "Branch", "Regulation", "Semester", "Subject", "Code", "Role", "Course structure PDF", "Draft only", "Mapping ID"],
+  ...courses.filter(c => !c.units?.length)
+    .sort((a,b) => reviewPriority(a) - reviewPriority(b) ||
+      a.university.localeCompare(b.university) || a.branch.localeCompare(b.branch) || a.semester - b.semester)
+    .map(c => [c.university, c.programme, c.branch, c.regulation, c.semester, c.title, c.code,
+      c.role, structureLink(c), draftById.get(c.id)?.url || "", c.id]),
+]);
 csv("syllabus-review", [
-  ["Institution", "Regulation or year", "Programme", "Branch or class", "Semester", "Subject", "Code", "Role", "Evidence", "Sections", "Distinct topics", "Source", "Mapping ID"],
+  ["Institution", "Regulation or year", "Programme", "Branch or class", "Semester", "Subject", "Code", "Role", "Evidence", "Sections", "Distinct topics", "Source", "Mapping ID", "Draft sections", "Draft PDF", "Course structure PDF", "Alternate detail title"],
   ...[...courses, ...collections.schoolMappings].map(m => {
     const units = m.units || [];
     const topics = new Set(units.flatMap(u => u.topics));
-    const status = !units.length ? "No sections" :
+    const draft = draftById.get(m.id);
+    const status = !units.length ? "No sections" : limitedScopes.has(m.scope) ? m.scope :
       units.every(u => /^(Syllabus concepts|Practical concepts|Syllabus · page)/.test(u.name))
         ? "Keywords only" : "Sections mapped";
     return [m.university || m.board, m.regulation || m.year, m.programme || "School",
       m.branch || m.grade, m.semester, m.title, m.code, m.role || m.group,
       status, units.length, topics.size,
-      m.url || urls.get(m.source) + "#page=" + (m.detail || m.page), m.id];
+      m.url || urls.get(m.source) + "#page=" + (m.detail || m.page), m.id,
+      draft?.units.length || "", draft ? draft.url + "#page=" + draft.units[0].page : "",
+      m.university ? structureLink(m) : "", m.detailTitle || ""];
   }),
 ]);
 const semesters = Array.from({ length: 8 }, (_, i) => i + 1);
@@ -291,6 +316,7 @@ csv("university-mappings", [
     "Coverage",
     "Extracted topic tags",
     "Source",
+    "Course structure PDF",
   ],
   ...courses.map((c) => [
     c.subjectId,
@@ -306,6 +332,7 @@ csv("university-mappings", [
     c.role,
     c.scope,
     c.topics.map((t) => topicById.get(t)).join(" | "),
-    sources.find((s) => s.id === c.source).url + "#page=" + c.page,
+    urls.get(c.source) + "#page=" + (c.detail || c.page),
+    structureLink(c),
   ]),
 ]);

@@ -1,0 +1,424 @@
+{
+  "fecu101": {
+    "science": 1
+  },
+  "fecu102": {
+    "habitat": 19,
+    "leaf": 9,
+    "root": 10
+  },
+  "fecu103": {
+    "balanced": 17,
+    "food miles": 20,
+    "millet": 19,
+    "nutrient": 17,
+    "test": 17
+  },
+  "fecu104": {
+    "direction": 6,
+    "magnet": 4,
+    "pole": 14
+  },
+  "fecu105": {
+    "curved": 9,
+    "length": 3,
+    "motion": 18,
+    "unit": 4
+  },
+  "fecu106": {
+    "mass": 15,
+    "material": 21,
+    "soluble": 11
+  },
+  "fecu107": {
+    "temperature": 6,
+    "thermometer": 9
+  },
+  "fecu108": {
+    "cooling": 14,
+    "evaporation": 3,
+    "water cycle": 17
+  },
+  "fecu109": {
+    "filtration": 17,
+    "sedimentation": 8,
+    "separation": 19,
+    "winnowing": 4
+  },
+  "fecu110": {
+    "frog": 19,
+    "germination": 8,
+    "life cycle": 14,
+    "living": 2
+  },
+  "fecu111": {
+    "air": 3,
+    "forest": 11,
+    "fossil": 17,
+    "resource": 20,
+    "sun": 9
+  },
+  "fecu112": {
+    "galaxy": 17,
+    "solar system": 16,
+    "star": 3
+  },
+  "fees101": {
+    "1": 1,
+    "latitude": 14,
+    "scale": 10,
+    "time": 21
+  },
+  "fees102": {
+    "continent": 9,
+    "ocean": 5
+  },
+  "fees103": {
+    "plain": 13,
+    "plateau": 11
+  },
+  "fees104": {
+    "bce": 7,
+    "source": 9
+  },
+  "fees105": {
+    "bharat": 4
+  },
+  "fees106": {
+    "drain": 10,
+    "trade": 14
+  },
+  "fees107": {
+    "buddh": 19,
+    "jain": 11,
+    "oral": 3,
+    "veda": 2
+  },
+  "fees108": {
+    "diversity": 2
+  },
+  "fees109": {
+    "family": 1
+  },
+  "fees110": {
+    "government": 8,
+    "level": 7
+  },
+  "fees111": {
+    "district": 7,
+    "panchayat": 5
+  },
+  "fees112": {
+    "urban": 3
+  },
+  "fees113": {
+    "value": 7,
+    "work": 7
+  },
+  "fees114": {
+    "sector": 2
+  },
+  "fegp101": {
+    "odd": 7,
+    "sequence": 17,
+    "shape": 11
+  },
+  "fegp102": {
+    "angle": 51,
+    "protractor": 28,
+    "segment": 2
+  },
+  "fegp103": {
+    "clock": 10,
+    "kaprekar": 8,
+    "palindrome": 7,
+    "supercell": 22
+  },
+  "fegp104": {
+    "bar graph": 44,
+    "pictograph": 10,
+    "tally": 3
+  },
+  "fegp105": {
+    "co-prime": 10,
+    "common": 25,
+    "factor": 16,
+    "prime": 16
+  },
+  "fegp106": {
+    "perimeter": 17,
+    "triangle": 15
+  },
+  "fegp107": {
+    "addition": 16,
+    "fraction": 36,
+    "mixed": 12
+  },
+  "fegp108": {
+    "compass": 2,
+    "rectangle": 7
+  },
+  "fegp109": {
+    "rotation": 15,
+    "symmetry": 22
+  },
+  "fegp110": {
+    "integer": 25,
+    "token": 15
+  },
+  "fekb101": {
+    "3": 3
+  },
+  "fekb102": {
+    "1": 1
+  },
+  "fekb103": {
+    "3": 3
+  },
+  "fekb104": {
+    "1": 1
+  },
+  "fekb105": {
+    "3": 3
+  },
+  "fekb106": {
+    "1": 1
+  },
+  "fekr101": {
+    "3": 3
+  },
+  "fekr102": {
+    "1": 1
+  },
+  "fekr103": {
+    "1": 1
+  },
+  "fekr104": {
+    "1": 1
+  },
+  "fekr105": {
+    "1": 1
+  },
+  "fekr106": {
+    "3": 3
+  },
+  "fekr107": {
+    "1": 1
+  },
+  "fekr108": {
+    "1": 1
+  },
+  "fekr109": {
+    "1": 1
+  },
+  "fekr110": {
+    "1": 1
+  },
+  "fekr111": {
+    "1": 1
+  },
+  "fekr112": {
+    "3": 3
+  },
+  "fekr113": {
+    "1": 1
+  },
+  "fekr114": {
+    "1": 1
+  },
+  "fekr115": {
+    "1": 1
+  },
+  "fekr116": {
+    "3": 3
+  },
+  "fekr117": {
+    "1": 1
+  },
+  "fekr118": {
+    "1": 1
+  },
+  "fekr119": {
+    "1": 1
+  },
+  "fekr120": {
+    "1": 1
+  },
+  "fekr121": {
+    "1": 1
+  },
+  "fekr122": {
+    "1": 1
+  },
+  "feky101": {
+    "1": 1
+  },
+  "feky102": {
+    "1": 1
+  },
+  "feky103": {
+    "1": 1
+  },
+  "feky104": {
+    "1": 1
+  },
+  "feky105": {
+    "1": 1,
+    "breath": 49
+  },
+  "fepr101": {
+    "13": 13,
+    "21": 21,
+    "3": 3
+  },
+  "fepr102": {
+    "15": 15,
+    "2": 2,
+    "23": 23
+  },
+  "fepr103": {
+    "1": 1,
+    "12": 12,
+    "20": 20
+  },
+  "fepr104": {
+    "14": 14,
+    "20": 20,
+    "3": 3
+  },
+  "fepr105": {
+    "12": 12,
+    "22": 22,
+    "3": 3,
+    "30": 30
+  },
+  "fhml101": {
+    "1": 1
+  },
+  "fhml102": {
+    "2": 2
+  },
+  "fhml103": {
+    "1": 1
+  },
+  "fhml104": {
+    "1": 1
+  },
+  "fhml105": {
+    "1": 1
+  },
+  "fhml106": {
+    "1": 1
+  },
+  "fhml107": {
+    "1": 1
+  },
+  "fhml108": {
+    "1": 1
+  },
+  "fhml109": {
+    "1": 1
+  },
+  "fhml110": {
+    "1": 1
+  },
+  "fhml111": {
+    "1": 1
+  },
+  "fhml112": {
+    "1": 1
+  },
+  "fhml113": {
+    "1": 1
+  },
+  "fsde101": {
+    "1": 1
+  },
+  "fsde102": {
+    "1": 1
+  },
+  "fsde103": {
+    "1": 1
+  },
+  "fsde104": {
+    "1": 1
+  },
+  "fsde105": {
+    "1": 1
+  },
+  "fsde106": {
+    "1": 1
+  },
+  "fsde107": {
+    "1": 1
+  },
+  "fsde108": {
+    "1": 1
+  },
+  "fsde109": {
+    "1": 1
+  },
+  "fsde110": {
+    "2": 2
+  },
+  "fsde111": {
+    "1": 1
+  },
+  "fsde112": {
+    "1": 1
+  },
+  "fsde113": {
+    "2": 2
+  },
+  "fsde114": {
+    "1": 1
+  },
+  "fsde115": {
+    "1": 1
+  },
+  "fsde116": {
+    "2": 2
+  },
+  "fuky101": {
+    "1": 1
+  },
+  "fuky102": {
+    "1": 1
+  },
+  "fuky103": {
+    "1": 1
+  },
+  "fuky104": {
+    "1": 1
+  },
+  "fuky105": {
+    "1": 1
+  },
+  "fuky106": {
+    "1": 1
+  },
+  "fuky107": {
+    "1": 1
+  },
+  "fuky108": {
+    "1": 1
+  },
+  "fuky109": {
+    "1": 1
+  },
+  "fuky110": {
+    "1": 1
+  },
+  "fuky111": {
+    "1": 1
+  },
+  "fuky112": {
+    "1": 1
+  },
+  "fuky113": {
+    "1": 1
+  },
+  "fuky114": {
+    "1": 1
+  }
+}
