@@ -25,10 +25,11 @@ def download_ranges(url, pending):
 cache = pathlib.Path(tempfile.gettempdir()) / 'studio-ncert10'
 cache.mkdir(exist_ok=True)
 def fetch(code):
-    url = 'https://ncert.nic.in/textbook/pdf/'+code+'.pdf'
+    section = 'vocational' if code[:5] in {'iees1','ieeo1','ievc1','ieva1','ievt1'} else 'textbook'
+    url = f'https://ncert.nic.in/{section}/pdf/{code}.pdf'
     file = cache/(code+'.pdf')
     if not file.exists() or b'%%EOF' not in file.read_bytes()[-512:]:
-        pending=file.with_suffix('.part')
+        pending=file.with_suffix('.'+section+'.part')
         if '--class9' in sys.argv:
             download_ranges(url,pending)
         else:
