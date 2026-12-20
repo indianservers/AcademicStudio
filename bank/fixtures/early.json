@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Which picture is a red circle? 🔴 🟩",
+    "answer": "🔴",
+    "type": "Picture matching",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · early"
+  },
+  {
+    "text": "How many sides does a triangle have?",
+    "answer": "Three",
+    "type": "Oral prompt",
+    "options": [],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · early"
+  },
+  {
+    "text": "त्रिभुज की कितनी भुजाएँ हैं?",
+    "answer": "तीन",
+    "type": "Oral prompt",
+    "options": [],
+    "marks": 3,
+    "language": "Hindi",
+    "level": "Hard",
+    "exam": "Synthetic practice · early"
+  }
+]

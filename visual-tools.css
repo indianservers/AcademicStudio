@@ -1,0 +1,278 @@
+.visual {
+  min-width: 0;
+  --ink: #1263ae;
+}
+.visual [hidden] {
+  display: none !important;
+}
+.vhead,
+.vmodes,
+.vcontrols {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.vhead > div {
+  margin-right: auto;
+}
+.vhead h1 {
+  margin: 0;
+}
+.vhead select {
+  max-width: 230px;
+}
+.visual small {
+  color: #586587;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+}
+.vmodes {
+  margin: 20px 0;
+}
+.visual button {
+  padding: 9px 12px;
+  font-size: 13px;
+  white-space: normal;
+}
+.visual [aria-pressed="true"] {
+  color: white;
+  background: #5140bf;
+}
+.vwork {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+  gap: 14px;
+}
+.vedit,
+#vpaper,
+#vlabs {
+  padding: 16px;
+  border: 1px solid #dfe4ef;
+  background: white;
+  border-radius: 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.vedit {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: start;
+}
+.visual label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.visual :is(input, textarea, select) {
+  width: 100%;
+  min-width: 0;
+  margin-top: 5px;
+}
+.visual textarea {
+  height: 215px;
+  resize: vertical;
+}
+.vright {
+  min-width: 0;
+}
+#vpaper h2,
+#vlabs h2 {
+  font-size: 23px;
+  margin: 16px 0;
+  color: var(--ink);
+}
+#vlabs {
+  margin-top: 14px;
+}
+#vlabs a {
+  display: inline-block;
+  padding: 8px;
+  margin: 3px;
+  background: #eef4ff;
+  color: #2453a2;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.vgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 12px;
+}
+.vgrid > div,
+.vflow > div,
+.vtime > div,
+.vbar {
+  padding: 18px;
+  background: color-mix(in srgb, var(--ink) 7%, white);
+  border-radius: 12px;
+  break-inside: avoid;
+}
+.vgrid em {
+  font: 700 32px/1 sans-serif;
+  color: var(--ink);
+}
+.vgrid > div:nth-child(3n + 2) {
+  background: #e4f8ef;
+}
+.vgrid > div:nth-child(3n) {
+  background: #fff1dc;
+}
+.vtime {
+  margin-left: 10px;
+  padding-left: 22px;
+  border-left: 3px solid var(--ink);
+}
+.vtime > div {
+  position: relative;
+  margin-bottom: 14px;
+}
+.vtime > div:before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  top: 22px;
+  border-radius: 50%;
+  background: var(--ink);
+  width: 13px;
+  height: 13px;
+}
+.vtime strong {
+  display: block;
+  color: var(--ink);
+}
+.vbar {
+  margin-top: 10px;
+}
+.vbar summary {
+  cursor: pointer;
+}
+.vbar b {
+  float: right;
+}
+.vbar i {
+  display: block;
+  height: 14px;
+  background: var(--ink);
+  border-radius: 6px;
+  margin: 8px 0;
+}
+#vpaper table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+#vpaper :is(th, td) {
+  text-align: left;
+  padding: 12px;
+  border: 1px solid #dfe4ef;
+  white-space: normal;
+}
+#vpaper thead th {
+  color: white;
+  background: var(--ink);
+}
+.vcontrols {
+  margin-top: 10px;
+}
+.vcontrols button {
+  padding: 6px 9px;
+}
+.vnote {
+  font-size: 12px;
+  margin: 10px 0;
+}
+.vcanvas {
+  position: relative;
+  height: clamp(440px, 58vh, 800px);
+  overflow: hidden;
+  touch-action: none;
+  background:
+    radial-gradient(#d5deed 1px, transparent 1px) 0 0/18px 18px,
+    #f9fbff;
+  border-radius: 12px;
+  cursor: grab;
+  user-select: none;
+}
+.vworld,
+.vworld svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.vworld text {
+  cursor: pointer;
+  fill: #334467;
+  stroke: white;
+  stroke-width: 5;
+  paint-order: stroke;
+  text-anchor: middle;
+  font-weight: bold;
+}
+.vnode {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--branch);
+  border-radius: 14px;
+  background: white;
+  color: #223453;
+  font:
+    bold 14px/18px "Segoe UI",
+    sans-serif;
+  text-align: center;
+  width: 156px;
+  height: 58px;
+  overflow: auto;
+  display: grid;
+  align-items: safe center;
+  padding: 5px;
+  cursor: move;
+  box-shadow: 0 4px 8px #23366610;
+  overflow-wrap: anywhere;
+}
+.vnode.vroot {
+  background: #24345c;
+  color: white;
+  border-color: #24345c;
+}
+.vdecision {
+  background: #fff0ce;
+  border-style: dashed;
+  border-radius: 40px;
+}
+.vselected {
+  outline: 3px solid #9cbaff;
+  outline-offset: 3px;
+}
+.vnode[contenteditable="true"] {
+  user-select: text;
+  cursor: text;
+}
+@media (max-width: 1000px) {
+  .vwork {
+    grid-template-columns: 100%;
+  }
+  .vdiagram .vedit {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media print {
+  .visual :is(.vhead, .vmodes, .vedit, .vcontrols, .vnote, #vlabs, .vfilter) {
+    display: none !important;
+  }
+  .visual .vwork {
+    display: block;
+  }
+  .visual * {
+    print-color-adjust: exact;
+  }
+  .vselected {
+    outline: none;
+  }
+  .visual #vpaper {
+    border: none;
+  }
+}

@@ -1,3 +1,61 @@
+import { mountBank } from "./bank/ui.js";
+import { migrate, display } from "./bank/model.js";
+import { available } from "./bank/service.js";
+let bankState = {};
+import { explorer } from "./brain/explorer.js";
+import "./brain/explorer.css";
+let graphState = {};
+import { mountBrain } from "./brain/studio.js";
+let brainSession = {},
+  disposeBrain,
+  chunkOrdinal;
+document.addEventListener("keydown", (e) => {
+  if (document.querySelector(".mm")) return;
+  if (
+    (e.ctrlKey || e.metaKey) &&
+    e.key.toLowerCase() === "k" &&
+    !modal.open &&
+    db
+  ) {
+    e.preventDefault();
+    brainSession = {};
+    page = 14;
+    render();
+  }
+});
+import { renderLibrary } from "./brain/library.js";
+import {
+  cache,
+  kinds,
+  jobFor,
+  fingerprint,
+  newSource,
+  reviewUnits,
+  localEvidence,
+} from "./brain/sources.js";
+import { mountTools } from "./visual-tools.js";
+import "@fontsource-variable/inter/index.css";
+import { publish } from "./ingest";
+import {
+  House,
+  BrainCircuit,
+  Layers,
+  CloudUpload,
+  Landmark,
+  Folder,
+  Activity,
+  BookMarked,
+  Network,
+  FlaskConical,
+  ShieldCheck,
+  ChartColumn,
+  ChevronRight,
+  Search,
+  PanelLeft,
+  History,
+  Zap,
+  CircleHelp,
+} from "lucide";
 import {
   createIcons,
   GraduationCap,
@@ -27,6 +85,24 @@ import {
 } from "./curriculum.js";
 
 const icons = {
+  House,
+  BrainCircuit,
+  Layers,
+  CloudUpload,
+  Landmark,
+  Folder,
+  Activity,
+  BookMarked,
+  Network,
+  FlaskConical,
+  ShieldCheck,
+  ChartColumn,
+  ChevronRight,
+  Search,
+  PanelLeft,
+  History,
+  Zap,
+  CircleHelp,
   GraduationCap,
   LayoutDashboard,
   BookOpen,
@@ -67,6 +143,10 @@ const levels = ["Easy", "Medium", "Hard"],
     "Numerical",
     "Diagram",
     "Case study",
+    "Oral prompt",
+    "Observation",
+    "Practical task",
+    "Research analysis",
   ],
   bloom = ["Remember", "Understand", "Apply", "Analyze", "Evaluate", "Create"];
 const $ = (s) => document.querySelector(s),
@@ -174,30 +254,56 @@ let db,
   focus = "",
   doc,
   keyView = false;
-const key = "academic-studio-v1",
-  env = import.meta.env;
-const config = {
-  apiKey: env.VITE_FIREBASE_API_KEY,
-  authDomain: env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: env.VITE_FIREBASE_PROJECT_ID,
-  appId: env.VITE_FIREBASE_APP_ID,
-};
+const key = "academic-studio-v1";
+
+let scope = "",
+  segment = 0,
+  src = 0,
+  pos = 0,
+  topic = 0,
+  query = "";
+
+const seg = (x) => x.segment || (db.kind === "School" ? "School" : "Degree");
+const sources = (x) => x.sources || [];
 async function start() {
-  if (Object.values(config).every(Boolean))
-    cloud = await (await import("./cloud")).connect(config);
+  cloud = await (await import("./cloud")).connect();
   const raw = cloud?.user ? await cloud.read() : localStorage.getItem(key);
-  db = raw ? JSON.parse(raw) : sample();
+  db = migrate(raw ? JSON.parse(raw) : initial());
   render();
 }
 let queue = Promise.resolve();
 function save() {
-  const data = JSON.stringify(db);
+  if (cloud.role === "Viewer") {
+    render();
+    return;
+  }
+  db.activity = [
+    {
+      date: new Date().toISOString(),
+      subject: db.courses[index].subject,
+      label:
+        pages[page] ||
+        {
+          9: "Syllabus review",
+          10: "Knowledge map",
+          11: "Lesson studio",
+          12: "Tools",
+          13: "Source library",
+          14: "Knowledge Studio",
+          15: "Academic graph",
+        }[page],
+    },
+    ...(db.activity || []),
+  ].slice(0, 50);
+  const data = JSON.stringify(migrate(db));
   queue = queue
     .then(() =>
       cloud?.user ? cloud.write(data) : localStorage.setItem(key, data),
     )
     .catch(() =>
-      alert("Save failed. Check your storage or connection before leaving."),
+      alert(
+        "Save failed. Check permissions, workspace size or concurrent changes. Export a backup before reloading.",
+      ),
     );
   render();
 }
@@ -219,91 +325,20 @@ const tile = (i, s) =>
 const list = (arr, fn) =>
   arr.map(fn).join("") || '<p class="item">Nothing here yet.</p>';
 function render() {
+  disposeBrain?.();
+  disposeBrain = null;
+  if (page !== 14) brainSession = {};
+  if (page !== 15) graphState = {};
   c = db.courses[index];
-  [unit, staff, subject, grade, term, section, outcome] =
-    db.kind === "School"
-      ? [
-          "Chapter",
-          "Teacher",
-          "Subject",
-          "Class",
-          "Term",
-          "Section",
-          "Learning outcomes",
-        ]
-      : [
-          "Unit",
-          "Faculty",
-          "Course",
-          "Programme",
-          "Semester",
-          "Batch",
-          "COs / POs",
-        ];
-  $("aside").innerHTML =
-    '<div class="brand"><span class="icon">' +
-    icon("GraduationCap") +
-    "</span>Academic Studio</div>" +
-    pages
-      .map(
-        (p, i) =>
-          (i === 1
-            ? "<small>CURRICULUM</small>"
-            : i === 4
-              ? "<small>ASSESSMENT</small>"
-              : i === 7
-                ? "<small>INSIGHTS</small>"
-                : i === 8
-                  ? '<div class="bottom"></div>'
-                  : "") +
-          btn(p, "go:" + i, symbols[i], page === i ? "active" : ""),
-      )
-      .join("") +
-    "<small>" +
-    (cloud?.user ? "FIREBASE" : "BROWSER STORAGE") +
-    "</small>";
-  $("header").innerHTML =
-    '<button id="menu" data-action="menu">' +
-    icon("Menu") +
-    "</button><strong>" +
-    esc(db.name) +
-    " &nbsp; · &nbsp; " +
-    esc(db.year) +
-    '</strong><select aria-label="Current course" id="course">' +
-    db.courses
-      .map(
-        (x, i) =>
-          `<option value="${i}" ${i === index ? "selected" : ""}>${esc(grade + " " + x.grade + " " + x.section + " · " + x.subject + " · " + term + " " + x.term)}</option>`,
-      )
-      .join("") +
-    "</select>" +
-    btn(
-      c.teacher
-        .split(" ")
-        .map((t) => t[0])
-        .join("")
-        .slice(0, 2),
-      "go:8",
-      "",
-      "icon",
-    );
-  $("#course").onchange = (e) => {
-    index = +e.target.value;
-    focus = "";
-    doc = null;
-    render();
-  };
+  [unit, staff, subject, grade, term, section, outcome] = hierarchy({
+    ...c,
+    segment: seg(c),
+  });
+  shell();
   const ch = c.chapters,
     qs = c.questions,
     ready = qs.filter((q) => q.approved),
     late = ch.filter((x) => x.date < day() && pct(x) < 100);
-  const bars = list(
-    ch,
-    (x, i) =>
-      '<div class="item">' +
-      row("<b>" + esc(x.name) + "</b>", pct(x) + "%") +
-      `<div class="track"><div style="width:${pct(x)}%;background:${colors[i % 5]}"></div></div></div>`,
-  );
   const stats =
     '<div class="grid stats">' +
     ["Syllabus covered", "Lessons planned", "Bank questions", "Papers created"]
@@ -327,28 +362,14 @@ function render() {
   const heading = (...actions) =>
     row("<h1>" + pages[page] + "</h1>", row(actions.join("")));
   let html = "";
-  if (!page)
-    html =
-      `<div class="hero"><h1>Welcome, ${esc(c.teacher.split(" ")[0])}!</h1><p>Plan. Teach. Practice. Assess.</p>${primary("Create new", "new")}</div>` +
-      stats +
-      '<div class="grid split">' +
-      card(
-        title("Syllabus progress", btn("View tracker", "go:2", "", "link")) +
-          bars,
-      ) +
-      card(
-        title("Upcoming lessons", btn("View all", "go:3", "", "link")) +
-          list(
-            c.lessons
-              .filter((l) => !l.done && l.date >= day())
-              .sort((a, b) => a.date.localeCompare(b.date))
-              .slice(0, 5),
-            (l) =>
-              item(info(l.chapter, l.periods + " period(s)"), badge(l.date)),
-          ) +
-          item(btn("Plan a lesson", "lesson", "Plus", "link"), ""),
-      ) +
-      "</div>";
+  if (!page) html = dashboard();
+  if (page === 9) html = builder();
+  if (page === 10) html = brain();
+  if (page === 11) html = planner();
+  if (page === 15) html = '<div class="explorer"></div>';
+  if (page === 14) html = '<div class="brainStudio"></div>';
+  if (page === 13) html = '<div class="libRoot"></div>';
+  if (page === 12) html = '<div class="visual print"></div>';
   if (page === 1 || page === 2)
     html =
       heading(primary("Add " + unit.toLowerCase(), "chapter")) +
@@ -380,7 +401,8 @@ function render() {
             ),
         ),
       );
-  if (page === 3 || page === 4) {
+  if (page === 4) html = '<div class="bank"></div>';
+  if (page === 3) {
     const bank = page === 4;
     html =
       heading(
@@ -528,8 +550,110 @@ function render() {
           ) +
           item("Remove all current data", btn("Start fresh", "reset")),
       );
+  if (page === 8) html += account();
+  if (page === 5 && doc) html = paperView();
   main.innerHTML = "<section>" + html + "</section>";
   paint();
+  bindViews();
+  if (page === 4) {
+    if (bankState.course !== c.bankId) bankState = { course: c.bankId };
+    mountBank($(".bank"), {
+      c,
+      cloud,
+      esc,
+      field,
+      form,
+      save,
+      state: bankState,
+    });
+  } else bankState = {};
+  if (page === 15)
+    disposeBrain = explorer($(".explorer"), {
+      db,
+      cloud,
+      index,
+      state: graphState,
+      esc,
+      setCourse: (ci) => {
+        index = ci;
+        c = db.courses[ci];
+        shell();
+        paint();
+      },
+      save: (state, ci) => {
+        index = ci;
+        graphState = state;
+        save();
+      },
+      open: (node, si, ordinal) => {
+        index = node.ci;
+        src = si ?? 0;
+        pos = node.xi;
+        topic = node.ti;
+        chunkOrdinal = ordinal;
+        brainSession = { view: "studio", ci: index, xi: pos, ti: topic };
+        page = si === undefined ? 14 : 13;
+        render();
+      },
+    });
+  if (page === 14)
+    disposeBrain = mountBrain($(".brainStudio"), {
+      db,
+      cloud,
+      index,
+      esc,
+      initial: brainSession,
+      save: (state) => {
+        brainSession = state;
+        save();
+      },
+      navigate: (d) => {
+        index = d.ci;
+        src = d.si ?? 0;
+        pos = d.xi ?? 0;
+        topic = 0;
+        focus = query = "";
+        chunkOrdinal = d.ordinal;
+        page = d.si != null ? 13 : d.type === "Lesson" ? 3 : 10;
+        render();
+      },
+    });
+  if (page === 13)
+    renderLibrary($(".libRoot"), {
+      course: c,
+      cloud,
+      esc,
+      select: selectSource,
+      refresh: refreshJob,
+      upload: () => uploadSource(false),
+      initial: src,
+      chunkOrdinal,
+    });
+  chunkOrdinal = undefined;
+  if (page === 12)
+    mountTools(
+      main.querySelector(".visual"),
+      c,
+      esc,
+      cloud.role === "Viewer" ? null : save,
+    );
+  if (page === 12) {
+    const launch = document.createElement("button");
+    launch.className = "primary";
+    launch.textContent = "Mind Mapping Canvas";
+    main.querySelector(".vhead").append(launch);
+    launch.onclick = async () => {
+      launch.disabled = true;
+      try {
+        await queue;
+        if (!cloud.user && !localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(db));
+        const {openMind} = await import("./mind-mapping/studio.js");
+        await openMind({db,c,cloud,save});
+      } catch (error) {
+        alert(error.message);
+      } finally { launch.disabled = false; }
+    };
+  }
   if ($("#filter"))
     $("#filter").onchange = (e) => {
       focus = e.target.value;
@@ -566,19 +690,25 @@ function form(label, body, callback, submit = "Save") {
     "</form>";
   modal.showModal();
   paint();
-  $("form").onsubmit = async (e) => {
+  $("dialog form").onsubmit = async (e) => {
     e.preventDefault();
     const button = e.submitter;
     button.disabled = true;
+    const prevent = (e) => e.preventDefault();
+    modal.addEventListener("cancel", prevent);
+    const close = $("dialog [data-action=close]");
+    close.disabled = true;
     try {
       const data = Object.fromEntries(new FormData(e.target));
       await callback(data);
       modal.close();
-      save();
+      if (!["Switch workspace", "Manage access"].includes(label)) save();
     } catch (err) {
       $("[role=alert]").textContent = err.message;
     } finally {
       button.disabled = false;
+      close.disabled = false;
+      modal.removeEventListener("cancel", prevent);
     }
   };
 }
@@ -626,7 +756,37 @@ document.addEventListener("click", async (e) => {
     q = arr[i] || {};
   $("aside").classList.toggle("open", a === "menu");
   modal.close();
+  if (
+    cloud.role === "Viewer" &&
+    ![
+      "go",
+      "menu",
+      "unit",
+      "auth",
+      "source",
+      "close",
+      "help",
+      "workspace",
+      "inspect",
+      "practice",
+      "segment",
+      "open",
+      "key",
+      "word",
+      "print",
+      "join",
+      "analytics",
+      "export",
+    ].includes(a) &&
+    !a.startsWith("node-") &&
+    !a.startsWith("source-")
+  )
+    return alert("This workspace is read-only.");
+  if (await extra(a, i)) return;
   if (a === "go") {
+    if (page !== 10 || i !== 11) pos = 0;
+    src = topic = 0;
+    query = "";
     page = i;
     doc = null;
     focus = "";
@@ -651,29 +811,80 @@ document.addEventListener("click", async (e) => {
       await cloud.toggle();
       location.reload();
     } catch (err) {
-      alert(err.message);
+      alert(
+        err.code === "auth/configuration-not-found"
+          ? "Enable Firebase Authentication and Google sign-in in the Firebase console."
+          : err.message,
+      );
     }
   }
   if (a === "institution")
     form(
       "Institution",
       field("name", "Institution", db.name) +
-        field("kind", "Type", db.kind, ["School", "College", "Independent"]) +
+        field("kind", "Type", db.kind, typesOfInstitution) +
         field("board", "Board / University", db.board) +
         field("year", "Academic year", db.year),
       (d) => Object.assign(db, d),
     );
   if (a === "course") {
     const t = db.courses[i] || {};
+    const defaultSegment = t.segment || segments[segment || 1];
+    const preset = (group) =>
+      ({
+        School: ["School", "School", "CBSE"],
+        "Higher Secondary": [
+          "Intermediate",
+          "Junior college",
+          "Intermediate board",
+        ],
+        Engineering: ["Undergraduate", "Engineering college", "University"],
+        Degree: ["Undergraduate", "Degree college", "University"],
+      })[group];
+    const [stage, kind, board] = preset(defaultSegment);
+
     form(
-      subject,
-      field("subject", subject, t.subject) +
-        field("grade", grade, t.grade) +
-        field("section", section, t.section) +
-        field("term", term, t.term) +
-        field("teacher", staff, t.teacher) +
+      b ? "Edit course" : "Add course",
+      field(
+        "segment",
+        "Education segment",
+        t.segment || segments[segment || 1],
+        segments.slice(1),
+      ) +
+        field("institution", "Institution name", t.institution || db.name) +
+        field(
+          "institutionType",
+          "Institution type",
+          t.institutionType || kind,
+          typesOfInstitution,
+        ) +
+        field("stage", "Programme level", t.stage || stage, stages) +
+        field("board", "Board / affiliation", t.board || board, boards) +
+        field(
+          "authority",
+          "State / university / awarding body",
+          t.authority,
+          "text",
+          false,
+        ) +
+        field("subject", "Subject / course / learning area", t.subject) +
+        field("grade", "Class / programme / qualification", t.grade).replace(
+          "<input",
+          '<input list="grades"',
+        ) +
+        '<datalist id="grades">' +
+        grades.map((g) => "<option>" + g + "</option>").join("") +
+        "</datalist>" +
+        field("section", "Section / batch", t.section) +
+        field("term", "Term / semester / training period", t.term) +
+        field("teacher", "Teacher / faculty / instructor", t.teacher) +
         field("weekly", "Periods per week", t.weekly || 0, "number"),
       (d) => {
+        scope = "";
+        segment = segments.indexOf(d.segment);
+        src = pos = topic = 0;
+        doc = null;
+        focus = "";
         if (b) Object.assign(t, d);
         else
           index =
@@ -687,6 +898,23 @@ document.addEventListener("click", async (e) => {
             }) - 1;
       },
     );
+    const fields = $("dialog form").elements;
+    for (const control of [fields.stage, fields.institutionType, fields.board])
+      control.onchange = () => (control.dataset.chosen = "yes");
+    if (!b)
+      fields.segment.onchange = () => {
+        const [stage, kind, board] = preset(fields.segment.value);
+        if (!fields.stage.dataset.chosen) fields.stage.value = stage;
+        if (!fields.institutionType.dataset.chosen)
+          fields.institutionType.value = kind;
+        if (!fields.board.dataset.chosen) fields.board.value = board;
+      };
+    fields.grade.onchange = () => {
+      if (grades.slice(0, 3).includes(fields.grade.value)) {
+        fields.stage.value = "Early years";
+        fields.segment.value = "School";
+      }
+    };
   }
   if (
     a === "reset" &&
@@ -694,13 +922,31 @@ document.addEventListener("click", async (e) => {
       "Clear all courses and documents in this workspace and keep one empty course?",
     )
   ) {
+    if (!cloud.user)
+      for (const course of db.courses)
+        for (const source of sources(course))
+          if (source.hash) await cache(source.id, null);
     Object.assign(c, {
       chapters: [],
       lessons: [],
       questions: [],
       sheets: [],
       papers: [],
+      sources: [],
+      knowledge: [],
+      collections: [],
+      resources: [],
+      templates: [],
+      imports: [],
+      bankJobs: [],
     });
+
+    bankState = {};
+    db.activity = [];
+    db.relationships = [];
+    db.conflicts = [];
+    delete c.graphKey;
+    segment = 0;
     db.courses = [c];
     index = 0;
     save();
@@ -774,7 +1020,12 @@ document.addEventListener("click", async (e) => {
     !ch.length
   )
     return alert("Add a syllabus " + unit.toLowerCase() + " first.");
-  const chapter = field("chapter", unit, q.chapter || focus, names());
+  const chapter = field(
+    "chapter",
+    unit,
+    q.chapter || (page === 11 ? c.chapters[pos]?.name : focus),
+    names(),
+  );
   const periods = field("periods", "Periods", q.periods || 1, "number");
   if (a === "lesson")
     form(
@@ -797,34 +1048,13 @@ document.addEventListener("click", async (e) => {
         focus = "";
       },
     );
-  if (a === "question")
-    form(
-      "Question",
-      chapter +
-        field("text", "Question and options", q.text, "area") +
-        field("answer", "Solution and marking scheme", q.answer, "area") +
-        '<div class="grid">' +
-        field("type", "Type", q.type, types) +
-        field("level", "Difficulty", q.level, levels) +
-        field("marks", "Marks", q.marks || 2, "number") +
-        field("bloom", "Bloom’s taxonomy", q.bloom, bloom) +
-        "</div>" +
-        field("topic", "Topic", q.topic, "text", false) +
-        field("exam", "Previous exam", q.exam, "text", false),
-      (d) => {
-        valid(
-          d,
-          c.questions.filter((t) => t !== q),
-        );
-        c.questions[i >= 0 ? i : c.questions.length] = {
-          ...d,
-          approved: false,
-        };
-        page = 4;
-        focus = "";
-      },
-    );
-  if (a === "approve") {
+  if (a === "question") {
+    page = 4;
+    render();
+    $(".bank [data-q=new]")?.click();
+    return;
+  }
+  if (a === "approve" && page === 3) {
     q.approved = true;
     save();
   }
@@ -906,6 +1136,15 @@ document.addEventListener("click", async (e) => {
             bank,
             subject: c.subject,
             grade: c.grade,
+            academicContext: profile(c),
+            affiliation: [
+              c.board,
+              c.authority,
+              c.stage,
+              c.term ? term + " " + c.term : "",
+            ]
+              .filter(Boolean)
+              .join(" · "),
             syllabus: ch.find((x) => x.name === d.chapter),
           }),
         });
@@ -939,6 +1178,8 @@ document.addEventListener("click", async (e) => {
     keyView = false;
     render();
   }
+  if (a === "release" && page === 5 && !validPaper(doc))
+    return alert("Resolve the blueprint errors before approval.");
   if (a === "release") {
     doc.approved = true;
     save();
@@ -1007,8 +1248,26 @@ function designer(paper, selected) {
       .join("") +
     "</table></div>";
   const common =
-    field("title", "Title", paper ? "Class test" : "Practice") +
-    field("minutes", "Minutes", paper ? 60 : 20, "number");
+    field(
+      "title",
+      "Title",
+      paper
+        ? {
+            "Early years": "Observation checklist",
+            Postgraduate: "Programme assessment",
+            Professional: "Professional assessment",
+            Vocational: "Skills assessment",
+          }[c.stage] || "Class test"
+        : c.stage === "Early years"
+          ? "Guided activity"
+          : "Practice",
+    ) +
+    field(
+      "minutes",
+      "Minutes",
+      c.stage === "Early years" ? 10 : paper ? 60 : 20,
+      "number",
+    );
   const yes = ["No", "Yes"];
   const options = paper
     ? blueprint +
@@ -1045,14 +1304,14 @@ function designer(paper, selected) {
       let sets, used;
       if (paper)
         sets = generate(
-          c.questions,
+          available(c),
           rows.map((r, i) => ({ ...r, marks: +d["m" + i] })),
           +d.sets,
           d.repeat === "Yes",
           d.choice === "Yes",
         );
       else {
-        const result = worksheet(c.questions, c.chapters, {
+        const result = worksheet(available(c), c.chapters, {
           selected: names().filter((_, i) => d["c" + i]),
           completed: d.completed === "Yes",
           level:
@@ -1071,9 +1330,21 @@ function designer(paper, selected) {
         minutes: d.minutes,
         total: sum(sets[0], (q) => q.marks),
         sets,
-        institution: db.name,
+        institution: c.institution || db.name,
+        blueprint: paper
+          ? rows.map((r, i) => ({ ...r, marks: +d["m" + i] }))
+          : [],
         subject: c.subject,
         grade: c.grade,
+        academicContext: profile(c),
+        affiliation: [
+          c.board,
+          c.authority,
+          c.stage,
+          c.term ? term + " " + c.term : "",
+        ]
+          .filter(Boolean)
+          .join(" · "),
         approved: false,
         purpose: d.purpose || "",
         used: used || 0,
@@ -1086,7 +1357,12 @@ function designer(paper, selected) {
   );
 }
 function preview() {
-  const line = (q) => esc(keyView ? q.answer : q.text);
+  const line = (q) =>
+    esc(
+      keyView
+        ? [q.answer, q.solution, q.rubric].filter(Boolean).join("\n")
+        : display(q),
+    );
   return (
     row(
       btn("Back", "go:" + page),
@@ -1111,6 +1387,7 @@ function preview() {
               doc.title,
               doc.subject,
               doc.grade,
+              doc.affiliation,
               doc.purpose,
               "Set " + "ABCD"[i],
               doc.minutes + " min",
@@ -1141,5 +1418,1194 @@ function preview() {
   );
 }
 start().catch((err) => {
-  main.textContent = "Could not open workspace. " + err.message;
+  main.textContent = "Cannot open Firebase workspace. " + err.message;
+  if (cloud?.user) {
+    const b = document.createElement("button");
+    b.textContent = "Sign out and use local workspace";
+    b.onclick = async () => {
+      localStorage.removeItem("team:" + cloud.user.uid);
+      await cloud.toggle();
+      location.reload();
+    };
+    main.append(b);
+  }
 });
+
+function initial() {
+  const d = sample();
+  d.name = "Indian Servers Education Group";
+  const base = d.courses[0];
+  base.segment = "School";
+  base.stage = "School";
+  base.board = "CBSE";
+  base.sheets = [
+    {
+      title: "Number practice",
+      date: day(),
+      minutes: 10,
+      total: 2,
+      sets: [[base.questions[0]]],
+      institution: d.name,
+      subject: base.subject,
+      grade: base.grade,
+      approved: false,
+    },
+  ];
+  base.lessons.unshift({
+    chapter: base.chapters[0].name,
+    date: day(),
+    periods: 1,
+    body: "Find the highest common factor using prime factorisation.\n\n5 min · Recall prime numbers.\n15 min · Model factor trees for 12 and 18.\n15 min · Compare common factors in pairs.\n5 min · Exit ticket: find the HCF of 20 and 30.",
+    approved: true,
+  });
+  for (const [segment, grade, subject, term, units] of [
+    [
+      "Higher Secondary",
+      "12",
+      "Mathematics IIB",
+      "2",
+      ["Probability", "Calculus", "Sequences"],
+    ],
+    [
+      "Engineering",
+      "B.Tech CSE",
+      "Data Structures",
+      "3",
+      ["Arrays", "Linked Lists", "Trees", "Graphs"],
+    ],
+    [
+      "Degree",
+      "B.Sc",
+      "Computer Science",
+      "2",
+      ["Programming", "Networks", "Databases"],
+    ],
+  ]) {
+    const chapters = units.map((name, i) => ({
+      name,
+      topics:
+        {
+          Arrays: "Indexing,Insertion,Deletion",
+          "Linked Lists": "Nodes,Traversal,Insertion",
+          Trees: "Binary trees,Traversal,Search",
+          Graphs: "Vertices,Edges,Paths",
+        }[name] || name + " concepts,Examples,Applications",
+      periods: 5,
+      actual: 3,
+      done: (i % 3) + 1,
+      date: day(i * 7),
+      outcome: "Explain and apply " + name.toLowerCase(),
+    }));
+    d.courses.push({
+      ...base,
+      segment,
+      grade,
+      subject,
+      term,
+      chapters,
+      board:
+        segment === "Higher Secondary" ? "Intermediate board" : "University",
+      stage: segment === "Higher Secondary" ? "Intermediate" : "Undergraduate",
+      lessons: [],
+      questions: [],
+      papers: [],
+      sheets: [],
+    });
+  }
+  d.activity = d.courses.map((x) => ({
+    date: new Date().toISOString(),
+    label: "Sample curriculum loaded",
+    subject: x.subject,
+  }));
+  for (const [i, x] of d.courses.entries()) {
+    const id = "example-" + i;
+    x.chapters.forEach((u) => (u.source = id));
+    x.sources = [
+      {
+        name: x.subject + " · Sample outline",
+        id,
+        approved: true,
+        units: structuredClone(x.chapters),
+      },
+    ];
+  }
+  return d;
+}
+function switchCourse(n, p = page) {
+  graphState = {};
+  brainSession = {};
+  index = n;
+  page = p;
+  src = pos = topic = 0;
+  focus = query = "";
+  doc = null;
+  render();
+}
+function shell() {
+  document.body.classList.toggle("dark", [10, 11].includes(page));
+  const nav = [
+    [0, "Academic Command Center", "House"],
+    [9, "Curricula & Syllabi", "FileText"],
+    [10, "Knowledge Brain", "BrainCircuit"],
+    [15, "Knowledge Graph", "Network"],
+    [14, "Academic Search", "Search"],
+    [13, "Source Library", "Library"],
+    [1, "Subjects & Topics", "Layers"],
+    [4, "Question Bank", "Library"],
+    [6, "Worksheet Studio", "Copy"],
+    [11, "Lesson Planning", "CalendarDays"],
+    [5, "Question Paper Studio", "BookMarked"],
+    [3, "Lesson Library", "Folder"],
+    [7, "Academic Analytics", "ChartColumn"],
+    [8, "Institutions & Settings", "Landmark"],
+    [2, "Syllabus Tracker", "Activity"],
+    [12, "Tools", "Network"],
+  ];
+  $("aside").innerHTML =
+    '<div class="brand">' +
+    icon("GraduationCap") +
+    "<div>Academic Studio™<small>by Indian Servers</small></div></div>" +
+    nav
+      .map(([id, name, s]) =>
+        btn(name, "go:" + id, s, page === id ? "active" : ""),
+      )
+      .join("") +
+    "<hr>" +
+    btn("Add course", "course", "Plus") +
+    btn("Upload syllabus", "upload", "CloudUpload") +
+    '<div class="bottom">' +
+    btn(cloud.user ? "Sign out" : "Google sign-in", "auth", "ShieldCheck") +
+    "<small>Powered by Indian Servers Pvt. Ltd.</small></div>";
+  $("header").innerHTML =
+    '<div class="row">' +
+    btn("", "menu", "PanelLeft", "toggle") +
+    icon("Landmark") +
+    info(
+      page ? c.institution || db.name : db.name,
+      db.courses.length + " courses · AY " + db.year,
+    ) +
+    '</div><div class="row">' +
+    (page
+      ? '<select id="course" aria-label="Course">' +
+        db.courses
+          .map(
+            (x, i) =>
+              '<option value="' +
+              i +
+              '" ' +
+              (index === i ? "selected" : "") +
+              ">" +
+              esc(
+                (x.institution ? x.institution + " · " : "") +
+                  x.grade +
+                  " · " +
+                  x.subject +
+                  " · " +
+                  x.section +
+                  " / " +
+                  x.term,
+              ) +
+              "</option>",
+          )
+          .join("") +
+        "</select>"
+      : "") +
+    btn("", "help", "CircleHelp", "link") +
+    btn(cloud.user?.email || "Local workspace", "go:8", "School") +
+    "</div>";
+  if ($("#course"))
+    $("#course").onchange = (e) => switchCourse(+e.target.value);
+}
+const panel = (name, s, content, action = "") =>
+  card(row("<h2>" + icon(s) + esc(name) + "</h2>", action) + content);
+const bar = (n, color = "#009d86") =>
+  '<div class="track"><div style="width:' +
+  n +
+  "%;background:" +
+  color +
+  '"></div></div>';
+const jump = (name, p) => btn(name, "go:" + p, "ArrowRight", "link");
+const count = (x) => sum(x.chapters, (t) => topics(t).length);
+const readiness = (x) => {
+  const total =
+    count(x) +
+    sum(
+      sources(x).filter((s) => !s.approved),
+      (s) => sum(s.units, (t) => topics(t).length),
+    );
+  return total ? Math.round((count(x) * 100) / total) : 0;
+};
+function dashboard() {
+  const courses = db.courses.filter(
+    (x) =>
+      (!segment || seg(x) === segments[segment]) &&
+      (!scope || (x.institution || db.name) === scope),
+  );
+  const queue = courses.flatMap((x) => sources(x).map((s, i) => ({ x, s, i })));
+  const metrics = [
+    [
+      "Curricula",
+      "BookOpen",
+      new Set(
+        courses.map((x) =>
+          [x.institution, seg(x), x.board, x.grade, x.term].join("/"),
+        ),
+      ).size,
+    ],
+    ["Subjects", "Layers", courses.length],
+    ["Indexed topics", "Network", sum(courses, count)],
+    [
+      "Approved questions",
+      "CircleHelp",
+      sum(courses, (x) => x.questions.filter((q) => q.approved).length),
+    ],
+  ];
+  const intro = row(
+    "<div><h1>Academic Command Center</h1><p>Curriculum, knowledge and assessments across institutions</p></div>",
+    '<div class="tabs">' +
+      segments
+        .map((s, i) =>
+          btn(
+            s,
+            "segment:" + i,
+            ["Layers", "School", "GraduationCap", "Settings", "FlaskConical"][
+              i
+            ],
+            i === segment ? "primary" : "",
+          ),
+        )
+        .join("") +
+      "</div>",
+  );
+  const stats =
+    '<div class="metrics">' +
+    metrics
+      .map(
+        ([l, s, n], i) =>
+          '<div class="tint t' +
+          i +
+          '">' +
+          icon(s) +
+          "<div>" +
+          l +
+          "<strong>" +
+          n +
+          "</strong></div></div>",
+      )
+      .join("") +
+    primary("Upload syllabus", "upload", "CloudUpload") +
+    "</div>";
+  const work = panel(
+    "Curriculum Workspaces",
+    "BookOpen",
+    '<div class="scroll"><table><thead><tr><th>Curriculum</th><th>Syllabus progress</th><th>Knowledge readiness</th><th>Action</th></tr></thead><tbody>' +
+      courses
+        .map(
+          (x) =>
+            '<tr><td><div class="flex">' +
+            tile(segments.indexOf(seg(x)), "BookOpen") +
+            info(
+              x.grade + " · " + x.subject,
+              [seg(x), x.stage, x.board || db.board, x.institution]
+                .filter(Boolean)
+                .join(" · "),
+            ) +
+            "</div></td><td><b>" +
+            coverage(x) +
+            "%</b>" +
+            bar(coverage(x)) +
+            "<small>" +
+            x.chapters.filter((t) => pct(t) === 100).length +
+            " of " +
+            x.chapters.length +
+            " complete</small></td><td><b>" +
+            readiness(x) +
+            "%</b>" +
+            bar(readiness(x)) +
+            "<small>" +
+            count(x) +
+            " indexed topics</small></td><td>" +
+            btn("Open", "workspace:" + db.courses.indexOf(x)) +
+            "</td></tr>",
+        )
+        .join("") +
+      "</tbody></table></div>" +
+      (courses.length ? "" : "<p>Add a course to start this segment.</p>"),
+    btn("Add course", "course", "Plus", "link"),
+  );
+  const jobs = panel(
+    "Knowledge Brain · Ingestion Queue",
+    "BrainCircuit",
+    list(queue, ({ x, s, i }) =>
+      item(
+        info(s.name, x.subject),
+        btn(
+          s.approved
+            ? "Indexed"
+            : s.status && s.status !== "completed"
+              ? s.status
+              : "Review",
+          "source-" + db.courses.indexOf(x) + ":" + i,
+        ),
+      ),
+    ),
+    jump("Builder", 9),
+  );
+  const feed = panel(
+    "Academic Activity",
+    "Activity",
+    list((db.activity || []).slice(0, 8), (a) =>
+      item(
+        info(a.label, a.subject),
+        "<small>" + esc(new Date(a.date).toLocaleDateString()) + "</small>",
+      ),
+    ),
+  );
+  const chart = panel(
+    "Curriculum Progress",
+    "ChartColumn",
+    list(
+      courses,
+      (x) =>
+        '<div class="item">' +
+        row(
+          "<span>" + esc(x.subject) + "</span>",
+          "<b>" + coverage(x) + "%</b>",
+        ) +
+        bar(coverage(x), "#4537bc") +
+        "</div>",
+    ),
+  );
+  const shortcuts = panel(
+    "Quick Shortcuts",
+    "Zap",
+    '<div class="quick">' +
+      [11, 6, 4, 5]
+        .map((n, i) =>
+          btn(
+            ["Lesson Planning", "Worksheets", "Question Bank", "Paper Studio"][
+              i
+            ],
+            "go:" + n,
+            ["CalendarDays", "Copy", "CircleHelp", "Layers"][i],
+            "t" + i,
+          ),
+        )
+        .join("") +
+      "</div>",
+  );
+  const institutions = [
+    ...new Set(db.courses.map((x) => x.institution || db.name)),
+  ];
+  const choose =
+    institutions.length < 2
+      ? ""
+      : '<select id="scope" aria-label="Institution"><option value="">All institutions</option>' +
+        institutions
+          .map(
+            (n) =>
+              "<option " +
+              (scope === n ? "selected" : "") +
+              ">" +
+              esc(n) +
+              "</option>",
+          )
+          .join("") +
+        "</select>";
+  return (
+    intro +
+    choose +
+    stats +
+    '<div class="dashboard"><section>' +
+    work +
+    '<div class="dashboard">' +
+    chart +
+    shortcuts +
+    "</div></section><section>" +
+    jobs +
+    feed +
+    "</section></div>"
+  );
+}
+function account() {
+  return panel(
+    "Firebase workspace",
+    "ShieldCheck",
+    (cloud.user
+      ? item(
+          info("Your UID · " + cloud.role, cloud.user.uid),
+          btn("Switch workspace", "join"),
+        ) +
+        item(
+          info("Owner UID", cloud.owner),
+          cloud.owner === cloud.user.uid ? btn("Manage access", "grant") : "",
+        )
+      : "<p>Sign in to use Firestore. Your browser data stays separate.</p>") +
+      item(
+        "Firebase Analytics",
+        btn(
+          localStorage.analytics === "yes" ? "Disable" : "Enable",
+          "analytics",
+        ),
+      ),
+  );
+}
+function builder() {
+  const files = sources(c),
+    s = files[src],
+    units = s?.units || [],
+    x = units[pos];
+  if (
+    s &&
+    ((s.status && s.status !== "completed") ||
+      (s.kind && s.kind !== "Syllabus"))
+  )
+    return (
+      row(
+        "<h1>Syllabus Upload & Curriculum Builder</h1>",
+        primary("Upload syllabus", "upload", "CloudUpload"),
+      ) +
+      card(
+        info(s.name, s.status) + btn("Open Source Library", "inspect:" + src),
+      ) +
+      list(files, (t, i) => btn(t.name, "source:" + i))
+    );
+  const docs = panel(
+    "Source Documents (" + files.length + ")",
+    "FileText",
+    list(files, (t, i) =>
+      item(
+        btn(t.name, "source:" + i, "FileText", i === src ? "active" : ""),
+        badge(t.approved ? "Indexed" : "Review"),
+      ),
+    ),
+    btn("Add", "upload", "Plus"),
+  );
+  const tree = panel(
+    "Extracted Syllabus Outline",
+    "Network",
+    list(
+      units,
+      (t, i) =>
+        '<div class="item">' +
+        btn(
+          i + 1 + ". " + t.name,
+          "unit:" + i,
+          "Layers",
+          i === pos ? "active" : "",
+        ) +
+        topics(t)
+          .map((a) => '<p class="branch">✓ &nbsp;' + esc(a) + "</p>")
+          .join("") +
+        "</div>",
+    ),
+    s && !s.approved ? btn("Add unit", "addunit", "Plus") : "",
+  );
+  const editor = panel(
+    "Unit & Topic Editor",
+    "BookMarked",
+    x
+      ? s.approved
+        ? item(info(x.name, x.outcome), badge(x.periods + " periods")) +
+          jump("Knowledge map", 10)
+        : '<form id="editor">' +
+          field("name", "Unit title", x.name) +
+          field("topics", "Topics · comma separated", x.topics, "area") +
+          field("periods", "Periods", x.periods, "number") +
+          field("outcome", "Learning outcomes", x.outcome, "area", false) +
+          field(
+            "prerequisites",
+            "Prerequisites",
+            x.prerequisites,
+            "text",
+            false,
+          ) +
+          row(
+            btn("Remove", "removeunit"),
+            '<button class="primary">Save edits</button>',
+          ) +
+          "</form>"
+      : "<p>Add a syllabus and select a unit to review its topics.</p>",
+  );
+  return (
+    row(
+      "<h1>Syllabus Upload & Curriculum Builder</h1>",
+      primary("Upload syllabus", "upload", "CloudUpload"),
+    ) +
+    card(
+      row(
+        info(c.subject, profile(c)),
+        row(
+          btn("Inspect source", "inspect:" + src),
+          btn("Edit course", "course:" + index),
+          btn("New course", "course", "Plus"),
+        ),
+      ),
+    ) +
+    card(
+      row(
+        '<div class="steps">' +
+          ["Upload", "Extract", "Review", "Approve", "Index"]
+            .map(
+              (v, i) =>
+                '<span class="' +
+                (s?.approved || (s && i < 2) ? "green" : "") +
+                '">' +
+                (s?.approved || (s && i < 2) ? "✓" : i + 1) +
+                " &nbsp;" +
+                v +
+                "</span>",
+            )
+            .join("") +
+          "</div>",
+        s && !s.approved
+          ? primary("Review & Approve", "publish", "Check")
+          : jump("Knowledge Brain", 10),
+      ),
+    ) +
+    '<div class="triple">' +
+    docs +
+    tree +
+    editor +
+    "</div>"
+  );
+}
+
+function brain() {
+  const x = c.chapters[pos],
+    t = x && topics(x)[topic];
+  const match = (s) => s.toLowerCase().includes(query.toLowerCase());
+  const files = sources(c).filter((s) => s.approved);
+  const library = panel(
+    "Source Library",
+    "BookOpen",
+    list(files, (s) =>
+      item(
+        info(s.name, s.units.length + " units"),
+        btn("Inspect", "inspect:" + sources(c).indexOf(s)),
+      ),
+    ),
+    btn("Add", "upload", "Plus"),
+  );
+  const graph = panel(
+    "Knowledge Map",
+    "Network",
+    '<div class="map"><b>' +
+      esc(c.subject) +
+      "</b><div>" +
+      c.chapters
+        .map((u, i) => {
+          const leaves = topics(u)
+            .map((n, j) =>
+              match(u.name + " " + n + " " + u.outcome)
+                ? btn(
+                    n,
+                    "node-" + i + ":" + j,
+                    "Check",
+                    i === pos && j === topic ? "active" : "",
+                  )
+                : "",
+            )
+            .join("");
+          return leaves
+            ? '<div class="node">' +
+                btn(u.name, "node-" + i + ":0", "Layers") +
+                "<div>" +
+                leaves +
+                "</div></div>"
+            : "";
+        })
+        .join("") +
+      "</div></div>",
+  );
+  const linked = c.questions.filter(
+    (q) => q.approved && q.chapter === x?.name && (!q.topic || q.topic === t),
+  );
+  const details = panel(
+    t || "Topic overview",
+    "FileText",
+    x
+      ? item(info(x.name, x.outcome), badge("Indexed")) +
+          item(
+            info(
+              "Source",
+              files.find((s) => s.id === x.source)?.name || "Course curriculum",
+            ),
+            "",
+          ) +
+          item(info("Prerequisites", x.prerequisites || "None specified"), "") +
+          files
+            .filter((s) => s.linkedTopics?.includes(x.name + " / " + t))
+            .map((s) =>
+              item(
+                esc(s.name),
+                btn("Inspect", "inspect:" + sources(c).indexOf(s)),
+              ),
+            )
+            .join("") +
+          item("Related questions", badge(linked.length)) +
+          linked.map((q) => item(esc(q.text), badge(q.level))).join("") +
+          item(
+            "Unit lesson plans",
+            badge(c.lessons.filter((l) => l.chapter === x.name).length),
+          ) +
+          item(
+            "Unit worksheets",
+            badge(
+              c.sheets.filter((s) =>
+                s.sets.flat().some((q) => q.chapter === x.name),
+              ).length,
+            ),
+          ) +
+          jump("Plan lessons", 11)
+      : jump("Add curriculum", 9),
+  );
+  return (
+    row(
+      "<h1>Academic Knowledge Brain</h1>",
+      row(
+        badge(count(c) + " indexed topics"),
+        badge(files.length + " approved sources"),
+      ),
+    ) +
+    card(
+      row(
+        info(c.subject, seg(c) + " · " + c.grade),
+        '<form id="search" class="flex"><input aria-label="Search topics" placeholder="Search units and topics" value="' +
+          esc(query) +
+          '"><button>' +
+          icon("Search") +
+          "Search</button></form>",
+      ),
+    ) +
+    '<div class="triple knowledge">' +
+    library +
+    graph +
+    details +
+    "</div>"
+  );
+}
+
+function planner() {
+  const x = c.chapters[pos];
+  const lessons = c.lessons.filter((l) => l.chapter === x?.name);
+  const doc = c.sheets.find((s) =>
+    s.sets.flat().some((q) => q.chapter === x?.name),
+  );
+  const left = panel(
+    "Sources & Topics",
+    "Layers",
+    list(
+      c.chapters,
+      (u, i) =>
+        '<div class="item">' +
+        btn(u.name, "unit:" + i, "BookOpen", i === pos ? "active" : "") +
+        (pos === i
+          ? topics(u)
+              .map(
+                (n, j) =>
+                  '<p class="branch">' +
+                  (j < u.done ? "✓ " : "○ ") +
+                  esc(n) +
+                  "</p>",
+              )
+              .join("")
+          : "") +
+        "</div>",
+    ),
+  );
+  const mid = panel(
+    "Lesson Plan",
+    "CalendarDays",
+    x
+      ? item(
+          info(x.name, x.outcome),
+          badge(x.actual + " / " + x.periods + " periods"),
+        ) +
+          bar(pct(x)) +
+          list(
+            lessons,
+            (l) =>
+              '<div class="item">' +
+              row(
+                info(
+                  l.date,
+                  l.periods + (+l.periods === 1 ? " period" : " periods"),
+                ),
+                badge(l.done ? "Completed" : l.approved ? "Approved" : "Draft"),
+              ) +
+              "<article>" +
+              esc(l.body) +
+              "</article>" +
+              row(
+                l.done ? "" : btn("Edit", "lesson:" + c.lessons.indexOf(l)),
+                l.done
+                  ? ""
+                  : btn(
+                      l.approved ? "Complete" : "Approve",
+                      (l.approved ? "complete:" : "approve:") +
+                        c.lessons.indexOf(l),
+                    ),
+              ) +
+              "</div>",
+          ) +
+          item(btn("Plan lesson", "lesson", "Plus"), jump("Library", 3))
+      : jump("Add curriculum", 9),
+    btn("Plan with AI", "ai", "Sparkles"),
+  );
+  const right = panel(
+    "Worksheet Studio",
+    "Copy",
+    doc
+      ? item(
+          info(doc.title, doc.minutes + " minutes"),
+          btn("Open", "practice:" + c.sheets.indexOf(doc)),
+        ) +
+          doc.sets[0]
+            .map((q, i) => item(esc(i + 1 + ". " + q.text), badge(q.level)))
+            .join("") +
+          "<details><summary>Answer key</summary>" +
+          doc.sets[0].map((q) => item(esc(q.answer), "")).join("") +
+          "</details>"
+      : "<p>Generate practice exercises from approved questions for this unit.</p>",
+    jump("View all", 6),
+  );
+  return (
+    row(
+      "<h1>AI Lesson Planner & Worksheet Studio</h1>",
+      primary("Generate worksheet", "sheet:" + pos, "Sparkles"),
+    ) +
+    '<div class="triple knowledge">' +
+    left +
+    mid +
+    right +
+    "</div>"
+  );
+}
+function validPaper(d) {
+  return (
+    d.sets.length > 0 &&
+    d.sets.every(
+      (set) =>
+        set.length &&
+        sum(set, (q) => q.marks) === d.total &&
+        set.every(
+          (q) =>
+            q.text &&
+            q.answer &&
+            (!q.alternative || +q.alternative.marks === +q.marks),
+        ) &&
+        (d.blueprint || []).every(
+          (r) =>
+            sum(
+              set.filter((q) => q.chapter === r.chapter && q.level === r.level),
+              (q) => q.marks,
+            ) === r.marks,
+        ),
+    )
+  );
+}
+function paperView() {
+  const set = doc.sets[0],
+    valid = validPaper(doc);
+  const left = panel(
+    "Paper Configuration",
+    "Settings",
+    item(info(doc.subject, doc.grade), badge(doc.minutes + " min")) +
+      item("Sets", badge(doc.sets.length)) +
+      item("Max marks", badge(doc.total)) +
+      item("Questions per set", badge(set.length)) +
+      item(primary("New blueprint", "paper"), ""),
+  );
+  const right = panel(
+    "Blueprint & Live Validation",
+    "ShieldCheck",
+    item(
+      info("Marks target", sum(set, (q) => q.marks) + " / " + doc.total),
+      badge(valid ? "Valid" : "Review", valid ? "" : "late"),
+    ) +
+      levels
+        .map((l) => {
+          const n = sum(
+            set.filter((q) => q.level === l),
+            (q) => q.marks,
+          );
+          return (
+            '<div class="item">' +
+            row(l, n + " marks") +
+            bar((100 * n) / doc.total) +
+            "</div>"
+          );
+        })
+        .join("") +
+      "<h3>Unit weightage · Set A</h3>" +
+      [...new Set(set.map((q) => q.chapter))]
+        .map((n) =>
+          item(
+            esc(n),
+            badge(
+              sum(
+                set.filter((q) => q.chapter === n),
+                (q) => q.marks,
+              ) + " marks",
+            ),
+          ),
+        )
+        .join(""),
+  );
+  const view = preview(),
+    n = view.indexOf("<article");
+  return (
+    "<h1>Question Paper Studio</h1>" +
+    view.slice(0, n) +
+    '<div class="triple exam">' +
+    left +
+    view.slice(n) +
+    right +
+    "</div>"
+  );
+}
+function capture() {
+  const editor = $("#editor");
+  if (editor)
+    Object.assign(
+      sources(c)[src].units[pos],
+      Object.fromEntries(new FormData(editor)),
+    );
+}
+function bindViews() {
+  if (cloud.role === "Viewer") {
+    main
+      .querySelectorAll("#editor input,#editor textarea,#editor button")
+      .forEach((n) => (n.disabled = true));
+  }
+  if ($("#scope"))
+    $("#scope").onchange = (e) => {
+      scope = e.target.value;
+      const n = db.courses.findIndex(
+        (x) =>
+          (!scope || (x.institution || db.name) === scope) &&
+          (!segment || seg(x) === segments[segment]),
+      );
+      if (n >= 0) index = n;
+      render();
+    };
+  const editor = $("#editor");
+  if (editor)
+    editor.onsubmit = (e) => {
+      e.preventDefault();
+      capture();
+      save();
+    };
+  if ($("#search"))
+    $("#search").onsubmit = (e) => {
+      e.preventDefault();
+      query = $("#search input").value;
+      render();
+    };
+}
+async function extract(file) {
+  if (/\.pdf$/i.test(file.name))
+    return (await import("./pdf.js")).extractPdf(file);
+  return new Promise((resolve, reject) => {
+    const worker = new Worker(new URL("./extract.worker.js", import.meta.url), {
+      type: "module",
+    });
+    const stop = (error, data) => {
+      worker.terminate();
+      clearTimeout(timeout);
+      error ? reject(Error(error)) : resolve(data);
+    };
+    const timeout = setTimeout(
+      () => stop("Extraction timed out. Split the source into smaller files."),
+      60000,
+    );
+    worker.onmessage = (e) => stop(e.data.error, e.data.pages);
+    worker.onerror = (e) => stop(e.message || "Extraction failed");
+    worker.postMessage(file);
+  });
+}
+async function extra(a, i) {
+  if (a === "inspect") {
+    capture();
+    src = i;
+    page = 13;
+    render();
+  } else if (a === "help")
+    form(
+      "Academic Studio",
+      "<p>Choose a course or add one. Upload a syllabus, edit each unit, then approve it to make its topics available for lessons and assessments. Sample courses can be cleared in Settings.</p>",
+    );
+  else if (a === "segment") {
+    segment = i;
+    const n = db.courses.findIndex(
+      (t) =>
+        (!scope || (t.institution || db.name) === scope) &&
+        (!i || seg(t) === segments[i]),
+    );
+    if (n >= 0) index = n;
+    render();
+  } else if (a === "workspace") switchCourse(i, 9);
+  else if (a === "practice") {
+    doc = c.sheets[i];
+    page = 6;
+    keyView = false;
+    render();
+  } else if (a.startsWith("node-")) {
+    pos = +a.split("-")[1];
+    topic = i;
+    render();
+  } else if (a === "source" || a.startsWith("source-")) {
+    if (a !== "source") index = +a.split("-")[1];
+    src = i;
+    pos = 0;
+    const target = sources(db.courses[index])[i];
+    page =
+      (target?.kind && target.kind !== "Syllabus") ||
+      (target?.status && target.status !== "completed")
+        ? 13
+        : 9;
+    render();
+  } else if (a === "unit") {
+    const editing = $("#editor");
+    capture();
+    pos = i;
+    focus = c.chapters[i]?.name || "";
+    if (editing) save();
+    else render();
+  } else if (a === "addunit") {
+    capture();
+    const units = sources(c)[src].units;
+    pos =
+      units.push({
+        name: "New unit",
+        topics: "",
+        outcome: "",
+        periods: 1,
+        actual: 0,
+        done: 0,
+      }) - 1;
+    save();
+  } else if (a === "removeunit") {
+    sources(c)[src].units.splice(pos, 1);
+    pos = 0;
+    save();
+  } else if (a === "publish") {
+    capture();
+    const s = sources(c)[src];
+    try {
+      const chapters = publish(s, c.chapters, day(30));
+      if (
+        confirm(
+          "Approve and index " +
+            chapters.length +
+            " units in " +
+            c.subject +
+            "?",
+        )
+      ) {
+        c.chapters.push(...chapters);
+        s.approved = true;
+        s.verifiedBy = cloud.user?.uid || "local";
+        s.verifiedAt = new Date().toISOString();
+        page = 10;
+        pos = c.chapters.length - chapters.length;
+        topic = 0;
+        save();
+      }
+    } catch (err) {
+      alert(err.message);
+    }
+  } else if (a === "upload") {
+    uploadSource(true);
+  } else if (a === "join")
+    form(
+      "Switch workspace",
+      field("owner", "Workspace owner UID", cloud.owner),
+      async (d) => {
+        await queue;
+        cloud.join(d.owner);
+      },
+    );
+  else if (a === "grant")
+    form(
+      "Manage access",
+      field("uid", "Firebase user UID") +
+        field("role", "Workspace role", "Viewer", [
+          "Viewer",
+          "Editor",
+          "Remove",
+        ]),
+      (d) => cloud.grant(d.uid, d.role),
+    );
+  else if (a === "analytics") {
+    await queue;
+    localStorage.analytics = localStorage.analytics === "yes" ? "no" : "yes";
+    location.reload();
+  } else return false;
+  return true;
+}
+
+import {
+  hierarchy,
+  segments,
+  typesOfInstitution,
+  boards,
+  stages,
+  grades,
+  profile,
+} from "./hierarchy";
+
+function uploadSource(syllabus) {
+  const options = db.courses.map(
+    (x, j) => j + 1 + ". " + x.grade + " · " + x.subject,
+  );
+  const enabled = !cloud.user || import.meta.env.VITE_BRAIN_JOBS === "true";
+  if (!enabled)
+    return form(
+      "Cloud processing unavailable",
+      "<p>Deploy the Academic Brain worker and Storage rules, then set VITE_BRAIN_JOBS=true. Sign out to test small documents locally.</p>",
+    );
+  const optional = (name, label) => field(name, label, "", "text", false);
+  form(
+    syllabus ? "Upload syllabus" : "Add source",
+    field("target", "Destination course", options[index], options) +
+      field(
+        "kind",
+        "Source type",
+        syllabus ? "Syllabus" : "Faculty notes",
+        kinds,
+      ) +
+      field(
+        "file",
+        "PDF, DOCX, Markdown or TXT · " +
+          (cloud.user ? "15 MB" : "2 MB local preview"),
+        "",
+        "file",
+      ) +
+      "<p>" +
+      (cloud.user
+        ? "Originals go to Firebase Storage for background processing."
+        : "Small files are processed and kept in this browser. Originals are not archived.") +
+      "</p>" +
+      optional("title", "Title (defaults to filename)") +
+      field("language", "Language", "English") +
+      '<details><summary>Publication details</summary><div class="grid">' +
+      optional("author", "Author") +
+      optional("publisher", "Publisher") +
+      optional("edition", "Edition") +
+      optional("year", "Publication year") +
+      "</div></details>" +
+      '<label class="authz"><input type="checkbox" name="authorization" value="Uploader confirmed usage rights" required>I am authorized to process this material.</label>',
+    async (d) => {
+      const target = options.indexOf(d.target),
+        course = db.courses[target];
+      const status = $("dialog [role=alert]");
+      status.textContent = "Validating file…";
+      if (!cloud.user)
+        check(
+          d.file.size <= 2097152,
+          "Use a file under 2 MB locally or sign in for background processing.",
+        );
+      const hash = await fingerprint(d.file);
+      const s = newSource(course, d, d.file, hash, cloud, profile(course));
+      if (cloud.user) {
+        status.textContent = "Archiving original and queuing extraction…";
+        await cloud.store(s.id, d.file);
+        await cloud.enqueue(jobFor(s));
+      } else {
+        status.textContent = "Extracting and chunking…";
+        const pages = await extract(d.file);
+        const data = await localEvidence(s, pages);
+        s.units = reviewUnits(s, pages);
+        Object.assign(s, {
+          status: "completed",
+          progress: 100,
+          pageCount: pages.length,
+          emptyPages: pages.filter((p) => !p.text.trim()).map((p) => p.page),
+          chunkCount: data.chunks.length,
+        });
+        await cache(s.id, data);
+      }
+      course.sources ??= [];
+      course.sources.unshift(s);
+      switchCourse(target, !cloud.user && s.kind === "Syllabus" ? 9 : 13);
+    },
+    cloud.user
+      ? "Queue document"
+      : syllabus
+        ? "Extract syllabus"
+        : "Process source",
+  );
+}
+async function refreshJob(i, action) {
+  const course = c,
+    s = sources(c)[i];
+  if (!cloud.user || s.owner !== cloud.owner)
+    throw Error("Switch to the original workspace.");
+  if (action !== "refresh")
+    await cloud.status(s.id, action === "retry" ? "queued" : "cancelled");
+  const job = await cloud.job(s.id);
+  if (!job || job.hash !== s.hash)
+    throw Error("The processing job could not be matched to this file.");
+  if (job.status === "completed") {
+    const pages = await cloud.results(s.id, "pages");
+    s.units = reviewUnits(s, pages);
+  }
+  for (const k of [
+    "status",
+    "progress",
+    "logs",
+    "error",
+    "pageCount",
+    "chunkCount",
+    "emptyPages",
+  ])
+    if (job[k] != null) s[k] = job[k];
+  if (course === c) src = i;
+  if (job.status === "completed" && cloud.role !== "Viewer") save();
+  else render();
+}
+function selectSource(i) {
+  const s = sources(c)[i];
+  if (!s.kind || s.kind === "Syllabus") {
+    src = i;
+    pos = 0;
+    page = 9;
+    return render();
+  }
+  const choices = c.chapters.flatMap((x) =>
+    topics(x).map((t) => x.name + " / " + t),
+  );
+  if (!choices.length)
+    return form(
+      "No curriculum topics",
+      "<p>Approve a syllabus or add a curriculum unit first.</p>",
+    );
+  form(
+    "Review topic links",
+    choices
+      .map(
+        (name, j) =>
+          '<label class="authz"><input type="checkbox" name="t' +
+          j +
+          '" ' +
+          (s.linkedTopics?.includes(name) ? "checked" : "") +
+          ">" +
+          esc(name) +
+          "</label>",
+      )
+      .join(""),
+    cloud.role === "Viewer"
+      ? null
+      : (d) => {
+          const links = choices.filter((v, j) => d["t" + j]);
+          check(links.length, "Select a topic to approve this source.");
+          s.linkedTopics = links;
+          s.approved = true;
+          s.verifiedAt = new Date().toISOString();
+          s.verifiedBy = cloud.user?.uid || "local";
+        },
+    "Approve links",
+  );
+}

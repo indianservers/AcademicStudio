@@ -1,0 +1,91 @@
+.bank {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.bank .metrics {
+  grid-template-columns: repeat(4, 1fr);
+}
+.bank .tint {
+  min-height: 75px;
+}
+.qfilters,
+.qsplit {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr);
+  gap: 12px;
+}
+.qsplit {
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.qsplit > section {
+  align-content: start;
+}
+.bank .pill {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: #493593;
+  background: #f1edff;
+  font-size: 12px;
+}
+.bank .ok {
+  color: #00704c;
+  background: #dcf7ee;
+}
+.bank article {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  border-radius: 9px;
+  background: #f6f8fc;
+  margin: 0;
+}
+.bank label,
+.bank .scroll {
+  min-width: 0;
+}
+.bank .scroll {
+  overflow: auto;
+}
+.bank table {
+  min-width: 620px;
+}
+.bank .tabs {
+  flex-wrap: wrap;
+}
+.bank td {
+  max-width: 340px;
+}
+.bank .fail {
+  border-left: 3px solid #c93939;
+}
+.bank .check {
+  padding: 8px;
+  background: #f5f6fb;
+  border-radius: 6px;
+}
+.bank .check small {
+  display: block;
+}
+dialog:has([name="mapping"]) {
+  width: min(920px, 94vw);
+}
+dialog:has([name="mapping"]) .grid {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+@media (max-width: 950px) {
+  .qfilters,
+  .bank .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .qsplit {
+    grid-template-columns: 100%;
+  }
+}
+.qdiagram svg {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+}

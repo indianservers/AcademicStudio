@@ -1,0 +1,89 @@
+.libRoot {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.libGrid,
+.libStats {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: start;
+}
+.libStats {
+  grid-template-columns: repeat(5, 1fr);
+}
+.libStats .tint {
+  min-height: auto;
+  padding: 12px 16px;
+}
+.libFiles {
+  display: grid;
+  gap: 6px;
+  max-height: 62vh;
+  overflow: auto;
+}
+.libFiles button {
+  display: grid;
+  text-align: left;
+  justify-content: start;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.libPreview article {
+  max-height: 55vh;
+  overflow: auto;
+  font-size: 14px;
+  line-height: 1.75;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.libInfo {
+  max-height: 75vh;
+  overflow: auto;
+}
+.libInfo details {
+  margin: 0;
+}
+.libInfo .flex {
+  flex-wrap: wrap;
+}
+.libPreview progress {
+  accent-color: #028c74;
+  width: 100%;
+}
+.libGrid .card {
+  align-content: start;
+}
+.libRoot button {
+  white-space: normal;
+}
+.authz {
+  display: flex;
+  align-items: center;
+}
+.authz input {
+  width: auto;
+}
+@media (max-width: 1050px) {
+  .libGrid {
+    grid-template-columns: 1fr 2fr;
+  }
+  .libInfo {
+    grid-column: 1/-1;
+  }
+  .libStats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 680px) {
+  .libGrid {
+    grid-template-columns: 1fr;
+  }
+  .libStats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .libFiles {
+    max-height: 200px;
+  }
+}

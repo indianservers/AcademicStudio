@@ -1,0 +1,33 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": false
+    },
+    "storage": {
+      "port": 9199
+    }
+  },
+  "functions": {
+    "ignore": [
+      "node_modules",
+      "*.test.js",
+      "*.log"
+    ],
+    "source": "functions",
+    "predeploy": [
+      "node brain/package-worker.js"
+    ]
+  }
+}

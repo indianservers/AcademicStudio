@@ -1,0 +1,32 @@
+[
+  {
+    "text": "An object travels 36 m in 3 s. Find its average speed.",
+    "answer": "12 m/s",
+    "type": "Numerical",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · intermediate"
+  },
+  {
+    "text": "Why does solid sodium chloride fail to conduct electricity?",
+    "answer": "Its ions cannot move freely.",
+    "type": "Short answer",
+    "options": [],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · intermediate"
+  },
+  {
+    "text": "Mean of 4, 6, 8.",
+    "answer": "6",
+    "type": "Numerical",
+    "options": [],
+    "marks": 3,
+    "language": "English",
+    "level": "Hard",
+    "exam": "Synthetic practice · intermediate"
+  }
+]

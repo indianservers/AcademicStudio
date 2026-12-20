@@ -1,0 +1,46 @@
+[
+  {
+    "text": "Explain why a queue fits a first-come ticket counter.",
+    "answer": "The earliest arrival is served first.",
+    "type": "Short answer",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · engineering"
+  },
+  {
+    "text": "Which gate is high only when both inputs are high?",
+    "answer": "AND",
+    "type": "MCQ",
+    "options": [
+      "AND",
+      "OR",
+      "XOR"
+    ],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · engineering"
+  },
+  {
+    "text": "Write a function returning the last item of a nonempty list in Python.",
+    "answer": "def last(items): return items[-1]",
+    "type": "Programming",
+    "options": [],
+    "marks": 3,
+    "language": "English",
+    "level": "Hard",
+    "exam": "Synthetic practice · engineering"
+  },
+  {
+    "text": "Calculate 16/4.",
+    "answer": "4",
+    "type": "Numerical",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · engineering"
+  }
+]

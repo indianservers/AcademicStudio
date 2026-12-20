@@ -1,0 +1,73 @@
+.brainStudio,
+.brainStudio .finder {
+  display: grid;
+  gap: 15px;
+  min-width: 0;
+}
+.brainStudio .query,
+.brainStudio .filters,
+.brainStudio .research {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  min-width: 0;
+}
+.brainStudio .query input {
+  padding: 13px;
+  font-size: 15px;
+}
+.brainStudio .filters {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+.brainStudio .research {
+  grid-template-columns: minmax(0, 2.3fr) minmax(230px, 1fr);
+  align-items: start;
+}
+.brainStudio article {
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.brainStudio :is(h2, label, div, section) {
+  min-width: 0;
+}
+.brainStudio .link {
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.brainStudio [hidden],
+.brainStudio :empty:is(small, p) {
+  display: none;
+}
+.brainStudio textarea {
+  resize: vertical;
+  min-height: 115px;
+}
+.brainStudio button:disabled {
+  opacity: 0.55;
+}
+.brainStudio details {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.brainStudio #history {
+  gap: 10px;
+}
+.brainStudio #history button {
+  justify-content: start;
+}
+@media (max-width: 780px) {
+  .brainStudio .research,
+  .brainStudio .filters {
+    grid-template-columns: 1fr;
+  }
+  .brainStudio .query {
+    grid-template-columns: 1fr auto;
+  }
+  .brainStudio .query input {
+    grid-column: 1/-1;
+  }
+}

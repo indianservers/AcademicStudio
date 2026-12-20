@@ -1,0 +1,55 @@
+[
+  {
+    "text": "Draw a leaf and label the main vein and blade.",
+    "answer": "A blade with a central midrib labelled.",
+    "type": "Diagram",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · school"
+  },
+  {
+    "text": "Solve 2x + 5 = 17.",
+    "answer": "7",
+    "type": "Numerical",
+    "options": [],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · school"
+  },
+  {
+    "text": "Solve 2x + 5 = 17.",
+    "answer": "6",
+    "type": "Numerical",
+    "options": [],
+    "marks": 3,
+    "language": "English",
+    "level": "Hard",
+    "exam": "Synthetic practice · school"
+  },
+  {
+    "text": "A 6 V battery drives 2 A. Find the resistance.",
+    "answer": "3 ohms",
+    "type": "Numerical",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · school"
+  },
+  {
+    "text": "Choose the verb in “Rain falls”.",
+    "answer": "falls",
+    "type": "MCQ",
+    "options": [
+      "Rain",
+      "falls"
+    ],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · school"
+  }
+]

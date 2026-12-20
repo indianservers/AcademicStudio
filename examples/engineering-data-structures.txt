@@ -1,0 +1,9 @@
+Unit 1: Organizing sequences
+Topics: Arrays, Linked lists, Stacks, Queues
+Learning outcomes: Choose a data structure for a printer queue and explain the ordering rule.
+6 periods
+
+Unit 2: Relationships and order
+Topics: Trees, Graphs, Sorting
+Learning outcomes: Model a campus network and explain how to represent its connections.
+5 periods

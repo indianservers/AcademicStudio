@@ -122,3 +122,47 @@ test("AI endpoint rejects non POST requests", async () => {
   };
   await handler({ method: "GET" }, res);
 });
+import {
+  stages,
+  grades,
+  boards,
+  hierarchy,
+  typesOfInstitution,
+} from "./hierarchy.js";
+import { outline, publish } from "./ingest.js";
+test("educational structure covers school, training and higher education", () => {
+  assert.deepEqual(grades.slice(0, 3), ["Nursery", "LKG", "UKG"]);
+  for (let i = 1; i <= 12; i++) assert.ok(grades.includes(String(i)));
+  for (const b of ["CBSE", "ICSE", "Cambridge", "IB", "State board"])
+    assert.ok(boards.includes(b));
+  for (const kind of [
+    "Intermediate college",
+    "Junior college",
+    "Engineering college",
+    "Degree college",
+    "Autonomous college",
+    "University",
+  ])
+    assert.ok(typesOfInstitution.includes(kind));
+  for (const stage of stages) assert.equal(hierarchy({ stage }).length, 7);
+  for (const stage of ["Professional", "Vocational"])
+    assert.equal(hierarchy({ stage })[6], "Competencies");
+  assert.equal(hierarchy({ stage: "Postgraduate" })[3], "Programme");
+  assert.equal(hierarchy({ stage: "Early years" })[0], "Theme");
+});
+test("approval is atomic, checks conflicts and preserves source links", () => {
+  const source = {
+    id: "course1",
+    units: outline(
+      "Unit I: Basics\nOne, Two\n2 periods\nLearning outcomes: count\nUnit II: More\nThree",
+    ),
+  };
+  assert.throws(() => publish(source, [{ name: "more" }], "2027-01-01"));
+  const chapters = publish(source, [], "2027-01-01");
+  assert.equal(chapters.length, 2);
+  assert.equal(chapters[0].outcome, "count");
+  assert.equal(chapters[0].periods, 2);
+  assert.equal(chapters[1].source, "course1");
+  assert.throws(() => publish({ ...source, approved: true }, [], "2027-01-01"));
+  assert.throws(() => outline("  "));
+});

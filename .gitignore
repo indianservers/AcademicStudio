@@ -3,3 +3,8 @@ dist/
 .vercel/
 .env*
 !.env.example
+*.log
+.firebase/
+screenshots/
+functions/brain/
+.codex-attachments/

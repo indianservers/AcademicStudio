@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Record the cash purchase of equipment for 500.",
+    "answer": "Debit Equipment 500 and credit Cash 500.",
+    "type": "Accounting",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · degree"
+  },
+  {
+    "text": "A team repeatedly misses deadlines because reviews queue behind one manager. Suggest a change and justify it.",
+    "answer": "Delegate routine approvals to reduce waiting time.",
+    "type": "Case study",
+    "options": [],
+    "marks": 2,
+    "language": "English",
+    "level": "Medium",
+    "exam": "Synthetic practice · degree"
+  },
+  {
+    "text": "Describe the purpose of a database index.",
+    "answer": "It provides an access path for efficient retrieval.",
+    "type": "Short answer",
+    "options": [],
+    "marks": 3,
+    "language": "English",
+    "level": "Hard",
+    "exam": "Synthetic practice · degree"
+  },
+  {
+    "text": "Mean of 8, 11, 14.",
+    "answer": "11",
+    "type": "Numerical",
+    "options": [],
+    "marks": 1,
+    "language": "English",
+    "level": "Easy",
+    "exam": "Synthetic practice · degree"
+  }
+]
