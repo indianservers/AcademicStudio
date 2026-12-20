@@ -14,6 +14,45 @@ service cloud.firestore {
    function writable() {
     return owns() || (request.auth != null && role() == 'Editor');
    }
+   match /mapCourses/{scope} {
+    function permitted(){
+     return owns() || (readable() && get(/databases/$(database)/documents/studios/$(owner)/mapCourses/$(scope)/access/$(request.auth.uid)).data.role in ['Viewer','Editor']);
+    }
+    match /access/{member} {allow get: if owns() || (readable() && request.auth.uid==member);}
+    match /catalog/{id} {allow read: if permitted();}
+    match /maps/{id} {
+     allow get: if permitted() && !resource.data.get('deleted',false);
+     match /blocks/{block} {
+      allow get: if permitted() && !get(/databases/$(database)/documents/studios/$(owner)/mapCourses/$(scope)/maps/$(id)).data.get('deleted',false);
+     }
+     match /versions/{revision} {
+      allow read: if permitted() && !get(/databases/$(database)/documents/studios/$(owner)/mapCourses/$(scope)/maps/$(id)).data.get('deleted',false);
+     }
+    }
+    match /generation/{id} {allow get: if permitted() && request.auth.uid==resource.data.uid;}
+    match /audit/{id} {allow read: if owns();}
+   }
+   match /examSeals/{seal} {
+    allow get: if writable();
+    allow create: if owns() && request.resource.data.keys().hasOnly(['digest','body'])
+      && request.resource.data.digest.matches('[0-9a-f]{64}')
+      && request.resource.data.body is string && request.resource.data.body.size() <= 750000;
+   }
+   match /releases/{id} {
+    allow get: if owns() || (request.auth != null && readable()
+      && resource.data.recipient == request.auth.uid
+      && resource.data.from <= request.time && request.time < resource.data.until);
+    allow create, update: if owns()
+      && request.resource.data.keys().hasOnly(['recipient','from','until','body','seal'])
+      && id.matches('[a-zA-Z0-9_-]+') && request.resource.data.seal.matches(id + '_[0-9]+')
+      && exists(/databases/$(database)/documents/studios/$(owner)/examSeals/$(request.resource.data.seal))
+      && request.resource.data.recipient is string
+      && request.resource.data.from is timestamp && request.resource.data.until is timestamp
+      && request.resource.data.from < request.resource.data.until
+      && request.resource.data.until > request.time
+      && request.resource.data.body is string && request.resource.data.body.size() <= 750000;
+    allow delete: if owns();
+   }
    match /staff/{record} {
     allow read: if writable();
     allow create,update: if writable() && request.resource.data.keys().hasOnly(['body']) && request.resource.data.body is string && request.resource.data.body.size()<=750000;

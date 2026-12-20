@@ -21,6 +21,10 @@ import { config } from "./firebase-config";
 export async function connect() {
   const app = initializeApp(config),
     auth = getAuth(app);
+  if (import.meta.env.VITE_MAP_APP_CHECK_SITE_KEY) {
+    const {initializeAppCheck, ReCaptchaV3Provider} = await import("firebase/app-check");
+    initializeAppCheck(app, {provider: new ReCaptchaV3Provider(import.meta.env.VITE_MAP_APP_CHECK_SITE_KEY), isTokenAutoRefreshEnabled: true});
+  }
   if (localStorage.getItem("analytics") === "yes") {
     import("firebase/analytics")
       .then(async (a) => {
@@ -44,6 +48,23 @@ export async function connect() {
     user,
     owner,
     token: () => user.getIdToken(),
+    async checkSeal(exam) {
+      const seal = await getDoc(doc(root, "examSeals", exam.id + "_" + exam.version));
+      if (!seal.exists() || seal.data().digest !== exam.digest)
+        throw Error("Approved snapshot missing or changed. Reload before exporting.");
+    },
+    async scheduleExam(id, release, body) {
+      await this.checkAccess();
+      if (this.role !== "Owner") throw Error("Owner access required.");
+      const ref = doc(root, "releases", id);
+      if (!release) return deleteDoc(ref);
+      return setDoc(ref, { seal: id + "_" + release.version, recipient: release.recipient, from: new Date(release.from),
+        until: new Date(release.to), body: JSON.stringify(body) });
+    },
+    async readExam(id) {
+      if (!/^[\w-]{1,100}$/.test(id)) throw Error("Enter the release ID.");
+      return JSON.parse((await getDoc(doc(root, "releases", id))).data().body);
+    },
     toggle: () => signOut(auth),
     join(id) {
       localStorage.setItem("team:" + user.uid, id);
@@ -53,6 +74,13 @@ export async function connect() {
       const snap = await getDoc(root);
       if ((snap.data()?.revision || 0) !== revision)
         throw Error("Workspace changed. Reload before searching.");
+    },
+    async ensureMapCourse(courseId, body) {
+      const snap = await getDoc(root);
+      const courses = JSON.parse(snap.data()?.body || '{"courses":[]}').courses;
+      if (courses.some(c => c.bankId === courseId)) return;
+      if (snap.exists()) throw Error("Save your course in Academic Studio before saving maps.");
+      await this.write(body);
     },
     async read() {
       this.role =
@@ -78,6 +106,18 @@ export async function connect() {
       });
       for (const [key, value] of parts.staff)
         if (previous.get(key) !== value) {
+          if (key.startsWith("exams_")) {
+            const exam = JSON.parse(value).r;
+            const old = JSON.parse(previous.get(key) || "{}").r;
+            if (exam.status === "Locked" && old?.status !== "Locked") {
+              if (this.role !== "Owner" || old?.status !== "Approved" || old.digest !== exam.digest)
+                throw Error("Reload the approved version before locking.");
+              batch.set(doc(root,"examSeals",exam.id+"_"+exam.version),{
+                digest:exam.digest, body:value,
+              });
+              writes++;
+            }
+          }
           batch.set(doc(staff, key), { body: value });
           writes++;
         }

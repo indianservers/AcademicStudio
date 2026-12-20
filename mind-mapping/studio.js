@@ -12,7 +12,13 @@ import {topics,blooms,formats,levels} from '../bank/model.js'
 import {documents,generate,illustrate,templates} from './sources.js'
 import {exportMap} from './exports.js'
 
-export async function openMind({db,c,cloud,save}){
+export async function openMind({db,c,cloud,save,ensureCourse}){
+ for(const course of db.courses)course.graphKey??=course.bankId
+ let prepared=false
+ async function write(...args){
+ if(!prepared){await ensureCourse();prepared=true}
+ return repo.save(...args)
+ }
  const ci=db.courses.indexOf(c),brain=buildGraph(db,cloud),concepts=brain.byCourse[ci],repo=await repository(cloud,c)
  const host=document.createElement('div')
  host.className='mm'+(innerWidth<1000?' shut':'')
@@ -41,7 +47,7 @@ export async function openMind({db,c,cloud,save}){
  if(!next.nodes.length)throw Error('Map requires a central concept.')
  graphSchema.parse(next)
  stack.record(state.g);state.g=next
- if(reason)checkpoint=reason
+ if(currentStatus==='approved')currentStatus='draft';if(reason)checkpoint=reason
  changed();render(refit)
  }
  function render(fit=false){
@@ -62,20 +68,20 @@ export async function openMind({db,c,cloud,save}){
  }
  async function persist(){
  clearTimeout(timer)
- if(writing)await writing
+ while(writing)await writing
  if(!dirty||state.readonly)return
  if(conflict)throw Error('Another version exists. Save a copy or reopen from the library.')
  const saved=seq,body={...state.g,view:engine.view()}
  status.textContent='Saving…'
- writing=repo.save(id,version,body,checkpoint,currentStatus).then(row=>{
- version=row.version;checkpoint=''
+ writing=write(id,version,body,checkpoint,currentStatus).then(row=>{
+ version=row.version;if(seq===saved)checkpoint=''
  dirty=seq!==saved;status.textContent=dirty?'Unsaved changes':(repo.local?'Saved locally':'Saved to cloud')+' · v'+version
  rows=[row,...rows.filter(r=>r.id!==id)]
  if(!unsubscribe)watch()
  }).catch(e=>{status.textContent=navigator.onLine?'Save failed · retry':'Offline · pending';throw e}).finally(()=>writing=null)
  await writing
  }
- async function flush(){while(writing||dirty)await persist()}
+ async function flush(){if(state.readonly)return;while(writing||dirty)await persist()}
  function load(row){
  unsubscribe?.();unsubscribe=null;clearTimeout(timer);dirty=false;conflict=false;stack=history()
  id=row.id||uid();version=row.version||0;currentStatus=row.status||'draft';checkpoint=''
@@ -99,17 +105,19 @@ export async function openMind({db,c,cloud,save}){
  edit(g=>{const n=index(g).by.get(target);n.collapsed=!n.collapsed})
  }
  function thumb(r){
- const p=r.preview||[],mx=Math.max(1,...p.map(a=>Math.abs(a[0]))),my=Math.max(1,...p.map(a=>Math.abs(a[1])))
- return `<svg width="54" height="40" viewBox="-28 -21 56 42">${p.map(([x,y,color])=>`<path d="M0 0L${x/mx*22} ${y/my*16}" stroke="${esc(color)}"/><circle cx="${x/mx*22}" cy="${y/my*16}" r="3" fill="${esc(color)}"/>`).join('')}</svg>`
+ const p=r.preview||[],mx=Math.max(1,...p.map(a=>Math.abs(a.x))),my=Math.max(1,...p.map(a=>Math.abs(a.y)))
+ return `<svg width="54" height="40" viewBox="-28 -21 56 42">${p.map(({x,y,color})=>`<path d="M0 0L${x/mx*22} ${y/my*16}" stroke="${esc(color)}"/><circle cx="${x/mx*22}" cy="${y/my*16}" r="3" fill="${esc(color)}"/>`).join('')}</svg>`
  }
  function entries(list){
  return list.map(r=>`<button class="mm-entry" data-open="${esc(r.id)}">${thumb(r)}<span>${esc(r.title)}<small>${r.count} nodes · v${r.version} · ${esc(r.status)}</small></span></button>`).join('')||'<small>No matching maps</small>'
  }
  function inspect(){
- libraryView=false
+ libraryView=false;panel.oninput=null
  const n=focus(),g=state.g,info=intelligence(g,concepts)
  const actions=(...pairs)=>'<div class="mm-row">'+pairs.map(([k,t])=>btn(k,t)).join('')+'</div>'
  const missing=info.missing.map(n=>n.title)
+ const linked=new Set(g.nodes.map(n=>n.concept))
+ const gaps=brain.edges.filter(e=>e.type==='REQUIRES'&&linked.has(e.from)&&!linked.has(e.to)).map(e=>brain.byId.get(e.to)?.title)
  const links=g.edges.filter(e=>[e.from,e.to].includes(n.id))
  const people=g.comments?.filter(x=>x.node===n.id)||[]
  const style=field('type','Node type',n.type,types)+field('subtitle','Subtitle',n.subtitle)+field('description','Description, LaTeX or answer',n.description,'area')+field('tags','Tags',n.tags)+field('icon','Icon',n.icon)+field('shape','Shape',n.shape,['Auto','Card','Circle','Pill'])+field('border','Border',n.border,['solid','dashed','dotted','none'])+field('size','Title size',n.size||19,'number')+field('width','Width',n.width||244,'number')+field('height','Height',n.height||128,'number')+field('background','Background',n.background||'#ffffff','color')+field('source','Reference',n.source)+field('outcome','Learning outcome',n.outcome)+field('alt','Image description',n.alt)
@@ -120,14 +128,14 @@ export async function openMind({db,c,cloud,save}){
  ${field('title','Node name',n.title)}
  <div class="mm-row">${palette.map(color=>`<button aria-label="Accent ${color}" data-color="${color}" style="background:${color}">${color===(n.color||palette[0])?'✓':''}</button>`).join('')}</div>
  ${actions(['add','＋ Add child'],['delete','Delete'],['nodeAI','AI actions'])}
- <details><summary>Content & appearance</summary>${style}${actions(['image','Upload image'],['illustrate','AI illustration'],['clearImage','Remove image'],['verify','Verify node'],['lock',n.locked?'Unlock':'Lock'])}</details>
+ <details><summary>Content & appearance</summary>${style}${actions(['image','Upload image'],['illustrate','AI illustration'],['clearImage','Remove image'],['plot','Toggle math plot'],['verify','Verify node'],['lock',n.locked?'Unlock':'Lock'])}</details>
  <details><summary>Connections & editing</summary>${actions(['connect','Connect'],['parent','Reparent'],['copy','Copy'],['paste','Paste'],['duplicate','Duplicate'],['front','Front'],['back','Back'],['collapse','Fold / unfold'],['branch',state.branch?'Drag node':'Drag branch'],['snap',state.snap?'Disable snap':'Snap to grid'])}
  ${links.map(e=>`<button data-rel="${e.id}">${esc(e.label||e.relation)} ↗</button>`).join('')}</details>
  <details><summary>Academic Brain & questions</summary><p>${esc(n.source)}</p>${actions(['brain','Link concept'],['related','Suggestions'],['question','Question Bank'],['translate','Translations'])}</details>
  <details><summary>Map intelligence · ${info.coverage??'—'}% covered</summary>
  <p>${g.nodes.length} concepts · ${g.nodes.length-1+g.edges.length} relationships · Depth ${info.depth}</p>
  <p>${info.unverified} unverified · ${info.unlinked} without references · ${info.outcomes} outcomes</p>
- <p>Missing (${missing.length}) · ${esc(missing.join(', ')||'None')}</p><p>Repeated labels · ${esc(info.duplicates.join(', ')||'None')}</p>
+ <p>Missing (${missing.length}) · ${esc(missing.join(', ')||'None')}</p><p>Missing prerequisites · ${esc(gaps.join(', ')||'None')}</p><p>Repeated labels · ${esc(info.duplicates.join(', ')||'None')}</p>
  ${actions(['related','Check prerequisites'])}</details>
  <details><summary>Discussion (${people.length})</summary>${people.map(p=>`<p>${p.reply?'↳ ':''}${esc(p.body)}<small>${esc(p.author)} ${p.resolved?'✓':''}</small><button data-reply="${p.id}">Reply</button><button data-resolve="${p.id}">Resolve</button></p>`).join('')}${btn('comment','Comment')}</details>
  <details open><summary>Saved maps (${rows.length})</summary>${entries(rows.filter(r=>!r.archived).slice(0,3))}</details>
@@ -149,7 +157,7 @@ export async function openMind({db,c,cloud,save}){
  ${field('filter','Search maps')+field('group','Show','All',['All','Mine','Favorites','Templates','Approved','Archived','Shared'])+field('order','Sort','Modified',['Modified','Title','Created'])}
  <div class="mm-row">${btn('grid','Grid / list')+btn('new','New map')+btn('import','Import')}</div>
  <div class="mm-list"></div><h3>Current map</h3>
- <div class="mm-row">${[['copyMap','Duplicate'],['favorite','★ Favorite'],['folder',g.folder||'Move to folder'],['template',g.template?'Unmark template':'Make template'],['archive',g.archived?'Restore':'Archive'],['history','Versions'],['review','Request review'],['export','Export'],...(canAdmin?[['approve','Approve'],['deleteMap','Delete map'],...(!repo.local?[['grant','Course access']]:[])]:[])].map(([k,t])=>btn(k,t)).join('')}</div>`
+ <div class="mm-row">${[['copyMap','Duplicate'],['favorite','★ Favorite'],['folder',g.folder||'Move to folder'],['template',g.template?'Unmark template':'Make template'],['archive',g.archived?'Restore':'Archive'],['history','Versions'],['checkpoint','Name version'],['review','Request review'],['export','Export'],...(canAdmin?[['approve','Approve'],['deleteMap','Delete map'],...(!repo.local?[['grant','Course access']]:[])]:[])].map(([k,t])=>btn(k,t)).join('')}</div>`
  const filter=()=>{
  const query=q('[name=filter]').value.toLowerCase(),group=q('[name=group]').value,order=q('[name=order]').value
  const list=rows.filter(r=>([r.title,r.search,r.folder].join(' ').toLowerCase().includes(query))&&(group==='Archived'?r.archived:!r.archived)&&({Mine:r.by===repo.actor,Favorites:localStorage.getItem('fav:'+repo.actor+r.id),Templates:r.template,Approved:r.status==='approved',Shared:r.by!==repo.actor}[group]??group==='All'))
@@ -239,8 +247,10 @@ export async function openMind({db,c,cloud,save}){
  if(d?.mode==='Copy')await start(old,true)
  else if(d)edit(g=>{for(const k in g)delete g[k];Object.assign(g,old)},'Before restore',true)
  }
- async function open(id){
- await flush();load(await repo.read(id))
+ async function open(target){
+ if(conflict){if(!confirm('Discard the local conflict and reopen?'))return;await repo.forget(id)}
+ else await flush()
+ load(await repo.read(target))
  }
  let slides=[],slide=0,before
  function present(delta){
@@ -249,15 +259,31 @@ export async function openMind({db,c,cloud,save}){
  state.g=structuredClone(state.g)
  for(const n of state.g.nodes)n.collapsed=false
  slides=[...descendants(state.g,[root(state.g).id])]
- slide=0;host.classList.add('teach');state.present=true
+ slide=0;host.classList.add('teach');q('.mm-show').hidden=false;state.present=true
  }
  slide=Math.min(slides.length-1,Math.max(0,slide+delta))
  state.reveal=new Set(slides.slice(0,slide+1));state.selected=new Set([slides[slide]])
  engine.fit(state.reveal)
  }
+ async function reflow(name,reset){
+ const current=state.g,revision=seq
+ if(current.nodes.length<500)return edit(g=>arrange(g,name,reset),'Before layout change',true)
+ const worker=new Worker(new URL('./layout.worker.js',import.meta.url),{type:'module'})
+ message('Arranging '+current.nodes.length+' concepts…')
+ try{
+ const result=await new Promise((resolve,reject)=>{
+ worker.onmessage=e=>e.data.error?reject(Error(e.data.error)):resolve(e.data.graph)
+ worker.onerror=()=>reject(Error('Layout worker failed.'))
+ worker.postMessage({graph:current,layout:name,reset})
+ })
+ if(revision!==seq||current!==state.g||!host.isConnected)throw Error('Map changed. Please arrange again.')
+ edit(g=>Object.assign(g,result),'Before layout change',true)
+ message('Layout ready')
+ }finally{worker.terminate()}
+ }
  async function action(k){
  const g=state.g,n=focus(),ids=state.selected.size?state.selected:new Set([n.id])
- if(state.present&&!['end','next','prev','recall','answer','full','in','out','fit','focus'].includes(k))return
+ if(state.present&&!['end','next','prev','recall','enlarge','explain','answer','full','in','out','fit','focus'].includes(k))return
  switch(k){
  case 'exit':
  if((dirty||writing)&&!conflict)try{await flush()}catch(e){if(!confirm(e.message+' Close with unsaved edits?'))return}
@@ -268,19 +294,19 @@ export async function openMind({db,c,cloud,save}){
  case 'in':case 'out':return engine.zoom(k==='in'?1.25:.8)
  case 'fit':return engine.fit()
  case 'focus':return engine.fit(descendants(g,ids,true))
- case 'arrange':return edit(v=>arrange(v,v.layout,true),'Before arrangement',true)
+ case 'arrange':return reflow(g.layout,true)
  case 'panel':host.classList.toggle('shut');engine.fit();return
  case 'library':rows=await repo.list();showLibrary();return
  case 'inspect':return inspect()
  case 'grid':q('.mm-list').classList.toggle('mm-grid');return
- case 'save':if(!version&&!dirty)changed();await flush();inspect();return
+ case 'save':if(state.readonly)throw Error('Read-only map.');if(!dirty)changed();await flush();inspect();return
  case 'copyMap':{
  const copy=structuredClone(g);copy.nodes[0].title+=' · Copy'
  if(writing)await writing.catch(()=>{})
  if(conflict||dirty){await repo.forget(id);dirty=false;conflict=false}
  return start(copy,true)}
  case 'undo':case 'redo':
- if(!state.readonly){state.g=stack.step(g,k==='redo');state.selected.clear();changed();render()}return
+ if(!state.readonly){currentStatus='draft';state.g=stack.step(g,k==='redo');state.selected.clear();changed();render()}return
  case 'new':{
  const d=await modal('Create a mind map',field('title','Central concept',c.subject)+field('template','Template','Blank',['Blank',...Object.keys(templates)])+field('text','Notes · one branch per line, indent children','','area'),'Create')
  if(!d)return
@@ -335,6 +361,10 @@ export async function openMind({db,c,cloud,save}){
  return}
  case 'related':return related(n)
  case 'question':return question(n)
+ case 'checkpoint':{
+ const name=prompt('Name this version')
+ if(name){await action('save');checkpoint=name;changed();await flush();message('Version saved')}
+ return}
  case 'history':return revisions()
  case 'comment':return discussion()
  case 'contrast':host.classList.toggle('contrast');return
@@ -353,11 +383,14 @@ export async function openMind({db,c,cloud,save}){
  case 'grant':{
  const d=await modal('Access for this course',field('member','Existing workspace member UID')+field('role','Access','Viewer',['Viewer','Editor','Remove']))
  if(d){await repo.call('mapAccess',d);message('Access updated')}return}
+ case 'enlarge':case 'explain':{
+ const url=n.asset?await repo.asset(n.asset):''
+ return modal(n.title,(url?'<img style="width:100%" alt="'+esc(n.alt)+'" src="'+esc(url)+'">':'')+'<p>'+esc(n.description)+'</p><small>'+esc(n.source)+'</small>','')}
  case 'present':await flush();return present(0)
  case 'next':case 'prev':return present(k==='next'?1:-1)
  case 'recall':state.recall=new Set([...state.reveal].slice(1));engine.render();return
  case 'answer':state.recall=null;engine.render();return
- case 'end':if(state.present){state.present=false;state.g=before.g;state.reveal=state.recall=null;host.classList.remove('teach');engine.render(before.view);inspect()}return
+ case 'end':if(state.present){state.present=false;state.g=before.g;state.reveal=state.recall=null;host.classList.remove('teach');q('.mm-show').hidden=true;engine.render(before.view);inspect()}return
  case 'export':return exportMap(g,n,repo,engine.view(),q('.mm-view'))
  case 'import':{
  const d=await modal('Import editable map','<input type="file" name="file" accept=".json" required>','Import')
@@ -372,7 +405,8 @@ export async function openMind({db,c,cloud,save}){
  case 'image':case 'illustrate':{
  const data=await illustrate(n,repo,k==='illustrate',message)
  if(data)update(data);return}
- case 'clearImage':return update({asset:undefined,imageReview:false})
+ case 'plot':return update({hidePlot:!n.hidePlot})
+ case 'clearImage':return update({asset:undefined,imageReview:false,hidePlot:true})
  case 'translate':{
  const t=await pick(n.translations||[],'Available translations',v=>v.language+' · '+v.title)
  if(t)update({title:t.title,description:t.description});return}
@@ -406,7 +440,7 @@ export async function openMind({db,c,cloud,save}){
  })
  title.onchange=guard(()=>{const v=title.value.trim();if(v)edit(g=>{root(g).title=v;root(g).verified=false})})
  input.onchange=guard(()=>{const {ch,n}=sources[input.selectedIndex];return start(fromBrain(brain,ci,c,ch,n))})
- layout.onchange=guard(()=>edit(g=>arrange(g,layout.value),'Before layout change',true))
+ layout.onchange=guard(()=>reflow(layout.value,false))
  listen('keydown',e=>{
  if(host.querySelector('dialog[open]'))return
  if(e.target.closest('input,textarea,select,[contenteditable]')){
@@ -430,6 +464,6 @@ export async function openMind({db,c,cloud,save}){
  try{
  rows=await repo.list();inspect()
  const queued=await repo.pending()
- if(queued.length&&confirm('Recover an unsynchronized map?')){const r=queued[0];load({...r,graph:JSON.parse(r.body)});changed()}
+ if(!state.readonly&&queued.length&&confirm('Recover an unsynchronized map?')){const r=queued[0];load({...r,graph:JSON.parse(r.body)});changed()}
  }catch(e){message('Map library unavailable. '+e.message)}
 }

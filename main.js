@@ -324,6 +324,8 @@ const tile = (i, s) =>
   `<span class="icon" style="color:${colors[i % 5]};background:${colors[i % 5]}16">${icon(s)}</span>`;
 const list = (arr, fn) =>
   arr.map(fn).join("") || '<p class="item">Nothing here yet.</p>';
+import { mountExams } from "./exam/ui.js";
+let examState = {};
 function render() {
   disposeBrain?.();
   disposeBrain = null;
@@ -552,9 +554,14 @@ function render() {
       );
   if (page === 8) html += account();
   if (page === 5 && doc) html = paperView();
+  if (page === 5 && !doc) {
+    if (examState.course !== c.bankId) examState = { course: c.bankId };
+    html = '<div class="exam"></div>' + (examState.id || cloud.role === "Viewer" ? "" : '<div class="classic">' + html + "</div>");
+  } else examState = {};
   main.innerHTML = "<section>" + html + "</section>";
   paint();
   bindViews();
+  if (page === 5 && !doc) mountExams($(".exam"), {c,db,cloud,field,form,save,render,state:examState,flush:()=>queue});
   if (page === 4) {
     if (bankState.course !== c.bankId) bankState = { course: c.bankId };
     mountBank($(".bank"), {
@@ -646,9 +653,17 @@ function render() {
       launch.disabled = true;
       try {
         await queue;
-        if (!cloud.user && !localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(db));
+        if (!cloud.user) {
+          const existing = JSON.parse(localStorage.getItem(key) || 'null');
+          if (!existing || !existing.courses[index]?.bankId) localStorage.setItem(key, JSON.stringify(db));
+        }
         const {openMind} = await import("./mind-mapping/studio.js");
-        await openMind({db,c,cloud,save});
+        const ensureCourse = async () => {
+          if (!cloud.user || cloud.role !== "Owner") return;
+          await queue;
+          await cloud.ensureMapCourse(c.bankId, JSON.stringify(db));
+        };
+        await openMind({db,c,cloud,save,ensureCourse});
       } catch (error) {
         alert(error.message);
       } finally { launch.disabled = false; }
@@ -939,6 +954,7 @@ document.addEventListener("click", async (e) => {
       templates: [],
       imports: [],
       bankJobs: [],
+      exams: [],
     });
 
     bankState = {};

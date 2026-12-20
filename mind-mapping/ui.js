@@ -1,7 +1,7 @@
 import {createIcons,BookOpen,MousePointer2,Hand,GitBranch,SquarePlus,StickyNote,ZoomIn,Maximize,Scan,Undo2,Redo2,Library,Pencil,Trash2,Sparkles,Upload,Save,Search,PanelRight,Presentation,Plus,Minus,ArrowLeft,ListTree,BoxSelect,FileText,Layers,Network,History,ChevronDown} from 'lucide'
 import {esc} from './canvas.js'
 const icons={BookOpen,MousePointer2,Hand,GitBranch,SquarePlus,StickyNote,ZoomIn,Maximize,Scan,Undo2,Redo2,Library,Pencil,Trash2,Sparkles,Upload,Save,Search,PanelRight,Presentation,Plus,Minus,ArrowLeft,ListTree,BoxSelect,FileText,Layers,Network,History,ChevronDown}
-export const paint=()=>createIcons({icons})
+export const paint=root=>createIcons({icons,root})
 export const btn=(id,label,icon='',hide=false)=>`<button type="button" data-do="${id}" aria-label="${esc(label)}" title="${esc(label)}">${icon?`<i data-lucide="${icon}"></i>`:''}${hide?'':esc(label)}</button>`
 export const options=(items,selected)=>items.map(x=>`<option ${x===selected?'selected':''}>${esc(x)}</option>`).join('')
 export const field=(key,name,value='',items)=>`<label>${esc(name)}${Array.isArray(items)?`<select name="${key}">${options(items,value)}</select>`:items==='area'?`<textarea name="${key}">${esc(value)}</textarea>`:`<input type="${items||'text'}" name="${key}" value="${esc(value)}">`}</label>`
@@ -33,8 +33,8 @@ export function frame(host,c,layouts){
  <div class="mm-tools mm-float">${b('select','Select','MousePointer2')+b('pan','Pan','Hand')+b('box','Rectangle select','BoxSelect')+b('connect','Connect concepts','GitBranch')+b('add','Add child','SquarePlus')+b('note','Add note','StickyNote')}</div>
  <div class="mm-quick mm-float" hidden>${btn('rename','Rename','Pencil')+btn('add','Add branch','GitBranch')+b('delete','Remove','Trash2')+btn('menu','⋯')}</div>
  <div class="mm-bottom mm-float">${btn('fit','Fit','Scan')+b('out','Zoom out','Minus')}<span class="mm-percent"></span>${b('in','Zoom in','Plus')+b('focus','Fit branch','ZoomIn')+b('full','Fullscreen','Maximize')}</div>
- <div class="mm-show mm-float" hidden>${btn('prev','Previous')+btn('next','Next')+btn('recall','Recall')+btn('answer','Reveal')+btn('end','Exit presentation')}</div>
+ <div class="mm-show mm-float" hidden>${btn('prev','Previous')+btn('next','Next')+btn('recall','Recall')+btn('answer','Reveal')+btn('explain','Details')+btn('end','Exit presentation')}</div>
  <div class="mm-message" role="status" hidden></div></div>
  <div class="mm-side"><div class="mm-tabs">${btn('inspect','Inspector','Pencil')+btn('library','Library','Library')}</div><div class="mm-panel"></div><div class="mm-nav"><b>Minimap</b><canvas class="mm-mini" width="460" height="164"></canvas></div></div></div>`
- paint()
+ paint(host)
 }

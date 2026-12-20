@@ -52,6 +52,39 @@ console.log("Staff bank permissions passed");
 const job = (u, id = "source-1") => doc(root(u), "jobs", id);
 const deny = (promise) =>
   assert.rejects(promise, { code: "permission-denied" });
+const release = (x) => doc(root(x), "releases", "exam");
+const schedule = {
+  seal: "exam_1",
+  recipient: b.uid,
+  from: new Date(Date.now() + 60000),
+  until: new Date(Date.now() + 120000),
+  body: "student",
+};
+const seal = (x) => doc(root(x), "examSeals", "exam_1");
+const archive = { digest: "a".repeat(64), body: "faculty" };
+await deny(setDoc(release(a), schedule));
+await deny(setDoc(seal(b), archive));
+await setDoc(seal(a), archive);
+await deny(setDoc(seal(a), archive));
+await deny(deleteDoc(seal(a)));
+await deny(getDoc(seal(outsider)));
+console.log("Exam snapshot immutability and missing snapshot rejection passed");
+await setDoc(release(a), schedule);
+await deny(getDoc(release(b)));
+await deny(setDoc(release(b), schedule));
+await deny(getDocs(collection(root(b), "releases")));
+schedule.from = new Date(Date.now() - 1000);
+await setDoc(release(a), schedule);
+assert.equal((await getDoc(release(b))).data().body, "student");
+await deny(getDoc(release(outsider)));
+await setDoc(release(a), { ...schedule, recipient: outsider.uid });
+await deny(getDoc(release(b)));
+await deny(getDoc(release(outsider)));
+await deleteDoc(release(a));
+await deny(getDoc(release(b)));
+console.log(
+  "Exam release membership, window, recipient, withdrawal and owner controls passed",
+);
 const attrs = {
   owner: a.uid,
   sourceId: "source-1",

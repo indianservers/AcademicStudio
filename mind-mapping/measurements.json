@@ -1,0 +1,53 @@
+{
+  "browser": "158.0.8127.108",
+  "columns": [
+    "nodes",
+    "layoutMs",
+    "fitThroughTwoFramesMs",
+    "meanZoomThroughTwoFramesMs",
+    "maxZoomThroughTwoFramesMs",
+    "compactNodes"
+  ],
+  "results": [
+    [
+      25,
+      1.1,
+      45.7,
+      53.9,
+      210.3,
+      0
+    ],
+    [
+      100,
+      0.5,
+      75.1,
+      32,
+      33.4,
+      0
+    ],
+    [
+      250,
+      0.5,
+      31,
+      33.3,
+      33.5,
+      0
+    ],
+    [
+      1000,
+      1.8,
+      26.9,
+      37.5,
+      66.7,
+      1000
+    ],
+    [
+      5000,
+      6.1,
+      144.8,
+      33.4,
+      39.5,
+      5000
+    ]
+  ]
+}

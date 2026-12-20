@@ -17,6 +17,11 @@ export async function repository(cloud,course){
  const path='maps/'+key.parse(id)+(version?'/versions/'+Number(version):'')
  const record=local?await db.get(version?'versions':'maps',prefix+id+(version?'/'+version:'')):(await fs.getDoc(fs.doc(store,base+'/'+path))).data()
  if(!record)throw Error('Map unavailable or removed.')
+ if(!local&&record.parts){
+ const parts=await Promise.all(Array.from({length:record.parts},(_,i)=>fs.getDoc(fs.doc(store,base+'/maps/'+id+'/blocks/'+record.version+'_'+i))))
+ if(parts.some(p=>!p.exists()))throw Error('Map changed during loading. Reopen it.')
+ record.body=parts.map(p=>p.data().text).join('')
+ }
  return {...record,graph:graphSchema.parse(JSON.parse(record.body))}
  }
  const channel=new BroadcastChannel('maps:'+prefix)
@@ -46,7 +51,15 @@ export async function repository(cloud,course){
  read,
  async list(id){
  const path=id?'maps/'+key.parse(id)+'/versions':'catalog'
- const rows=local?await db.getAll(id?'versions':'maps',range(prefix+(id?id+'/':''))):(await fs.getDocs(fs.query(fs.collection(store,base+'/'+path),fs.limit(200)))).docs.map(d=>d.data())
+ const rows=local?await db.getAll(id?'versions':'maps',range(prefix+(id?id+'/':''))):[]
+ if(!local){
+ let last
+ do{
+ const page=await fs.getDocs(fs.query(fs.collection(store,base+'/'+path),fs.orderBy('updated','desc'),...(last?[fs.startAfter(last)]:[]),fs.limit(50)))
+ rows.push(...page.docs.map(d=>d.data()))
+ last=page.size===50?page.docs.at(-1):null
+ }while(last)
+ }
  return rows.map(({body,...r})=>r).sort((a,b)=>b.updated-a.updated)
  },
  watch(id,cb,fail){
@@ -67,7 +80,7 @@ export async function repository(cloud,course){
  }
  const tx=db.transaction(['maps','versions'],'readwrite'),maps=tx.objectStore('maps'),prior=await maps.get(prefix+id)
  if((prior?.version||0)!==version)throw Error('Map changed in another tab. Save a copy or reopen.')
- const row={id,title:graph.nodes[0].title,updated:Date.now(),created:prior?.created||Date.now(),by:actor,version:version+1,status,count:graph.nodes.length,folder:graph.folder||'',template:!!graph.template,archived:!!graph.archived,preview:graph.nodes.slice(0,14).map(n=>[n.x,n.y,n.color||'#2655ee']),search:graph.nodes.map(n=>[n.title,n.tags].join(' ')).join(' ').slice(0,4000)}
+ const row={id,title:graph.nodes[0].title,updated:Date.now(),created:prior?.created||Date.now(),by:actor,version:version+1,status,count:graph.nodes.length,folder:graph.folder||'',template:!!graph.template,archived:!!graph.archived,preview:graph.nodes.slice(0,14).map(n=>({x:n.x,y:n.y,color:n.color||'#2655ee'})),search:graph.nodes.map(n=>[n.title,n.tags].join(' ')).join(' ').slice(0,4000)}
  if(checkpoint&&prior)await tx.objectStore('versions').put({...prior,checkpoint},prefix+id+'/'+version)
  await maps.put({...row,body},prefix+id);await tx.done
  channel.postMessage(row)

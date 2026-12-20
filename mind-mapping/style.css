@@ -38,7 +38,7 @@
 .mm-view{flex:1;min-width:0;position:relative;overflow:hidden;touch-action:none;user-select:none;outline:none!important;background:radial-gradient(#e1e6ef 0.8px,transparent 1px) 0 0/17px 17px,#fdfefe}
 .mm-world,.mm-world>svg,.mm-node,.mm-dot,.mm-box{position:absolute;left:0;top:0;transform-origin:0 0}
 .mm-world>svg{overflow:visible;pointer-events:none}
-.mm-world text{cursor:pointer;pointer-events:auto;fill:#34405a;stroke:white;stroke-width:5;paint-order:stroke;text-anchor:middle;font-weight:600}
+.mm-world>svg>text{cursor:pointer;pointer-events:auto;fill:#34405a;stroke:white;stroke-width:5;paint-order:stroke;text-anchor:middle;font-weight:600}
 .mm-node,.mm-dot{transform:translate(-50%,-50%);cursor:grab;border-radius:16px;border:1px solid #e0e4e9;background:var(--bg);box-shadow:0 5px 14px #1f355010,0 2px 3px #20325108;display:flex;align-items:center;gap:10px;padding:6px}
 .mm-dot{background:var(--accent)}
 .mm-node:before{content:'';width:8px;height:8px;position:absolute;left:-5px;top:calc(50% - 4px);border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px white}
@@ -78,3 +78,18 @@
 .mm.contrast{filter:contrast(1.35)}
 @media(max-width:1000px){.mm-side{position:absolute;right:0;top:110px;bottom:0;width:275px}.mm-brand{display:none}.mm-head{padding:5px;gap:3px}.mm-head button{font-size:0;gap:0;padding:8px}.mm output{max-width:86px}.mm-source select{max-width:55vw}.mm-title small{white-space:nowrap}.mm-tools{left:4px}.mm-show{flex-wrap:wrap;width:max-content;max-width:95%}}
 @media(prefers-reduced-motion:reduce){.mm *{transition:none!important}}
+.mm-message{pointer-events:none}
+.mm-plot{width:40%;flex-shrink:0;border-radius:9px}.mm-node.central .mm-plot{width:85%;max-height:60%;margin-top:-10px}.mm-node:has(.mm-plot):not(.central){padding:4px;min-height:115px}.mm-node:has(.mm-plot) .mm-copy{padding:3px}
+.mm svg.mm-plot{height:auto;flex:none}.mm svg.mm-plot svg{width:120px;height:92px}.mm-entry svg{width:54px;height:40px}
+.mm .mm-node .mm-copy strong{font-size:var(--fontsize)}
+.mm-node:has(.mm-plot) .mm-copy strong{font-size:min(var(--fontsize),18px)}
+.mm-node.central .mm-copy strong{font-size:var(--fontsize)}
+.mm-node:not(.central) .mm-plot{max-height:100%}
+.mm-quick{max-width:calc(100% - 8px);overflow:auto}
+.mm-tools svg{pointer-events:none}.mm :focus-visible{outline-offset:1px}
+.mm-guide{position:absolute;background:#e03f93;pointer-events:none;z-index:2}
+.mm-guide.x{height:100%;top:0;width:1px}
+.mm-guide.y{width:100%;left:0;height:1px}
+.mm .mm-scroll{max-height:45vh;overflow:auto}
+.mm .mm-node.leaf.Auto{background:var(--bg)}
+.mm .mm-node .mm-copy .mm-subtitle{color:#617187;font-size:12px}

@@ -1,3 +1,4 @@
+import {plot} from './plots.js'
 import {index,dimensions,descendants,root,uid} from './graph.js'
 import katex from 'katex'
 import 'katex/dist/katex.min.css'
@@ -22,11 +23,12 @@ function content(n){
 }
 export function drawing(host,state,api){
  const view=host.querySelector('.mm-view'),world=view.querySelector('.mm-world'),mini=host.querySelector('.mm-mini'),box=view.querySelector('.mm-box'),quick=view.querySelector('.mm-quick')
- let camera={x:0,y:0,k:1},cache,visible,area,drag,pinch,raf,space=false
+ let lastShown, lastTiny, camera={x:0,y:0,k:1},cache,visible,area,drag,pinch,raf,space=false
  const touches=new Map()
+ const guides=['x','y'].map(axis=>{const guide=document.createElement('i');guide.hidden=true;guide.className='mm-guide '+axis;view.append(guide);return guide})
  const local=p=>{const r=view.getBoundingClientRect();return {x:p.clientX-r.left,y:p.clientY-r.top}}
  const graph=p=>({x:(p.x-camera.x)/camera.k,y:(p.y-camera.y)/camera.k})
- const refresh=()=>{cache=index(state.g);visible=descendants(state.g,[root(state.g).id],true);area=bounds(state.g.nodes.filter(n=>visible.has(n.id)))}
+ const refresh=()=>{lastShown=null;cache=index(state.g);visible=descendants(state.g,[root(state.g).id],true);area=bounds(state.g.nodes.filter(n=>visible.has(n.id)))}
  function fit(ids){
  refresh()
  const b=ids?.size?bounds(state.g.nodes.filter(n=>ids.has(n.id))):area
@@ -46,6 +48,8 @@ export function drawing(host,state,api){
  const near=n=>visible.has(n.id)&&(!state.reveal||state.reveal.has(n.id))&&Math.abs(n.x*k+x-width/2)<width/2+400*k&&Math.abs(n.y*k+y-height/2)<height/2+400*k
  const shown=g.nodes.filter(near)
  const tiny=shown.length>350&&k<.35
+ if(!lastShown||lastTiny!==tiny||lastShown.length!==shown.length||shown.some((n,i)=>n!==lastShown[i])){
+ lastShown=shown;lastTiny=tiny
  let lines='',cards=''
  function line(a,b,e){
  if(!a||!b||(!near(a)&&!near(b))||!visible.has(a.id)||!visible.has(b.id)||state.reveal&&(!state.reveal.has(a.id)||!state.reveal.has(b.id)))return
@@ -63,13 +67,14 @@ export function drawing(host,state,api){
  if(tiny){cards+=`<i class="mm-dot" data-node="${n.id}" style="${style}"></i>`;continue}
  cards+=`<div data-node="${n.id}" class="${cls}" style="${style}" role="group" aria-label="${hide?'Hidden concept':esc(n.title)}">
  ${n.asset&&!hide?`<img loading="lazy" data-asset="${n.asset}" alt="${esc(n.alt||n.title)}">`:''}
- <div class="mm-copy"><strong>${hide?'?':esc([n.icon,n.title].filter(Boolean).join(' '))}</strong>
+ ${hide?'':plot(n)}<div class="mm-copy"><strong>${hide?'?':esc([n.icon,n.title].filter(Boolean).join(' '))}</strong>
  ${hide?'':`<small>${esc(n.subtitle)}</small><div>${content(n)}</div>`}</div>
  ${count&&!state.present?`<button data-fold="${n.id}" title="Toggle branch">${n.collapsed?'+':'−'} ${count}</button>`:''}
  ${n.locked?'🔒':''}</div>`
  }
  world.innerHTML=`<svg width="1" height="1">${lines}</svg>${cards}`
  for(const img of world.querySelectorAll('img'))api.image(img)
+ }
  const n=cache.by.get([...selected][0])
  quick.hidden=!n||!near(n)||state.present||state.readonly||!!drag
  if(!quick.hidden){quick.style.left=Math.max(4,Math.min(width-quick.offsetWidth-8,n.x*k+x-quick.offsetWidth/2))+'px';quick.style.top=Math.max(8,n.y*k+y-dimensions(n)[1]*k/2-46)+'px'}
@@ -82,16 +87,16 @@ export function drawing(host,state,api){
  ctx.strokeStyle='#264bf2';ctx.strokeRect(-x/k*s+ox,-y/k*s+oy,width/k*s,height/k*s)
  mini.onclick=e=>{camera.x=width/2-(e.offsetX*mini.width/mini.clientWidth-ox)/s*k;camera.y=height/2-(e.offsetY*mini.height/mini.clientHeight-oy)/s*k;paint()}
  }
- const choose=(ids)=>{state.selected=new Set(ids);api.inspect();paint()}
+ const choose=(ids)=>{lastShown=null;state.selected=new Set(ids);api.inspect();paint()}
  view.onwheel=e=>{if(e.target.closest('.mm-quick'))return;e.preventDefault();if(e.ctrlKey||e.deltaMode||Math.abs(e.deltaY)>=65)zoom(Math.exp(-e.deltaY*.002),local(e));else{camera.x-=e.deltaX;camera.y-=e.deltaY;schedule()}}
  view.oncontextmenu=e=>{const id=e.target.closest('[data-node]')?.dataset.node;if(!id)return;e.preventDefault();choose([id]);api.action('menu')}
- view.ondblclick=e=>{if(e.target.closest('[data-node]'))api.action('rename');else fit()}
+ view.ondblclick=e=>{if(e.target.closest('img'))api.action('enlarge');else if(e.target.closest('[data-node]'))api.action('rename');else fit()}
  view.onpointerdown=e=>{
  if(e.target.closest('button,input,a,summary,[data-edge]')||e.button===2)return
- const p=local(e),id=e.target.closest('[data-node]')?.dataset.node
+ view.focus({preventScroll:true});const p=local(e),id=e.target.closest('[data-node]')?.dataset.node
  view.setPointerCapture(e.pointerId);touches.set(e.pointerId,p)
- if(touches.size===2){pinch=distance();drag=null;return}
- if(state.recall?.has(id)){state.recall.delete(id);paint();return}
+ if(touches.size===2){if(drag?.items&&drag.moved)api.changed();pinch=distance();drag=null;return}
+ if(state.recall?.has(id)){state.recall.delete(id);lastShown=null;paint();return}
  if(state.tool==='connect'&&id){api.connect(id);return}
  if(space||state.tool==='pan'||e.button===1||!id&&!e.shiftKey&&state.tool!=='box')drag={pan:{...camera},p}
  else if(!id){drag={rect:true,p}}
@@ -114,14 +119,23 @@ export function drawing(host,state,api){
  if(drag.pan){camera.x=drag.pan.x+dx;camera.y=drag.pan.y+dy}
  else if(drag.rect){box.hidden=false;box.style.cssText=`left:${Math.min(p.x,drag.p.x)}px;top:${Math.min(p.y,drag.p.y)}px;width:${Math.abs(dx)}px;height:${Math.abs(dy)}px`}
  else if(drag.items.length){
- if(!drag.moved)api.record()
+ lastShown=null;if(!drag.moved)api.record()
  const snap=v=>state.snap?Math.round(v/16)*16:v
- for(const [n,x,y] of drag.items){n.x=snap(x+dx/camera.k);n.y=snap(y+dy/camera.k)}
+ const [first,ox,oy]=drag.items[0]
+ const delta={x:snap(ox+dx/camera.k)-ox,y:snap(oy+dy/camera.k)-oy}
+ const moving=new Set(drag.items.map(([n])=>n.id))
+ for(const [i,axis] of ['x','y'].entries()){
+ const pos=(i?oy:ox)+delta[axis]
+ const peer=state.g.nodes.find(n=>visible.has(n.id)&&!moving.has(n.id)&&Math.abs(n[axis]-pos)*camera.k<3)
+ guides[i].hidden=!peer
+ if(peer){guides[i].style[i?'top':'left']=peer[axis]*camera.k+camera[axis]+'px';if(!state.snap)delta[axis]+=peer[axis]-pos}
+ }
+ for(const [n,x,y] of drag.items){n.x=x+delta.x;n.y=y+delta.y}
  }
  drag.moved=true;schedule()
  }
  view.onpointerup=view.onpointercancel=e=>{
- touches.delete(e.pointerId)
+ for(const guide of guides)guide.hidden=true;touches.delete(e.pointerId)
  if(!drag)return
  const d=drag;drag=null
  if(d.rect){box.hidden=true;const a=graph(d.p),b=graph(local(e));choose(state.g.nodes.filter(n=>visible.has(n.id)&&(n.x-a.x)*(n.x-b.x)<=0&&(n.y-a.y)*(n.y-b.y)<=0).map(n=>n.id))}

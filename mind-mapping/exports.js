@@ -1,6 +1,7 @@
 import {field,modal} from './ui.js'
 import {esc,path,bounds} from './canvas.js'
 import {subset,index,dimensions} from './graph.js'
+import {plot} from './plots.js'
 function download(blob,name){
  const a=document.createElement('a')
  a.href=URL.createObjectURL(blob);a.download=name;a.click()
@@ -23,6 +24,7 @@ export async function exportMap(g,n,repo,camera,view){
  const name=graph.nodes[0].title.replace(/[^\p{L}\p{M}\d -]/gu,'_').slice(0,80)
  const save=(blob,ext=d.format.toLowerCase())=>download(blob,name+'.'+ext)
  for(const v of graph.nodes){if(d.details==='Hide')delete v.description;if(d.images==='Hide')delete v.asset}
+ if(d.scope==='Viewport'&&!['PDF','SVG','PNG'].includes(d.format))throw Error('Viewport capture is available for PDF, SVG and PNG. Choose a branch or entire map for document formats.')
  if(d.format==='JSON')return save(new Blob([JSON.stringify(graph,null,2)],{type:'application/json'}))
  const {children,by}=index(graph)
  if(['Markdown','OPML','DOCX'].includes(d.format)){
@@ -51,8 +53,10 @@ export async function exportMap(g,n,repo,camera,view){
  }
  const ctx=document.createElement('canvas').getContext('2d')
  for(const v of graph.nodes){
- const [width,height]=dimensions(v),l=v.x-width/2,t=v.y-height/2,iw=v.asset?width*.36:0
+ const art=d.images==='Include'?plot(v):''
+ const [width,height]=dimensions(v),l=v.x-width/2,t=v.y-height/2,iw=v.asset||art?width*.36:0
  svg.push(`<rect x="${l}" y="${t}" width="${width}" height="${height}" rx="16" fill="${v.background||'white'}" stroke="${v.color||'#275bec'}" stroke-width="2"/>`)
+ if(art)svg.push(art.replace('<svg ',`<svg x="${l+5}" y="${t+5}" width="${iw}" height="${height-10}" `))
  if(v.asset)svg.push(`<image x="${l+5}" y="${t+5}" width="${iw}" height="${height-10}" href="${await dataURL(await repo.asset(v.asset))}"/>`)
  let size=17,lines=[]
  do{

@@ -1,6 +1,18 @@
 rules_version = '2';
 service firebase.storage {
  match /b/{bucket}/o {
+ match /studios/{owner}/mapCourses/{scope}/{kind}/{id} {
+ function role(){return firestore.get(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)).data.role;}
+ function grant(){return firestore.get(/databases/(default)/documents/studios/$(owner)/mapCourses/$(scope)/access/$(request.auth.uid)).data.role;}
+ function ownerAccess(){return request.auth.uid==owner;}
+ allow get: if request.auth!=null && kind in ['documents','assets'] &&
+   (ownerAccess() || (role() in ['Editor','Viewer'] && grant() in ['Editor','Viewer']));
+ allow create: if request.auth!=null && resource==null && (ownerAccess() || (role()=='Editor' && grant()=='Editor')) &&
+   id.matches('[A-Za-z0-9_-]{1,100}') && scope.matches('[A-Za-z0-9_-]{1,100}') && request.resource.size>0 &&
+   ((kind=='assets' && request.resource.contentType=='image/webp' && request.resource.size<=6*1024*1024) ||
+   (kind=='documents' && request.resource.contentType=='application/pdf' && request.resource.size<=15*1024*1024));
+ allow delete: if request.auth!=null && ownerAccess();
+ }
  match /studios/{owner}/{source} {
  function member(){return firestore.exists(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)) ? firestore.get(/databases/(default)/documents/studios/$(owner)/members/$(request.auth.uid)).data.role : "None";}
  allow get: if request.auth!=null && (request.auth.uid==owner || member() in ['Editor','Viewer']);

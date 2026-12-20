@@ -58,6 +58,7 @@ export function migrate(db) {
   return db;
 }
 const fields = [
+  "exams",
   "questions",
   "papers",
   "sheets",
@@ -98,6 +99,7 @@ export function hydrate(body, staff) {
   const seen = new Set();
   for (const c of workspace.courses) {
     const lists = JSON.parse(staff.get("manifest_" + c.bankId) || "null");
+    if (lists && !Object.hasOwn(lists, "exams")) lists.exams = [];
     if (!lists || fields.some((f) => !Array.isArray(lists[f])))
       throw Error("Missing staff manifest.");
     for (const field of fields) {
