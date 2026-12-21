@@ -60,6 +60,24 @@ await assert.rejects(inbox());
 await assert.rejects(draftOnce(scope, 4, async () => "blocked"));
 await assert.rejects(saveDraft(scope, 1, "unapproved"));
 await assert.rejects(publish(scope, 1, "unapproved", 0));
+const { submitEdit, edits, decideEdit, currentResource } = await import("./publication.js");
+const author = initializeApp(app.options, "author");
+const authorAuth = getAuth(author);
+connectAuthEmulator(authorAuth, "http://127.0.0.1:9099");
+const writer = (await signInAnonymously(authorAuth)).user;
+const { addDoc, collection } = await import("firebase/firestore/lite");
+const writerDb = getFirestore(author);
+connectFirestoreEmulator(writerDb, "127.0.0.1", 8080);
+await assert.rejects(submitEdit(writer.uid, scope, 2, "forged", 0));
+const own = await submitEdit(user.uid, scope, 2, "slides", 0);
+assert.equal((await edits(user.uid)).length, 1);
+await assert.rejects(edits());
+await assert.rejects(decideEdit(own.id, false));
+await assert.rejects(requirePrivate());
+async function requirePrivate() {
+  const { getDoc, doc } = await import("firebase/firestore/lite");
+  return getDoc(doc(writerDb, own.path));
+}
 await require("firebase-admin/auth")
   .getAuth()
   .setCustomUserClaims(user.uid, { academicPublisher: true });
@@ -85,6 +103,21 @@ assert.equal((await published(separate, true))[4].body, "Synthetic practice");
 await saveDraft(scope, 1, "worksheet draft");
 assert.equal((await published(scope, true))[1].body, "worksheet draft");
 assert.deepEqual(await published(scope), {});
+await assert.rejects(decideEdit(own.id, false));
+const { serverTimestamp } = await import("firebase/firestore/lite");
+const propose = body => addDoc(collection(writerDb,"authorSubmissions"), {
+  scope, uid: writer.uid, body, index: 22, base: 0, status:"pending", at: serverTimestamp()
+});
+const first = await propose("Example | One");
+const stale = await propose("Example | Two");
+assert.equal((await edits()).length, 3);
+assert.equal(await currentResource(scope,22), undefined);
+await decideEdit(first.id,true);
+await assert.rejects(decideEdit(stale.id,true));
+await decideEdit(stale.id,false,"Please revise");
+await assert.rejects(decideEdit(stale.id,false));
+assert.equal((await currentResource(scope,22)).body,"Example | One");
+assert.equal((await edits()).length,1);
 await publish(scope, 1, "worksheet", 0);
 assert.deepEqual(await corrections(scope), {});
 assert.equal((await published(scope, true))[1], undefined);

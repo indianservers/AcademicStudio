@@ -398,7 +398,14 @@ function activateSubject(){
  doc=null
 }
 const catalogState={}
-async function launchMind(launch) {
+async function launchMind(launch,options={}) {
+      if(previewSubject){
+        if(cloud.role==="Viewer")return;
+        activateSubject();
+        save();
+      }
+      const course=c;
+      const selection=page===0 && options.scope!=="subject"?workbench(course):null;
       launch.disabled = true;
       try {
         await queue;
@@ -410,9 +417,14 @@ async function launchMind(launch) {
         const ensureCourse = async () => {
           if (!cloud.user || cloud.role !== "Owner") return;
           await queue;
-          await cloud.ensureMapCourse(c.bankId, JSON.stringify(db));
+          await cloud.ensureMapCourse(course.bankId, JSON.stringify(db));
         };
-        await openMind({db,c,cloud,save,ensureCourse,selection:page===0?workbench(c):null});
+        let initialGraph=options.graph;
+        if(!initialGraph && selection?.library?.ch){
+          const {curriculumGraph}=await import("./mind-mapping/curriculum.js");
+          initialGraph=curriculumGraph(course,selection,selection.whole||!selection.library.current?"chapter":"topic");
+        }
+        await openMind({db,c:course,cloud,save,ensureCourse,selection,initialGraph});
       } catch (error) {
         alert(error.message);
       } finally { launch.disabled = false; }
@@ -908,7 +920,7 @@ document.addEventListener("click", async (e) => {
   if (a === "home") {
     workspace.mode = "teacher";
     workspace.allResources = true;
-    Object.assign(workbench(previewSubject || c), {chapter:0,topic:0,whole:false,folded:false});
+    Object.assign(workbench(previewSubject || c), {chapter:0,topic:0,whole:false,folded:false,study:undefined});
     page = 0;
     render();
     return;

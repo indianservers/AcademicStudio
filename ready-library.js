@@ -36,6 +36,7 @@ export function workspaceTitle(c, state, icon, h) {
  <span class="workspaceIcon">${icon("LayoutGrid")}</span>
  <div class="workspaceIntro"><h1>Your teaching workspace</h1>
  <div class="workspacePath"><span>${h(c.subject)}</span><span data-trail-steps></span></div></div>
+ <button data-subject-map aria-expanded="${state.study==="subject-map"}">${icon("Network")}Subject Mind Map</button>
  ${
    ch
      ? `<button data-bookmark aria-label="Save all resources" aria-pressed="false" title="Save all resources for this selection">${icon("Bookmark")}</button>
@@ -53,6 +54,7 @@ export function toolbar(c, state, icon, h) {
  ${ch ? `<button data-whole aria-label="${topic ? "Whole chapter" : "Selected topic"}" title="${topic ? "Whole chapter" : "Selected topic"}">${h(ch.name)}</button>` : ""}
  ${topic ? `<b>${h(topic)}</b>` : ""}
  </nav>
+ ${state.study==="subject-map"?'<div class="curriculumCanvas">Opening subject map…</div>':""}
  ${studyBar(state,icon)}
  <label class="readySearch">${icon("Search")}<input type="search" aria-label="Find a resource" placeholder="Search resources in ${h(topic || ch?.name || c.subject)}"></label>
  <div class="teachTools">${Object.entries(groups)

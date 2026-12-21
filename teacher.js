@@ -1,4 +1,6 @@
 import { loadCurriculumLibrary } from "./curriculum-library.js";
+import {practiceFor,supportsPractice} from "./school-practice.js";
+import {openWorksheet} from "./worksheet-generator.js";
 import { aimerPanel } from "./catalog/aimer-ui.js";
 import { bindStudy } from "./self-study.js";
 import { buildPack, scopeFor, types } from "./materials.js";
@@ -64,6 +66,12 @@ export function teacherHome({
  `
      : toolbar(c, state, icon, h)
  }
+ ${!review&&ch&&supportsPractice(c)&&!import.meta.env.LOCAL_STUDIO?'<div class="wsActions"><button data-school-plan disabled>Lesson plan</button><button data-school-sheet disabled>Worksheet generator</button></div>':''}
+ ${ch && !import.meta.env.LOCAL_STUDIO ? `<div class="teachTools">
+ ${cloud.user ? `${review ? "" : '<button data-contribute="write">Suggest an edit</button>'}
+ <button data-contribute="mine">My submissions</button>
+ ${cloud.publisher ? '<button data-contribute="queue">Review submissions</button>' : ""}` : '<button data-action="auth">Sign in to suggest edits</button>'}
+ </div>` : ""}
  <small role="status"></small><div class="materialGrid"></div>
  ${aimerPanel(c,ch,state.library.items,state.whole?null:current,h)}
  ${review ? "" : guide}
@@ -120,9 +128,24 @@ export async function bindTeacher(
   c,
   state,
   render,
-  { cloud, esc: h, paint, icon },
+  { cloud, esc: h, paint, icon, mind },
 ) {
   const { ch, items, current, path } = state.library;
+  const subjectMap = root.querySelector("[data-subject-map]");
+  if(subjectMap) subjectMap.onclick=()=>{
+    state.study=state.study==="subject-map"?undefined:"subject-map";
+    render();
+  };
+  const canvas=root.querySelector(".curriculumCanvas");
+  if(canvas){
+    const scope=state.study==="subject-map"?"subject":state.whole?"chapter":"topic";
+    const edit=cloud.role==="Viewer"?null:(button,graph)=>mind(button,{graph,scope});
+    import("./mind-mapping/study-canvas.js").then(({mountStudyCanvas})=>{
+      if(!canvas.isConnected)return;
+      if(scope!=="subject" && (!ch || (scope==="topic" && !current))){canvas.remove();return}
+      mountStudyCanvas(canvas,c,state,scope,edit);
+    }).catch(error=>{canvas.textContent="Cannot display this map. "+error.message});
+  }
   const grid = root.querySelector(".materialGrid"),
     status = root.querySelector("[role=status]");
   root.querySelector("[data-find-resources]")?.addEventListener("click", () =>
@@ -145,15 +168,18 @@ export async function bindTeacher(
   }
   const target = state.whole ? null : current;
   const scope = scopeFor(c, path, ch, target);
-  let catalogue;
+  let catalogue,practice;
   try {
     catalogue = await loadCurriculumLibrary(c);
+    if(supportsPractice(c)&&workspace.mode!=="review"&&!import.meta.env.LOCAL_STUDIO)
+      practice=await practiceFor(c,ch,target,catalogue);
   } catch {
     if (status.isConnected) status.textContent = "Could not load the subject resources. Reload to retry.";
     return;
   }
   if (!grid?.isConnected || root.querySelector(".materialGrid") !== grid) return;
   const shared = catalogue.get(ch, target);
+  root.querySelectorAll(".wsActions button").forEach(b=>b.disabled=false);
   const pack = shared ?? buildPack(ch, items, target);
   const review = workspace.mode === "review" && cloud.publisher;
   const key =
@@ -167,10 +193,16 @@ export async function bindTeacher(
   const label = (i) =>
     types[i][0] + " · " + (i === 13 ? ch.name : target?.title || ch.name);
   const body = (i) => drafts[i] ?? records[i]?.body ?? pack[i];
-  bindStudy(root,state,catalogue,body,h,render);
+  const refreshStudy = bindStudy(root,state,catalogue,body,h,render);
+  const authorText = i => i !== 22 || records[i] ? body(i) :
+    (target ? [target] : items).map(t => {
+      const idea = t.sample?.definition || t.sample?.explanation || t.concepts?.join(" · ") ||
+        catalogue.get(ch,t)?.[6]?.split("\n").find(Boolean) || "";
+      return [t.title, idea].join(" | ").replace(/[\r\n]+/g," ");
+    }).join("\n");
   const lesson = () => ({
     ...planContext({c,ch,items,target,path,cloud,published:records[0]}),
-    preparedPlan: shared?.[0]
+    practice,preparedPlan: practice ? undefined : shared?.[0]
   });
   function planInfo(){
     const ctx=lesson(), opts=loadOptions(ctx);
@@ -278,7 +310,9 @@ export async function bindTeacher(
         ]),
       )
       .then(([data, pending]) => {
+        if (!grid.isConnected) return;
         records = data;
+        refreshStudy?.();
         for (const [i, row] of Object.entries(pending)) drafts[i] = row.body;
         loaded = true;
         status.textContent = "";
@@ -291,7 +325,7 @@ export async function bindTeacher(
       );
   }
   root.querySelector("[data-library-home]")?.addEventListener("click",()=>{
-    Object.assign(state,{chapter:0,topic:0,whole:false,folded:false});
+    Object.assign(state,{chapter:0,topic:0,whole:false,folded:false,study:undefined});
     render();
   });
   search.oninput = draw;
@@ -309,6 +343,14 @@ export async function bindTeacher(
     if (!b) return;
     const d = b.dataset;
     try {
+      if (d.contribute) {
+        if (d.contribute === "write" && !loaded)
+          throw Error("Wait for the shared library to load or reload to retry.");
+        const { contributions } = await import("./contributions.js");
+        return contributions({mode:d.contribute, uid:cloud.user.uid, scope, records, body:authorText, h, render});
+      }
+      if(d.schoolPlan!=null)return preview(0,false);
+      if(d.schoolSheet!=null)return openWorksheet([practice],h);
       if (d.filter) {
         filter =
           filter === "saved" && d.filter === "saved"

@@ -378,7 +378,7 @@ export function bindCurriculum(root, { course, pick, render, generate, mind,...h
       view.restorePack=row;
     }});
   }
-  if(workspace.mode!=="admin")bindTeacher(cx,course,state,render,helpers)
+  if(workspace.mode!=="admin")bindTeacher(cx,course,state,render,{...helpers,mind})
   if(workspace.mode==="teacher"&&cx.querySelector("[data-pack-open]")){
     const link=cx.querySelector("[data-pack-open]");
     link.onclick=()=>{
@@ -422,7 +422,7 @@ export function bindCurriculum(root, { course, pick, render, generate, mind,...h
     if (tab !== undefined) return show(+tab);
     if (topic) {
       const [i, j] = topic.split(":").map(Number);
-      Object.assign(state, { chapter: i, topic: j, folded: false,whole:false });
+      Object.assign(state, { chapter: i, topic: j, folded: false,whole:false,study:undefined });
       show(0);
       if (matchMedia("(max-width:720px)").matches)
         root.querySelector(".cxWork").scrollIntoView();

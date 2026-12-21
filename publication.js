@@ -4,6 +4,9 @@ import {
   doc,
   getDocs,
   addDoc,
+  where,
+  updateDoc,
+  getDoc,
   setDoc,
   writeBatch,
   runTransaction,
@@ -45,7 +48,31 @@ export async function corrections(scope){
 export async function flagCorrection(scope,index,reason){
  await setDoc(doc((await shelf(scope)).parent,"corrections",String(index)),{reason,at:serverTimestamp()})
 }
-export async function publish(scope, index, body, previous) {
+const submissions = () => collection(getFirestore(), "authorSubmissions");
+
+export function submitEdit(uid, scope, index, body, base) {
+  return addDoc(submissions(), {
+    uid, scope, index, body: body.trim(), base, status: "pending", at: serverTimestamp(),
+  });
+}
+export async function edits(uid) {
+  const filter = uid ? where("uid", "==", uid) : where("status", "==", "pending");
+  const rows = await getDocs(query(submissions(), filter));
+  return rows.docs.map(row => ({ ...row.data(), id: row.id }))
+    .sort((a,b) => b.at.toMillis() - a.at.toMillis());
+}
+export async function currentResource(scope, index) {
+  return (await getDoc(doc(await shelf(scope), String(index)))).data();
+}
+export async function decideEdit(id, approve, feedback = "") {
+  const proposal = doc(submissions(), id);
+  const row = (await getDoc(proposal)).data();
+  if (row.status !== "pending") throw Error("Already reviewed.");
+  const decision = { status: approve ? "approved" : "rejected", feedback, reviewed: serverTimestamp() };
+  if (!approve) return updateDoc(proposal, decision);
+  return publish(row.scope, row.index, row.body, row.base, {proposal, decision, uid: row.uid});
+}
+export async function publish(scope, index, body, previous, edit) {
   const target = doc(await shelf(scope), String(index));
   const version = previous + 1;
   const archive = target.path + "/" + crypto.randomUUID() + ".txt";
@@ -55,9 +82,10 @@ export async function publish(scope, index, body, previous) {
   const batch = writeBatch(getFirestore());
   const data = { body, version, archive, at: serverTimestamp() };
   batch.set(target, data);
-  batch.delete(doc(target.parent.parent, "drafts", String(index)));
+  if (edit) batch.update(edit.proposal, edit.decision);
+  else batch.delete(doc(target.parent.parent, "drafts", String(index)));
   batch.delete(doc(target.parent.parent, "corrections", String(index)));
-  batch.set(doc(target, "versions", String(version)), { ...data, scope });
+  batch.set(doc(target, "versions", String(version)), { ...data, scope, ...(edit ? {author: edit.uid, submission: edit.proposal.id} : {}) });
   await batch.commit();
 }
 export function request(scope, type, uid) {

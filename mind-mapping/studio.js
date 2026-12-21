@@ -33,7 +33,7 @@ import { topics, blooms, formats, levels } from "../bank/model.js";
 import { documents, generate, illustrate, templates } from "./sources.js";
 import { exportMap } from "./exports.js";
 
-export async function openMind({ db, c, cloud, save, ensureCourse, selection }) {
+export async function openMind({ db, c, cloud, save, ensureCourse, selection, initialGraph }) {
   for (const course of db.courses) course.graphKey ??= course.bankId;
   let prepared = false;
   async function write(...args) {
@@ -65,12 +65,12 @@ export async function openMind({ db, c, cloud, save, ensureCourse, selection }) 
   ];
   input.innerHTML = options(sources.map((s) => s.name));
   if (selection) {
-    const topic = sources.findIndex(s => s.n?.xi === selection.chapter && s.n.ti === selection.topic);
+    const topic = selection.whole ? -1 : sources.findIndex(s => s.n?.xi === selection.chapter && s.n.ti === selection.topic);
     input.selectedIndex = topic >= 0 ? topic : c.chapters[selection.chapter] ? selection.chapter + 1 : 0;
   }
   const initial = sources[input.selectedIndex];
   const state = {
-    g: fromBrain(brain, ci, c, initial.ch, initial.n),
+    g: initialGraph ?? fromBrain(brain, ci, c, initial.ch, initial.n),
     tool: "select",
     selected: new Set(),
     readonly: role === "Viewer",

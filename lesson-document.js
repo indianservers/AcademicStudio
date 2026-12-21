@@ -10,6 +10,7 @@ import {
   ListChecks,
 } from "lucide";
 import { isFoundation } from "./lesson-school.js";
+import { applyExamples } from "./school-practice.js";
 import { scopeFor } from "./materials.js";
 import {
   adaptRoutine,
@@ -384,6 +385,7 @@ function basePages(ctx, opts) {
     ctx,
     structuredClone(ctx.prime ? arithmetic : general(ctx)),
   );
+  applyExamples(data,ctx);
   const duration = +opts.duration;
   const times = [1, 2, 3, 1, 1].map((x) => Math.round((x * duration) / 8));
   times[2] += duration - times.reduce((a, b) => a + b, 0);

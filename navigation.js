@@ -99,12 +99,16 @@ export function address(page, course, state, workspace) {
   if (workspace.mode === "admin" && state.tab)
     params.set("tab", tabs[state.tab]);
   if (pack) params.set("pack", state.entireSubject ? "subject" : "chapter");
+  if(!pack && workspace.mode==="teacher" && state.study==="subject-map"){
+    params.set("study","subject-map");
+    return encodeURI(path)+"?"+params;
+  }
   const { entries } = state.library;
   const i = pack ? state.packChapter : state.chapter;
   const j = pack ? state.packTopic : state.whole ? -1 : state.topic;
   if (entries[i] && !(pack && state.entireSubject)) {
     params.set("chapter", itemKey(entries, i, chapterName));
-    if (!pack && workspace.mode === "teacher" && state.whole && state.study)
+    if (!pack && workspace.mode === "teacher" && state.study)
       params.set("study", state.study);
     if (entries[i].items[j])
       params.set("topic", itemKey(entries[i].items, j, topicName));

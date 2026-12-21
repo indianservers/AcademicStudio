@@ -37,7 +37,9 @@ import {
   resourceIds,
 } from "./pack-model.js";
 import { scopeFor } from "./materials.js";
-import { loadClass10 } from "./class10-library.js";
+import { loadCurriculumLibrary } from "./curriculum-library.js";
+import { practiceFor, supportsPractice } from "./school-practice.js";
+import { openWorksheet } from "./worksheet-generator.js";
 import { subjectIcon } from "./subject-icons.js";
 
 import { paginate, downloadPack } from "./teaching-pack-export.js";
@@ -382,6 +384,7 @@ export function bindPack(
     previousKeys = true;
   const edition = $("#packEdition"),
     preset = $("#packPreset");
+  let exercises=[];
   function lesson(j, opts) {
     const ctx = planContext({
       c,
@@ -411,6 +414,7 @@ export function bindPack(
       header: !!opts.school,
       school: opts.school,
     };
+    ctx.practice=exercises[j];
     ctx.packOptions = settings;
     ctx.onPackChange = (next) => {
       plansByLesson[j] = structuredClone(next);
@@ -615,9 +619,18 @@ export function bindPack(
   refresh();
   {
     status.textContent = "Checking shared resources…";
-    loadClass10(c)
-      .then((data) => {
+    loadCurriculumLibrary(c)
+      .then(async (data) => {
         catalogue = data;
+        if(supportsPractice(c)&&!import.meta.env.LOCAL_STUDIO){
+          exercises=await Promise.all(chapters.map(({ch,target})=>practiceFor(c,ch,target,data)));
+          if(!rail.isConnected||root.querySelector(".tpRail")!==rail)return null;
+          const actions=document.createElement("div");
+          actions.className="wsActions";
+          actions.innerHTML='<button type="button">Worksheet generator</button>';
+          actions.firstChild.onclick=()=>openWorksheet(exercises,h);
+          $("[data-view='1']").closest(".tpRow").after(actions);
+        }
         cachedKeys = undefined;
         return cloud.user ? import("./publication.js") : null;
       })

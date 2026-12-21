@@ -16,6 +16,35 @@ try {
     await expect(p).toHaveURL(new RegExp("study=" + key));
   };
   await p.goto(server.resolvedUrls.local[0]);
+  await el('.cxPanel [data-topic="0:1"]').click();
+  await expect(el(".studyModes button")).toHaveText([
+    "Infographics",
+    "Explanation",
+    "Mind Map",
+    "Flashcards",
+  ]);
+  await expect(el(".selfStudy + .readySearch")).toBeVisible();
+  await mode("infographics");
+  await expect(el(".studyTiles h4")).toHaveText(["HCF"]);
+  await expect(el("#studyView [data-topic]")).toHaveCount(0);
+  await mode("explanation");
+  await expect(el(".studyRead")).toContainText("highest common factor");
+  await mode("mind-map");
+  await expect(p).toHaveURL(/topic=hcf/);
+  await p.reload();
+  await expect(el(".studyMap strong")).toHaveText("HCF");
+  await expect(el(".studyMap")).toContainText("Common factors");
+  await mode("flashcards");
+  await el(".studyRecall summary").click();
+  await expect(el(".studyRecall details p")).toContainText(
+    "highest common factor",
+  );
+  await el(".studyRecall [data-card='1']").click();
+  await expect(el(".studyRecall h4")).toHaveText("HCF");
+  await el('.cxPanel [data-topic="0:2"]').click();
+  await expect(el("#studyView")).toBeHidden();
+  await mode("infographics");
+  await expect(el(".studyTiles h4")).toHaveText(["LCM"]);
   await el(".cxPanel summary").first().click();
   await expect(el(".selfStudy")).toBeVisible();
   await mode("infographics");
@@ -40,7 +69,14 @@ try {
     ).toBeLessThanOrEqual(390);
   }
   await el(".studyMap [data-topic]").first().click();
-  await expect(el(".selfStudy")).toHaveCount(0);
+  await expect(el('[aria-label="Topic self-study"]')).toBeVisible();
+  await expect(el("#studyView")).toBeHidden();
+  await mode("explanation");
+  await expect(el(".studyHeading")).toContainText("Prime factors");
+  expect(
+    await p.evaluate(() => document.documentElement.scrollWidth),
+  ).toBeLessThanOrEqual(390);
+  await p.goBack();
   await p.goBack();
   await expect(el(".studyMap")).toBeVisible();
   await el(".browseChapters").click();
@@ -50,7 +86,7 @@ try {
   await mode("infographics");
   await expect(el(".studyTiles")).not.toContainText("HCF");
   expect(errors).toEqual([]);
-  console.log("Chapter study checks passed");
+  console.log("Chapter and topic study checks passed");
 } finally {
   await browser.close();
   await server.close();

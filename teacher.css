@@ -234,3 +234,10 @@ body.teacherHome > main {
     grid-column: auto;
   }
 }
+
+.contributions section { margin-top: 16px; }
+.contributions details { border-top: 1px solid #dae2ee; padding: 14px 0; overflow-wrap:anywhere }
+.contributions summary { cursor:pointer; font-weight:600 }
+.contributions small { margin:6px 0 12px; font-weight:400; overflow-wrap:anywhere }
+.contributions pre { white-space:pre-wrap; overflow:auto; max-height:32vh; padding:14px; background:#f3f7fc; font:14px/1.55 system-ui }
+.contributions input,.contributions select { width:100%; margin:8px 0 }

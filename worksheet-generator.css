@@ -1,0 +1,14 @@
+.wsMaker{width:min(1040px,95vw);max-height:94dvh;border:1px solid #dce2ed;border-radius:18px;padding:24px;color:#122345;background:white;box-shadow:0 20px 80px #11203b33}
+.wsMaker::backdrop{background:#101d3a66}
+.wsMaker :is(header,footer,.wsControls),.wsActions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0}
+.wsMaker header{justify-content:space-between;font-size:22px}
+.wsMaker label{display:grid;gap:6px;font-size:13px;font-weight:600;min-width:0}
+.wsMaker :is(button,select,input,textarea),.wsActions button{font:inherit;border:1px solid #d0d9eb;border-radius:8px;padding:9px;background:white;color:#153061;min-width:0}
+.wsMaker input{width:85px}
+.wsMaker .wsControls{align-items:end}
+.wsMaker .wsControls label:first-child{flex:1;min-width:min(200px,100%)}
+.wsMaker .wsPages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px;margin-top:18px}
+.wsMaker textarea{height:42vh;resize:vertical;font:400 15px/1.55 system-ui;padding:16px}
+.wsMaker [data-build],.wsMaker [data-format=pdf],.wsActions button:last-child{background:#174acb;color:white}
+.wsMaker button,.wsActions button{cursor:pointer;font-size:14px;font-weight:600}
+.wsMaker small,.wsMaker [role=status]{font-size:13px;color:#455475}

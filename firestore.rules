@@ -44,6 +44,27 @@ service cloud.firestore {
     allow read,create: if publisher();
    }
   }
+  match /authorSubmissions/{id} {
+   allow read: if publisher() || (request.auth != null && resource.data.uid == request.auth.uid);
+   function submission() {
+    let d = request.resource.data;
+    return request.auth != null && d.uid == request.auth.uid &&
+      d.keys().hasOnly(['uid','scope','index','body','base','status','at']) &&
+      d.scope is string && d.scope.size()>0 && d.scope.size()<4000 &&
+      d.index is int && ((d.index>=0 && d.index<=14) || d.index==22) &&
+      d.body is string && d.body.size()>0 && d.body.size()<=30000 &&
+      d.base is int && d.base>=0 && d.status=='pending' && d.at==request.time;
+   }
+   function decision() {
+    let d = request.resource.data;
+    return publisher() && resource.data.uid != request.auth.uid && resource.data.status=='pending' &&
+      d.diff(resource.data).affectedKeys().hasOnly(['status','reviewed','feedback']) &&
+      d.status in ['approved','rejected'] && d.reviewed==request.time &&
+      d.feedback is string && d.feedback.size()<=1000;
+   }
+   allow create: if submission();
+   allow update: if decision();
+  }
   match /resourceRequests/{id} {
    allow read: if publisher();
    allow create: if request.auth!=null && request.resource.data.uid==request.auth.uid &&

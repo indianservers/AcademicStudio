@@ -1,0 +1,55 @@
+.curriculumCanvas {
+  border: 1px solid #d8deef;
+  border-radius: 14px;
+  margin: 12px 0;
+  overflow: hidden;
+  background: white;
+  --line: #e4e7ec;
+}
+.curriculumCanvas .mm-view {
+  height: clamp(330px, 52vh, 610px);
+}
+.curriculumCanvas .mapControls {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.curriculumCanvas .mapControls button {
+  padding: 6px 12px;
+  min-height: 34px;
+}
+.curriculumCanvas .mapControls [data-edit-map] {
+  margin-left: auto;
+  background: #243aab;
+  color: white;
+}
+.curriculumCanvas .mapDetail {
+  font-size: 14px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+  border-top: 1px solid var(--line);
+}
+.curriculumCanvas [hidden] {
+  display: none !important;
+}
+.curriculumCanvas .mm-node [data-fold] {
+  width: auto;
+  background: white;
+  border: 1px solid #d8deef;
+}
+.curriculumCanvas .mm-copy strong {
+  font-family: inherit;
+}
+.curriculumCanvas .mapControls select {
+  width: auto;
+  min-width: 0;
+  max-width: min(230px, 100%);
+  padding: 7px;
+  border-radius: 7px;
+}
+.curriculumCanvas .mm-node:not(.central) [data-fold] {
+  bottom: -6px;
+}
