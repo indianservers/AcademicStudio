@@ -26,3 +26,4 @@ export const processStudioSource = onDocumentWritten(
   },
 );
 export {mapAccess,writeMindMap,queueMapAI,processMindMap} from "./mind-maps.js";
+export {editorCommunity} from "./community.js";

@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite",
     "library:seed": "node local-library/seed.mjs",
+    "community:test": "npx --yes firebase-tools@14.27.0 emulators:exec --only auth,firestore,storage,functions --project demo-studio \"node publication.test.js && node emulator.test.js && node community.browser.mjs\"",
     "library:local": "node local-library/studio.mjs",
     "workbook:test": "node --test workbook/model.test.js && node workbook/browser.mjs",
     "diagrams:test": "node diagram-studio/test.mjs",

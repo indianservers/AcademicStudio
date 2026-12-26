@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "editorEvents",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {"fieldPath": "tags", "arrayConfig": "CONTAINS"},
+        {"fieldPath": "time", "order": "DESCENDING"}
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

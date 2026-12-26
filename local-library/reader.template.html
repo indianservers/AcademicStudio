@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapter library | Academic Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162d37;background:#f4f6f4;font:15px/1.55 system-ui}header{display:flex;gap:16px;align-items:center;background:#103b40;color:white;padding:16px 3%;flex-wrap:wrap}header strong{font-size:19px}input,select,button{padding:10px 13px;border:1px solid #ccd8d7;border-radius:7px;background:white;color:inherit;font:inherit}input,select{color:#12343c}input{flex:1;min-width:240px}button{cursor:pointer}button:hover,button.on{background:#d9efe9}main{display:grid;grid-template-columns:minmax(300px,30%) 1fr;height:calc(100vh - 80px)}aside,article{overflow:auto;padding:18px}aside button{display:block;text-align:left;width:100%;margin:6px 0}small{display:block;color:#51676c;font-size:13px}article{background:white;padding:25px 5%}h1{font: bold 30px Georgia;margin:12px 0}h2{font-size:21px;color:#095c59;border-bottom:2px solid #bdded7;padding-bottom:8px}p{white-space:pre-wrap;overflow-wrap:anywhere;max-width:82ch}p b{color:#174c4c}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}a{color:#126461}output{font-weight:bold}#status{color:#82511e;margin:12px 0}section{margin-bottom:38px}
+@media(max-width:760px){main{display:block;height:auto}aside{height:32vh}article{overflow:visible}}
+@media print{header,aside,nav{display:none}main,article{display:block;overflow:visible;height:auto;padding:0}section+section{break-before:page}p{break-inside:avoid}body{background:white;font-size:11pt}}
+</style>
+<header><strong>Academic Studio · Chapters</strong><input id="search" aria-label="Find chapters" placeholder="Search board, class, subject or chapter"><select id="segment" aria-label="Programme"><option value="">All programmes</option></select><select id="kind" aria-label="Example"><option value="">All chapters</option><option value="1">Worked response</option><option value="0">Course example needed</option></select></header>
+<main><aside><output></output><div id="results"></div><button id="more">Show more</button></aside><article><small id="path"></small><h1></h1><nav><button onclick="print()">Print plan and guide</button><a id="review">Open local review queue</a></nav><div id="status"></div><div id="copy"></div></article></main>
+<script>
+const rows=/*DATA*/[];
+const $=s=>document.querySelector(s),el=(s,t)=>{const e=document.createElement(s);e.textContent=t;return e};
+for(const s of new Set(rows.map(r=>r[0].split(' / ')[0])))$('#segment').add(new Option(s,s));
+const keys=rows.map(r=>r.slice(0,4).join(' ').toLowerCase());
+let shown,offset,selection;
+async function openRow(i,b){
+selection=i;
+document.querySelectorAll('.on').forEach(b=>b.classList.remove('on'));b.classList.add('on');
+const [path,subject,title,code,starter,worked,id,packed]=rows[i];
+$('#path').textContent=[path,subject,code,starter?'Starter course':''].filter(Boolean).join(' · ');
+$('h1').textContent=title;$('#review').href='http://127.0.0.1:4478/mysql-library/?location='+id;
+$('#copy').replaceChildren();$('article').scrollTop=0;
+$('#status').textContent='Loading…';
+try{
+const bytes=Uint8Array.from(atob(packed),c=>c.charCodeAt(0));
+const docs=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+if(selection!==i)return;
+$('#status').textContent=(docs.every(d=>d[0]==='approved')?'Approved':'Draft · Review before classroom use')+' · '+(worked?'Includes a worked response':'Supply an example from the prescribed course material');
+for(const [,text] of docs){
+const [heading,...parts]=text.split('\n\n'),section=el('section','');
+section.append(el('h2',heading));
+for(const part of parts){const p=el('p',''),[label,...lines]=part.split('\n');if(lines.length&&label.length<90)p.append(el('b',label),'\n'+lines.join('\n'));else p.textContent=part;section.append(p)}
+$('#copy').append(section)
+}
+}catch(e){$('#status').textContent='Open this file in a current version of Chrome or Edge.'}
+}
+function more(){const list=$('#results');for(const i of shown.slice(offset,offset+60)){const r=rows[i],b=el('button',r[2]);b.append(el('small',r[1]+' · '+r[0]+(r[4]?' · Starter':'')));b.onclick=()=>openRow(i,b);list.append(b)}offset+=60;$('#more').hidden=offset>=shown.length}
+function filter(){const words=$('#search').value.trim().toLowerCase().split(/\s+/),type=$('#kind').value,seg=$('#segment').value;shown=[];keys.forEach((k,i)=>{if((!seg||rows[i][0].startsWith(seg))&&(!type||+rows[i][5]===+type)&&words.every(w=>/^\d+$/.test(w)?rows[i][0].split(/\s+/).includes(w):k.includes(w)))shown.push(i)});const exact=words.filter(w=>w.length>3);if(exact.length){const priority=[],rest=[];for(const i of shown){const tokens=keys[i].split(/[^\p{L}\p{N}]+/u);(exact.every(w=>tokens.includes(w))?priority:rest).push(i)}shown=priority.concat(rest)}offset=0;$('output').textContent=shown.length.toLocaleString()+' chapters';$('#results').replaceChildren();$('aside').scrollTop=0;selection=null;more();$('article').hidden=!shown.length;$('#results button')?.click()}
+$('#more').onclick=more;document.querySelectorAll('input,select').forEach(e=>e.oninput=filter);filter()
+</script></html>

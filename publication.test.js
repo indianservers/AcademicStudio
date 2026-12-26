@@ -59,6 +59,11 @@ await request(scope, "Worksheet", user.uid);
 await assert.rejects(inbox());
 await assert.rejects(draftOnce(scope, 4, async () => "blocked"));
 await assert.rejects(saveDraft(scope, 1, "unapproved"));
+const {chapterProgress,duplicateChapter} = await import("./publication.js");
+assert.equal((await chapterProgress())[7].size,0);
+await assert.rejects(duplicateChapter("text",scope));
+const {doc,setDoc}=await import("firebase/firestore/lite");
+await assert.rejects(setDoc(doc(getFirestore(),"chapterProgress","7-aa"),{ids:["fake"]}));
 await assert.rejects(publish(scope, 1, "unapproved", 0));
 const { submitEdit, edits, decideEdit, currentResource } = await import("./publication.js");
 const author = initializeApp(app.options, "author");
@@ -118,6 +123,13 @@ await decideEdit(stale.id,false,"Please revise");
 await assert.rejects(decideEdit(stale.id,false));
 assert.equal((await currentResource(scope,22)).body,"Example | One");
 assert.equal((await edits()).length,1);
+const chapter=JSON.stringify(["Schools","CBSE","Class 1","Mathematics","","Mango Treat",null]);
+const other=JSON.stringify(["Schools","CBSE","Class 1","Mathematics","","Making 10",null]);
+const sendChapter=(index,scope,body)=>addDoc(collection(writerDb,"authorSubmissions"),{
+  scope,uid:writer.uid,body,index,base:0,status:"pending",at:serverTimestamp()
+});
+await assert.rejects(sendChapter(20,chapter,"unsupported"));
+for(const index of [7,0,21])await assert.rejects(sendChapter(index,chapter,"Bypass peer review"));
 await publish(scope, 1, "worksheet", 0);
 assert.deepEqual(await corrections(scope), {});
 assert.equal((await published(scope, true))[1], undefined);

@@ -1,0 +1,202 @@
+.editorHub {
+  width: min(890px, 96vw);
+  max-height: 94dvh;
+  padding: 0;
+  border: 1px solid #cad9e4;
+  border-radius: 18px;
+  color: #17354d;
+  background: #f6f9fc;
+  box-shadow: 0 24px 70px #1433443d;
+  font: 15px/1.48 system-ui;
+}
+.editorHub::backdrop {
+  background: #10273a85;
+}
+.editorHub header,
+.editorHub nav,
+.editorHub .ehActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.editorHub header {
+  justify-content: space-between;
+  background: #103f49;
+  color: #fff;
+  padding: 18px 24px;
+  position: static;
+  height: auto;
+}
+.editorHub h2,
+.editorHub h3 {
+  margin: 4px 0 8px;
+  color: inherit;
+}
+.editorHub header small {
+  color: #a1e8d8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.editorHub nav {
+  position: static;
+  padding: 12px 18px;
+  background: white;
+  border-bottom: 1px solid #dae6ee;
+  width: auto;
+}
+.editorHub button {
+  border: 1px solid #cedce5;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  background: white;
+  color: #18425c;
+  font: 600 14px system-ui;
+  min-height: 37px;
+  white-space: normal;
+}
+.editorHub button.primary {
+  background: #10695f;
+  color: #fff;
+  border-color: #10695f;
+}
+.editorHub button:hover {
+  box-shadow: inset 0 0 0 2px #67baae;
+}
+.editorHub section {
+  display: block;
+  padding: 18px 24px 24px;
+  overflow-wrap: anywhere;
+}
+.editorHub article,
+.editorHub form,
+.editorHub details {
+  background: white;
+  padding: 14px 16px;
+  border: 1px solid #dae4eb;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.editorHub summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.editorHub article > b,
+.editorHub small {
+  display: block;
+  margin-bottom: 5px;
+}
+.editorHub small {
+  color: #49677b;
+  font-size: 13px;
+}
+.editorHub h3 {
+  margin-top: 18px;
+}
+.editorHub label {
+  display: block;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.editorHub input:not([type="checkbox"]),
+.editorHub textarea,
+.editorHub select {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #b9ccd8;
+  background: white;
+  color: #152f42;
+  border-radius: 7px;
+  margin: 5px 0;
+  padding: 10px;
+  font: 15px/1.45 system-ui;
+}
+.editorHub input[type="checkbox"] {
+  width: auto;
+}
+.editorHub .ehActions select {
+  max-width: 240px;
+}
+.editorHub textarea {
+  resize: vertical;
+  min-height: 105px;
+}
+.editorHub pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f0f5fa;
+  padding: 14px;
+  font: 15px/1.6 system-ui;
+  max-height: 45vh;
+  overflow: auto;
+}
+.editorHub del {
+  background: #ffe5e5;
+  color: #862036;
+}
+.editorHub ins {
+  background: #d5f6e7;
+  color: #125444;
+}
+.editorHub [role="status"]:not(:empty) {
+  padding: 10px 24px;
+  margin: 0;
+  background: #fff3cb;
+  color: #674703;
+}
+.editorHub [role="status"]:empty {
+  display: none;
+}
+.ehMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.ehMetrics div {
+  border-radius: 10px;
+  padding: 15px;
+  background: #e2f2ef;
+  color: #135751;
+  font-size: 13px;
+}
+.ehMetrics strong {
+  display: block;
+  font-size: 24px;
+}
+.ehTable,
+.editorHub [data-proposals] {
+  max-height: 310px;
+  overflow: auto;
+}
+.ehTable table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+.ehTable th,
+.ehTable td {
+  padding: 8px;
+  border-bottom: 1px solid #d7e1e8;
+}
+.ehTable th {
+  position: sticky;
+  top: 0;
+  background: #e4eef3;
+}
+@media (max-width: 650px) {
+  .ehMetrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .editorHub section,
+  .editorHub nav {
+    padding: 10px;
+  }
+  .editorHub article,
+  .editorHub form {
+    padding: 10px;
+  }
+}

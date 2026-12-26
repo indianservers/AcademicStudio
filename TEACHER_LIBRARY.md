@@ -6,7 +6,7 @@ Teachers start in **Ready to teach** with **All resources** selected. They can b
 
 ## Rollout
 
-1. Deploy the Firestore and Storage rules together to the intended Firebase project. Use the same project for the app and authentication. The admin SDK can grant the Boolean custom claim `academicPublisher` to selected subject reviewers. Preserve existing claims and refresh their login. Institution ownership alone does not grant publication rights.
+1. Deploy the Firestore and Storage rules together to the intended Firebase project. Use the same project for the app and authentication. The admin SDK can grant the Boolean custom claim `academicPublisher` to designated publishers. Preserve existing claims and refresh their login. Institution ownership alone does not grant publication rights.
 2. Configure the existing server route `/api/draft` with `OPENAI_API_KEY`, `AI_ALLOWED_UIDS` and optionally `AI_MODEL`. Include the publisher accounts and any teachers authorised for AI personalization. Generation sends the selected curriculum context, text and customization settings to the provider. A reference URL alone does not supply the textbook text.
 3. In **Administration**, open **Review & publish**. Select a scope and draft missing formats, or draft the entire subject. The browser processes chapters and topics sequentially. Leave the view to stop after the current request. Restarting skips published resources and saved drafts. Publish the updated Firestore rules before using bulk generation. A five-minute generation lease per scope and format prevents concurrent publishers from starting the same draft while the lease is active. Retry after expiry if a publisher disconnects.
 4. Check each draft against the official syllabus and source text. Solve questions independently, check age suitability and correct any issues. Save for further review or confirm the review and publish. The same reviewer can draft and publish. Use **Requests** for the latest 50 teacher requests.
@@ -43,3 +43,29 @@ Signed-in saves require the new teacherPacks Firestore rules. Save on each devic
 Open Academic Command Center or Review & publish and choose Content coverage. The dashboard covers the selected subject and all its chapter and topic selections. Choose a different subject from the curriculum selectors to switch coverage. The publisher role can prepare missing drafts from existing material, flag a correction, save changes, verify and publish. Missing means there is no central draft or release. A template may still be present. The generated or authored count is the number of distinct resources with a draft or a release. Publishing a new version clears its correction flag. Bulk preparation creates drafts only and does not sign off their academic accuracy.
 
 Run node pack-features.browser.mjs, node teaching-pack.browser.mjs, node teaching-pack-keys.browser.mjs and node publication.browser.mjs against the Vite server to verify packs, answer separation, saved settings and moderation.
+
+## Community chapter contributions
+
+### Join and contribute
+
+1. In the shared teacher workspace, choose **Sign in to register as an editor** and use Google sign-in. Open **Editor community** and pick a unique public name, subjects and languages. Institution and qualifications are optional. Profile details can be seen by other signed-in editors. Registration does not grant workspace access, reviewer status or publishing privileges.
+2. Choose **Contribute by chapter**. Search by curriculum, class, subject or topic. Choose a worked example, teaching plan or teaching guide. Open the resource and select **Claim task**. A claim lasts 24 hours. You may hold five active claims. Release unused tasks early.
+3. Submit an original, complete replacement with an edit summary and a citation or explanation of how you verified original work. Drafts are stored in this browser profile until submission or clearing. Do not include student data. **My submissions** shows decisions. **Review** lets authors withdraw pending work. Reclaim the task to revise a returned proposal.
+4. Open **Discussion** for chapter questions and replies. Use **Follow chapter** or **Follow subject** to receive updates. **Watchlist** shows recent in-app alerts and lets you mark them read. Reopen the tab to refresh. Alerts include replies, publication and review decisions. No external messages are sent.
+
+### Review, moderation and history
+
+- Registered publishers use **Moderation** to verify a reviewer after checking qualifications independently. Select an exact catalogue subject, enter a reason and apply the access change. Self-verification is blocked. Privileges can be revoked.
+- Two distinct verified subject reviewers must endorse a chapter proposal. The author cannot vote. A separate publisher confirms publication after checking the base revision, feedback, reasoning, subject fit and source. An objection or a stale base requires a revision. Generic topic suggestions and other resource formats retain the existing publisher workflow.
+- **Dashboard** shows baseline example gaps, subject coverage, recent changes, claims, peer review tasks and editor standings. An accepted edit earns 10 points and a qualifying review of an accepted revision earns 2. Points never grant access.
+- **History** shows the latest 50 revisions with attribution and comparisons. Restoring an earlier version requires a publisher and a reason. A restore adds a new revision. Existing revisions remain intact.
+- Report a resource or comment with evidence. Publishers can review reports, hide comments, record resolutions, suspend an editor or reinstate access. Suspension releases claims. Decisions and access changes are recorded for review.
+- The originality check normalizes case, whitespace and numbers, excluding the final source section. It also compares samples of five-word passages with the current community-published library and flags close matches for human review. It does not check external publications or establish that an answer is correct.
+
+### Release and verification
+
+Run `npm.cmd run community:test` from the repository root with project and functions dependencies installed. This uses fresh Firebase Auth, Firestore, Storage and Functions emulators under demo-studio. The Chrome test uses the simulated Google provider and separate author, reviewer and publisher sessions. Google’s client script must be reachable. No production accounts are used.
+
+For rollout, confirm the Google provider and authorized web domains. Deploy the editorCommunity callable, the Firestore rules and the editorEvents index in firestore.indexes.json, then release the matching web build. Preserve any additional indexes in the target project. The service uses the same project as the web client. Confirm the publisher custom claim and enroll at least two independent reviewers per subject before accepting submissions for publication.
+
+The seed builds functions/chapter-tasks.json from the public curriculum labels, topics, original gap flags and shortened scope digests. The callable validates task IDs against the same file used by the browser. Ship both together after changes. The private MySQL drafts and offline reader remain separate. New community releases use immutable Firestore version documents as their archive. Existing publisher releases retain their Cloud Storage archives.

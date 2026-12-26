@@ -1,4 +1,5 @@
 import {
+  arrayUnion,
   getFirestore,
   collection,
   doc,
@@ -17,7 +18,7 @@ import {
 } from "firebase/firestore/lite";
 import { getStorage, ref, uploadString } from "firebase/storage";
 
-async function shelf(scope) {
+async function digest(scope) {
   const hash = await crypto.subtle.digest(
     "SHA-256",
     new TextEncoder().encode(scope),
@@ -25,7 +26,28 @@ async function shelf(scope) {
   const id = Array.from(new Uint8Array(hash), (x) =>
     x.toString(16).padStart(2, "0"),
   ).join("");
-  return collection(getFirestore(), "academicLibrary", id, "resources");
+  return id;
+}
+async function shelf(scope) {
+  return collection(getFirestore(), "academicLibrary", await digest(scope), "resources");
+}
+export async function chapterProgress() {
+  const result = {0:new Set(),7:new Set(),21:new Set()};
+  const buckets = await getDocs(collection(getFirestore(),"chapterProgress"));
+  for (const bucket of buckets.docs) {
+    const index = bucket.id.split("-")[0];
+    for (const id of bucket.data().ids) result[index].add(id);
+  }
+  return result;
+}
+async function originalityRecord(body) {
+  const text = body.normalize("NFKC").toLowerCase()
+    .split("\n\nsource\n")[0].replace(/\p{N}+/gu,"#").replace(/\s+/gu," ").trim();
+  return doc(getFirestore(),"chapterOriginals",await digest(text));
+}
+export async function duplicateChapter(body,scope) {
+  const other = (await getDoc(await originalityRecord(body))).data()?.scope;
+  return other && other !== scope ? other : null;
 }
 export async function published(scope, drafts = false) {
   const resources = await shelf(scope);
@@ -81,6 +103,12 @@ export async function publish(scope, index, body, previous, edit) {
   });
   const batch = writeBatch(getFirestore());
   const data = { body, version, archive, at: serverTimestamp() };
+  if (edit && [0,7,21].includes(index) && scope.endsWith(",null]")) {
+    const key = target.parent.parent.id.slice(0,20);
+    batch.set(doc(getFirestore(),"chapterProgress",index+"-"+key.slice(0,2)),
+      {ids:arrayUnion(key)},{merge:true});
+    batch.set(await originalityRecord(body),{scope});
+  }
   batch.set(target, data);
   if (edit) batch.update(edit.proposal, edit.decision);
   else batch.delete(doc(target.parent.parent, "drafts", String(index)));

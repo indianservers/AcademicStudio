@@ -1,3 +1,5 @@
+import { chapterWriter } from "./chapter-lessons.mjs";
+import { buildTasks } from "./build-tasks.mjs";
 import { connect, hash } from "./db.mjs";
 import { packs, assignedPack, names } from "./packs.mjs";
 import {
@@ -263,6 +265,13 @@ function attach(id, kind, body, origin) {
   if (links.has(k)) assert.equal(links.get(k)[2], key, k);
   links.set(k, [id, kind, key]);
 }
+const writer = chapterWriter();
+function teach(id, c, h, samples) {
+  const pair = writer.make(id, c, h, locations.get(id)[1], samples);
+  if (!pair) return;
+  attach(id, 0, pair[0], "Chapter lesson � teaching plan");
+  attach(id, 21, pair[1], "Chapter lesson � teaching guide");
+}
 for (const c of directoryRows) {
   const suggested = c.chapters.length ? [] : catalogueTopics(c);
   const chapters = c.chapters.length
@@ -301,6 +310,7 @@ for (const c of directoryRows) {
         "Original classroom investigation",
       );
     }
+    const examples = [];
     const parts = new Map();
     const chapterWork = new Set();
     const titles = c.chapters.length
@@ -397,6 +407,7 @@ for (const c of directoryRows) {
       }
       if (!pairs.length) continue;
       for (const [q, a] of pairs) assert(q && a);
+      examples.push(...pairs);
       put(
         7,
         pairs.map(([q, a]) => q + "\n\n" + a).join("\n\n"),
@@ -406,6 +417,7 @@ for (const c of directoryRows) {
       groups.add(c);
       topics.add(tid);
     }
+    if (c.chapters.length) teach(id, c, ch, examples);
     if (chapterWork.size === 1)
       attach(
         id,
@@ -454,6 +466,12 @@ for (const name of new Set(legacy.map((r) => r[0]))) {
   const ch = { name },
     cid = locate(demo, ch, null, "starter-chapter");
   const items = legacy.filter((r) => r[0] === name);
+  teach(
+    cid,
+    demo,
+    { name, topics: items.map((r) => r[1]).join(", ") },
+    items.map((r) => r.slice(3, 5)),
+  );
   for (const [, title, , q, a, r, b] of items) {
     const tid = locate(demo, ch, title, "starter-topic");
     attach(tid, 7, q + "\n\n" + a, "Academic Studio worked examples");
@@ -637,6 +655,31 @@ try {
         )
         .join("\r\n"),
   );
+  function saveIndex(file, rows) {
+    writeFileSync(
+      new URL(file, import.meta.url),
+      "\uFEFF" +
+        rows
+          .map((row) =>
+            row
+              .map((v) => '"' + String(v).replaceAll('"', '""') + '"')
+              .join(","),
+          )
+          .join("\r\n"),
+    );
+  }
+  buildTasks(writer.rows);
+  saveIndex("./chapter-index.csv", [
+    ["Curriculum", "Subject", "Code", "Chapter", "Topics", "Support", "Review"],
+    ...writer.rows,
+  ]);
+  saveIndex("./missing-chapters.csv", [
+    report[0].slice(0, 4),
+    ...report
+      .slice(1)
+      .filter((r) => r[3] !== "Mapped")
+      .map((r) => r.slice(0, 4)),
+  ]);
   console.log({
     entries: report.length - 1,
     withMaterial: report.filter((r) => r[5] > 0).length,

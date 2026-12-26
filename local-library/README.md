@@ -34,3 +34,13 @@ gzip -dc academic-studio-0[1-4].sql.gz | mysql --default-character-set=utf8mb4 a
 ```
 
 The SHA-256 of the concatenated decompressed SQL is `2da6fb8aeb691d6c9fea06a213b2689a38530db40eea25c50cb4c0d3c5d5fa12`. The dump excludes server users and passwords.
+
+## Chapter plans and teaching guides
+
+Open **Chapter Library.html** in Chrome or Edge for a searchable, printable snapshot. Reading works offline. The review link requires the local service. Filter by programme and example availability. A worked response is an illustrative exercise, not an answer key for the whole chapter.
+
+The chapter writer runs during `npm.cmd run library:seed`. It applies only to mapped chapters and starter chapters. Topic-level resources keep the existing pack rules. Teacher edits and review decisions take precedence. After restoring the older numbered SQL snapshot, rerun the seed to add the chapter drafts. Use `node local-library/export-chapters.mjs` to validate and rebuild the reader after seeding. The export includes local drafts and edits. Keep it private.
+
+The writer combines curriculum headings and concept lists with subject-specific instructional routines, short board problems and selected local examples. Teaching methods, sentence patterns and problem structures recur. The checks reject identical document bodies after removing the course heading and reject repeated worked questions. They cannot certify pedagogical originality, factual accuracy or fit to the prescribed textbook. Review topic alignment and age suitability locally before approval.
+
+Use **chapter-index.csv** for chapter links and **missing-chapters.csv** for courses that need outlines. A suggested topic or subject name does not establish a chapter boundary. The directory coverage report excludes the five starter chapters.

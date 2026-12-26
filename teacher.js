@@ -69,8 +69,10 @@ export function teacherHome({
  ${!review&&ch&&supportsPractice(c)&&!import.meta.env.LOCAL_STUDIO?'<div class="wsActions"><button data-school-plan disabled>Lesson plan</button><button data-school-sheet disabled>Worksheet generator</button></div>':''}
  ${ch && !import.meta.env.LOCAL_STUDIO ? `<div class="teachTools">
  ${cloud.user ? `${review ? "" : '<button data-contribute="write">Suggest an edit</button>'}
+ <button data-contribute="community">Editor community</button>
+ <button data-contribute="chapters">Contribute by chapter</button>
  <button data-contribute="mine">My submissions</button>
- ${cloud.publisher ? '<button data-contribute="queue">Review submissions</button>' : ""}` : '<button data-action="auth">Sign in to suggest edits</button>'}
+ ${cloud.publisher ? '<button data-contribute="queue">Review submissions</button>' : ""}` : '<button data-action="auth">Sign in to register as an editor</button>'}
  </div>` : ""}
  <small role="status"></small><div class="materialGrid"></div>
  ${aimerPanel(c,ch,state.library.items,state.whole?null:current,h)}
@@ -344,10 +346,18 @@ export async function bindTeacher(
     const d = b.dataset;
     try {
       if (d.contribute) {
+        if(d.contribute==="community"){
+          const {community}=await import("./community.js");
+          return community({uid:cloud.user.uid,scope:scopeFor(c,path,ch,null),h,render});
+        }
+        if (d.contribute === "chapters") {
+          const {chapterBoard} = await import("./chapter-board.js");
+          return chapterBoard({uid:cloud.user.uid,scope:scopeFor(c,path,ch,null),h,render});
+        }
         if (d.contribute === "write" && !loaded)
           throw Error("Wait for the shared library to load or reload to retry.");
         const { contributions } = await import("./contributions.js");
-        return contributions({mode:d.contribute, uid:cloud.user.uid, scope, records, body:authorText, h, render});
+        return contributions({mode:d.contribute, uid:cloud.user.uid, scope, records, body:authorText, h, render,chapterScope:scopeFor(c,path,ch,null)});
       }
       if(d.schoolPlan!=null)return preview(0,false);
       if(d.schoolSheet!=null)return openWorksheet([practice],h);

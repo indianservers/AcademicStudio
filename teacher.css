@@ -241,3 +241,14 @@ body.teacherHome > main {
 .contributions small { margin:6px 0 12px; font-weight:400; overflow-wrap:anywhere }
 .contributions pre { white-space:pre-wrap; overflow:auto; max-height:32vh; padding:14px; background:#f3f7fc; font:14px/1.55 system-ui }
 .contributions input,.contributions select { width:100%; margin:8px 0 }
+.chapterBoard .taskFilters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}
+.chapterBoard .taskFilters>*{min-width:0}
+.chapterBoard input[type=checkbox]{width:auto}
+.chapterBoard output{display:block;color:#47617c;font-size:13px;margin:12px 0}
+.chapterBoard [data-results] button{display:block;text-align:left;width:100%;padding:14px;margin:7px 0;white-space:normal;height:auto;overflow-wrap:anywhere}
+.chapterBoard [data-results] small{margin:4px 0}
+.chapterBoard [data-results] span{font-size:12px;color:#176352}
+.chapterBoard form.chapterForm:not([hidden]){display:block}
+.chapterBoard textarea{height:105px;margin:6px 0 14px;resize:vertical}
+.chapterBoard [data-work] h3{margin:15px 0 4px}
+@media(max-width:650px){.chapterBoard .taskFilters{grid-template-columns:1fr 1fr}.chapterBoard input[type=search]{grid-column:1/-1}}

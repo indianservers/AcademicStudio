@@ -7,7 +7,12 @@ service cloud.firestore {
     request.resource.data.keys().hasOnly(['payload','at']) && request.resource.data.at==request.time &&
     request.resource.data.payload is string && request.resource.data.payload.size()<=740000;
   }
-  function publisher(){return request.auth != null && request.auth.token.get('academicPublisher',false)==true;}
+  function activeEditor(){
+   return request.auth != null &&
+    (!exists(/databases/$(database)/documents/editorProfiles/$(request.auth.uid)) ||
+     !get(/databases/$(database)/documents/editorProfiles/$(request.auth.uid)).data.suspended);
+  }
+  function publisher(){return activeEditor() && request.auth.token.get('academicPublisher',false)==true;}
   match /academicLibrary/{scope}/generation/{kind} {
    allow get,delete: if publisher();
    function validLease(){
@@ -44,20 +49,33 @@ service cloud.firestore {
     allow read,create: if publisher();
    }
   }
+  match /chapterProgress/{bucket} {
+   allow read: if request.auth != null;
+   allow create,update: if publisher() &&
+     bucket.matches('^(0|7|21)-[0-9a-f]{2}$') &&
+     request.resource.data.keys().hasOnly(['ids']) && request.resource.data.ids is list;
+  }
+  match /chapterOriginals/{digest} {
+   allow get: if publisher();
+   allow create: if publisher() && request.resource.data.keys().hasOnly(['scope']) &&
+       request.resource.data.scope is string;
+   allow update: if publisher() && request.resource.data == resource.data;
+  }
   match /authorSubmissions/{id} {
    allow read: if publisher() || (request.auth != null && resource.data.uid == request.auth.uid);
    function submission() {
     let d = request.resource.data;
-    return request.auth != null && d.uid == request.auth.uid &&
+    return activeEditor() && d.uid == request.auth.uid &&
       d.keys().hasOnly(['uid','scope','index','body','base','status','at']) &&
       d.scope is string && d.scope.size()>0 && d.scope.size()<4000 &&
-      d.index is int && ((d.index>=0 && d.index<=14) || d.index==22) &&
+      (!(d.index in [0,7,21]) || !d.scope.matches('.*,[ ]*null[ ]*\\]$')) &&
+      d.index is int && ((d.index>=0 && d.index<=14) || d.index==21 || d.index==22) &&
       d.body is string && d.body.size()>0 && d.body.size()<=30000 &&
       d.base is int && d.base>=0 && d.status=='pending' && d.at==request.time;
    }
    function decision() {
     let d = request.resource.data;
-    return publisher() && resource.data.uid != request.auth.uid && resource.data.status=='pending' &&
+    return publisher() && !resource.data.get('community',false) && resource.data.uid != request.auth.uid && resource.data.status=='pending' &&
       d.diff(resource.data).affectedKeys().hasOnly(['status','reviewed','feedback']) &&
       d.status in ['approved','rejected'] && d.reviewed==request.time &&
       d.feedback is string && d.feedback.size()<=1000;
